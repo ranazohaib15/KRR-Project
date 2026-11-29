@@ -27,7 +27,7 @@
       "generated": true
     },
     "chain": "Direct SPARQL — Explicit KG Triples Only (1-hop)",
-    "llm_answer": "Based strictly on the Dark Souls 3 Knowledge Graph:\n\n- bossName: Champion Gundyr  |  itemName: Soul of Champion Gundyr  |  soulReward: 45000  |  isOptional: true\n\nEvidence used: Retrieved 1 facts from knowledge graph via multi-hop reasoning.",
+    "llm_answer": "Based on the provided Knowledge Graph facts, Champion Gundyr drops the **Soul of Champion Gundyr**.\n\nEvidence used:\n1. bossName: Champion Gundyr | itemName: Soul of Champion Gundyr | soulReward: 45000 | isOptional: true",
     "has_evidence": true,
     "annotation": "Every fact used in this answer is directly stored in the knowledge graph. No inference or prediction was required. The LLM only rephrases the retrieved triples."
   },
@@ -62,7 +62,7 @@
     },
     "inferred_fact": "Every Boss MUST have exactly one BossSoul — this follows from the OWL cardinality restriction ':hasSoulItem owl:cardinality 1' and is NOT stored as an explicit triple for each boss. It is inferred by the OWL reasoner.",
     "chain": "Multi-Hop (3 hops): Optional Boss → BossSoul → Transposed Lightning Weapon",
-    "llm_answer": "Based strictly on the Dark Souls 3 Knowledge Graph:\n\n- bossName: Nameless King  |  soulName: Soul of the Nameless King  |  weaponName: Dragonslayer Spear  |  dmgName: Lightning\n\nEvidence used: Retrieved 1 facts from knowledge graph via multi-hop reasoning.",
+    "llm_answer": "Based on the provided Knowledge Graph facts, the lightning damage weapon you can obtain from an optional boss via soul transposition is the **Dragonslayer Spear**. This weapon is transposed from the **Soul of the Nameless King**, which is dropped by the optional boss **Nameless King**.\n\nEvidence used:\n1. bossName: Nameless King | soulName: Soul of the Nameless King | weaponName: Dragonslayer Spear | dmgName: Lightning",
     "has_evidence": true,
     "annotation": "This answer uses 3 hops through the graph plus an OWL-inferred fact. The intermediate BossSoul entity connects optional bosses to their weapons, and the Fire damage type filter narrows the results."
   },
@@ -117,7 +117,7 @@
       "generated": true
     },
     "chain": "Partial SPARQL + Explicit Insufficient-Evidence Response",
-    "llm_answer": "Based strictly on the Dark Souls 3 Knowledge Graph:\n\n- areaName: Ringed City  |  level: 100  |  isDLC: true\n- weaponName: Fume Ultra Greatsword  |  physDmg: 197  |  category: Ultra Greatsword\n- weaponName: Greatsword  |  physDmg: 179  |  category: Ultra Greatsword\n- weaponName: Black Knight Greataxe  |  physDmg: 174  |  category: Great Axe\n- weaponName: Dragonslayer Greataxe  |  physDmg: 170  |  category: Great Axe\n- weaponName: Vordt Great Hammer  |  physDmg: 160  |  category: Great Hammer\n\nEvidence used: Retrieved 6 facts from knowledge graph via multi-hop reasoning.",
+    "llm_answer": "The knowledge graph does not have sufficient evidence to answer this. \nHere is what I found: The Ringed City is a DLC area with a recommended level of 100. The graph lists top weapons by physical damage, such as the Fume Ultra Greatsword (197 physDmg), Greatsword (179 physDmg), and Black Knight Greataxe (174 physDmg), but it contains no data on PvP build recommendations, meta loadouts, or invasion-specific strategies.\n\nEvidence used: \n- areaName: Ringed City | level: 100 | isDLC: true\n- weaponName: Fume Ultra Greatsword | physDmg: 197\n- weaponName: Greatsword | physDmg: 179\n- weaponName: Black Knight Greataxe | physDmg: 174\n- NOTE: KG does not contain PvP build recommendations or meta loadouts.",
     "has_evidence": false,
     "annotation": "This demonstrates the system's ability to handle questions outside the KG's scope. Instead of hallucinating a build, the system retrieves partial related facts (area level, weapon stats) and clearly states that full evidence is unavailable. This distinguishes our system from a plain LLM chatbot."
   }
