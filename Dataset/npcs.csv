@@ -1,0 +1,37 @@
+id,belongsToCovenant,canBeSummoned,characterName,healthPoints,locatedIn,questStage,soulReward,givesItem,dropkeyitem,hasQuestline
+npc_007,covenant_008,false,Yuria of Londor,1100,area_002,1,2000,,,
+npc_011,,true,Eygon of Carim,1400,area_004,1,1500,,,
+npc_017,covenant_005,false,Ringfinger Leonhard,1000,area_002,1,1000,weapon_007,,
+npc_018,covenant_005,true,Yellowfinger Heysel,1100,area_005,1,1500,consumable_017,,
+npc_019,,false,Alva Seeker of the Spurned,1200,area_011,1,1500,,,
+npc_020,,false,Creighton the Wanderer,1300,area_011,1,1500,,,
+npc_021,,false,Fire Keeper,900,area_002,1,0,,key_011,
+npc_022,,false,Blacksmith Andre,1200,area_002,1,500,,,
+npc_023,,false,Shrine Handmaid,800,area_002,1,500,,,
+npc_025,covenant_002,false,Company Captain Yorshka,1000,area_013,1,1000,weapon_010,,
+npc_026,covenant_006,false,Archdeacon McDonnell,900,area_010,1,800,,,
+npc_027,covenant_005,false,Rosaria Mother of Rebirth,1100,area_006,1,1500,key_021,,
+npc_028,,false,Giant of the Undead Settlement,1500,area_004,1,1000,,,
+npc_032,,false,Filianore,500,area_022,1,0,,,
+npc_034,,true,Black Hand Gotthard,1400,area_014,1,1500,weapon_037,,
+npc_035,,true,Sword Master,1200,area_003,1,1500,weapon_003,,
+npc_036,covenant_008,true,Pale Shade of Londor,1100,area_011,1,1000,weapon_019,,
+npc_001,,true,Anri of Astora,1200,area_005,1,1000,consumable_001,,quest_001
+npc_002,,true,Siegward of Catarina,1500,area_004,1,1000,weapon_002,,quest_002
+npc_004,,false,Greirat of the Undead Settlement,800,area_002,1,500,consumable_012,,quest_004
+npc_006,,false,Yoel of Londor,600,area_004,1,0,,key_018,quest_006
+npc_008,,false,Cornyx of the Great Swamp,700,area_004,1,500,spell_025,,quest_008
+npc_009,,false,Karla,900,area_011,1,1000,spell_037,,quest_009
+npc_010,,false,Irina of Carim,500,area_004,1,0,spell_013,,quest_007
+npc_012,,false,Orbeck of Vinheim,800,area_005,1,1000,spell_001,key_015,quest_010
+npc_013,,false,Hawkwood the Deserter,1200,area_002,1,1500,,,quest_011
+npc_014,,false,Ludleth of Courland,1000,area_002,1,0,,key_019,quest_014
+npc_015,,false,Patches,900,area_006,1,1000,,,quest_012
+npc_016,,true,Horace the Hushed,1300,area_005,1,1000,,,quest_015
+npc_024,,false,Emma High Priestess,1000,area_003,1,500,,key_010,quest_016
+npc_029,,false,Sir Vilhelm,1300,area_020,1,1500,,,quest_017
+npc_030,,false,Slave Knight Gael,1500,area_020,1,1500,weapon_016,key_020,quest_018
+npc_031,,false,Shira Knight of Filianore,1400,area_022,1,1500,,,quest_019
+npc_033,,false,Lapp,1300,area_022,1,1500,consumable_023,,quest_020
+npc_003,covenant_002,true,Sirris of the Sunless Realms,1100,area_002,1,1000,weapon_003,,quest_003
+npc_005,covenant_005,false,Leonhard,1000,area_002,1,1000,weapon_007,key_016,quest_005

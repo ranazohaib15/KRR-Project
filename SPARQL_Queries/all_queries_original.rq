@@ -1,0 +1,210 @@
+# cq1
+SELECT ?item ?itemName
+WHERE {
+  :Pontiff_Sulyvahn :dropsItem ?item .
+  ?item :itemName ?itemName .
+}
+
+# cq2
+SELECT ?boss ?bossName
+WHERE {
+  ?boss rdf:type :Boss .
+  ?boss :weakTo :Fire .
+  ?boss :characterName ?bossName .
+}
+
+# cq3
+SELECT ?weapon ?weaponName
+WHERE {
+  ?weapon rdf:type :Weapon .
+  ?weapon :requiredDexterity 18 .
+  ?weapon :itemName ?weaponName .
+}
+
+# cq4
+SELECT ?npc ?npcName
+WHERE {
+  ?npc rdf:type :NPC .
+  ?npc :belongsToCovenant :Blades_of_the_Darkmoon .
+  ?npc :characterName ?npcName .
+}
+
+# cq5
+SELECT ?weapon ?weaponName ?boss
+WHERE {
+  :Irithyll_of_the_Boreal_Valley :containsBoss ?boss .
+  ?boss :dropsItem ?bossSoul .
+  ?bossSoul rdf:type :BossSoul .
+  ?bossSoul :transposesInto ?weapon .
+  ?weapon rdf:type :Weapon .
+  ?weapon :itemName ?weaponName .
+}
+
+# cq6
+SELECT ?merchant ?item ?itemName ?covenant
+WHERE {
+  ?merchant rdf:type :Merchant .
+  ?merchant :belongsToCovenant ?covenant .
+  ?covenant :hostileTo ?enemyCovenant .
+  ?merchant :sellsItem ?item .
+  ?item :itemName ?itemName .
+}
+
+# cq7
+SELECT ?laterArea ?areaName
+WHERE {
+  ?earlierArea :succeedsArea+ :Irithyll_of_the_Boreal_Valley .
+  :Irithyll_of_the_Boreal_Valley :succeedsArea ?laterArea .
+  ?laterArea :areaName ?areaName .
+}
+
+# cq8
+SELECT ?npc ?item ?itemName ?ending
+WHERE {
+  ?npc rdf:type :NPC .
+  ?npc :hasQuestline ?quest .
+  ?quest :leadsToEnding ?ending .
+  ?ending :isSecretEnding true .
+  ?npc :givesItem ?item .
+  ?item :itemName ?itemName .
+}
+
+# cq9
+SELECT ?weapon ?weaponName ?boss
+WHERE {
+  ?boss rdf:type :Boss .
+  ?boss :isOptional true .
+  ?boss :dropsItem ?bossSoul .
+  ?bossSoul :transposesInto ?weapon .
+  ?weapon :dealsDamageType :Lightning .
+  ?weapon :itemName ?weaponName .
+}
+
+# cq10
+SELECT ?boss ?spell ?spellName ?area
+WHERE {
+  :Firelink_Shrine :succeedsArea+ ?area .
+  ?area :containsBoss ?boss .
+  ?boss rdf:type :SpellcastingBoss .
+  ?boss :usesMagic ?spell .
+  ?spell :itemName ?spellName .
+}
+
+# cq11
+SELECT (AVG(?souls) AS ?avgSouls)
+WHERE {
+  ?boss rdf:type :Boss .
+  ?boss :isOptional false .
+  ?boss :soulReward ?souls .
+}
+
+# cq12
+SELECT ?category (SUM(?damage) AS ?totalDamage)
+WHERE {
+  ?weapon rdf:type :Weapon .
+  ?weapon :belongsToCategory ?category .
+  ?weapon :physicalDamage ?damage .
+}
+GROUP BY ?category
+ORDER BY DESC(?totalDamage)
+LIMIT 1
+
+# cq13
+SELECT ?npc ?npcName
+WHERE {
+  ?npc rdf:type :NPC .
+  ?npc :characterName ?npcName .
+  FILTER NOT EXISTS {
+    ?npc :givesItem ?item .
+  }
+}
+
+# cq14
+SELECT ?area ?areaName
+WHERE {
+  ?area rdf:type :Area .
+  ?area :areaName ?areaName .
+  FILTER NOT EXISTS {
+    ?area :containsBoss ?boss .
+    ?boss :isOptional true .
+  }
+}
+
+# cq15
+SELECT ?weapon ?weaponName
+WHERE {
+  ?weapon rdf:type :Weapon .
+  ?weapon :requiredStrength ?str .
+  ?weapon :requiredDexterity ?dex .
+  ?weapon :itemName ?weaponName .
+  FILTER (?str <= 20 && ?dex <= 40 && (?str > 40 || ?dex > 20))
+}
+
+# cq16
+SELECT ?boss ?spell ?spellName
+WHERE {
+  ?boss rdf:type :Boss .
+  ?boss :dropsItem ?bossSoul .
+  ?bossSoul :soulValue ?value .
+  ?bossSoul :transposesInto ?spell .
+  ?spell rdf:type :Spell .
+  ?spell :itemName ?spellName .
+  FILTER (?value > 20000)
+}
+
+# cq17
+SELECT ?armorSet (SUM(?weight) AS ?totalWeight)
+WHERE {
+  ?armor rdf:type :Armor .
+  ?armor :belongsToSet ?armorSet .
+  ?armor :armorWeight ?weight .
+}
+GROUP BY ?armorSet
+ORDER BY DESC(?totalWeight)
+LIMIT 1
+
+# cq18
+SELECT ?quest ?questName ?npc
+WHERE {
+  ?npc :hasQuestline ?quest .
+  ?quest :questName ?questName .
+  ?quest :requiresDefeat ?requiredBoss .
+  ?requiredBoss :characterName "Pontiff Sulyvahn" .
+  FILTER NOT EXISTS {
+    ?quest :requiresDefeat :Aldrich .
+  }
+}
+
+# cq19
+SELECT ?weapon ?weaponName ?area ?boss
+WHERE {
+  :Firelink_Shrine :succeedsArea ?area1 .
+  ?area1 :succeedsArea ?area2 .
+  ?area2 :succeedsArea ?area .
+  ?area :containsBoss ?boss .
+  ?boss :dropsItem ?bossSoul .
+  ?bossSoul :transposesInto ?weapon .
+  ?weapon :requiredStrength ?str .
+  ?weapon :requiredDexterity ?dex .
+  ?weapon :itemName ?weaponName .
+  FILTER (?str < ?dex)
+}
+
+# cq20
+SELECT ?npc ?npcName ?boss ?area
+WHERE {
+  ?area rdf:type :Area .
+  ?area :containsBoss ?boss .
+  ?npc :canBeSummoned true .
+  ?npc :locatedIn ?area .
+  ?npc :characterName ?npcName .
+  
+  ?enemy rdf:type :Enemy .
+  ?enemy :spawnLocation ?area .
+  ?enemy :weakTo :Fire .
+  
+  FILTER NOT EXISTS {
+    ?boss :weakTo :Fire .
+  }
+}
+

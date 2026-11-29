@@ -1,0 +1,11 @@
+# CQ39 (Union Class Reasoning): Find all hostile characters (Boss OR Enemy)
+# Uses inferred class ds3:Hostile
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?character ?characterName ?type WHERE {
+    ?character a ds3:Hostile ;
+               ds3:characterName ?characterName ;
+               a ?type .
+    FILTER(?type != ds3:Hostile && ?type != <http://www.w3.org/2002/07/owl#NamedIndividual>)
+}
+ORDER BY ?characterName

@@ -1,0 +1,21 @@
+# CQ8 (Complex Multi-Hop 5+ Hops): High DEX weapons from bosses in late-game areas
+# Traversal: Area (level >= 70) <- BossArena <- Boss -> BossSoul -> Weapon (reqDEX >= 20)
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?weapon ?weaponName ?dex ?boss ?bossName ?area ?areaName WHERE {
+    ?area a ds3:Area ;
+          ds3:areaName ?areaName ;
+          ds3:recommendedLevel ?lvl .
+    FILTER(?lvl >= 70)
+    
+    ?arena ds3:bossarenatoarea ?area ;
+           ds3:containsBoss ?boss .
+    ?boss ds3:characterName ?bossName ;
+          ds3:dropsItem ?bossSoul .
+    ?bossSoul ds3:transposesInto ?weapon .
+    ?weapon a ds3:Weapon ;
+            ds3:itemName ?weaponName ;
+            ds3:requiredDexterity ?dex .
+    FILTER(?dex >= 20)
+}
+ORDER BY DESC(?dex)

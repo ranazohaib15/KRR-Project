@@ -1,0 +1,26 @@
+id,duration,healAmount,itemName,maxCarryAmount,hasEffect
+consumable_013,0,0,Lightning Urn,20,
+consumable_018,0,0,Dung Pie,20,effect_002
+consumable_019,0,0,Poison Throwing Knife,30,effect_002
+consumable_020,0,0,Rope Firebomb,20,
+consumable_021,0,0,Stalk Dung Pie,20,effect_002
+consumable_022,60,0,Budding Green Blossom,3,
+consumable_024,90,0,Blue Bug Pellet,3,
+consumable_025,90,0,Red Bug Pellet,3,
+consumable_002,0,0,Ashen Estus Flask,15,
+consumable_003,0,500,Divine Blessing,1,
+consumable_004,45,0,Green Blossom,5,
+consumable_005,0,0,Ember,99,
+consumable_006,60,0,Charcoal Pine Bundle,5,effect_002
+consumable_007,60,0,Gold Pine Bundle,5,effect_003
+consumable_008,60,0,Pale Pine Resin,3,effect_004
+consumable_009,60,0,Human Pine Resin,3,effect_005
+consumable_010,60,0,Carthus Rouge,3,effect_001
+consumable_011,0,0,Homeward Bone,99,
+consumable_012,0,0,Black Firebomb,20,
+consumable_023,0,750,Siegbrau,1,
+consumable_001,0,250,Estus Flask,15,
+consumable_014,0,0,Kukri,40,
+consumable_015,0,0,Throwing Knife,40,
+consumable_016,0,0,Alluring Skull,10,
+consumable_017,0,0,Undead Hunter Charm,10,

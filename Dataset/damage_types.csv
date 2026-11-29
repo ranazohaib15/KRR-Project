@@ -1,0 +1,10 @@
+id,damageTypeName,boss_009,boss_010,boss_001,boss_020,area_010,area_013,area_018
+damage_009,Curse,,,,,,,
+damage_006,Bleed,,,,,,,
+damage_007,Poison,,,,,,,
+damage_008,Frostbite,,,,,,,
+damage_005,Dark,,,,,,,
+damage_003,Lightning,,,,,,,
+damage_004,Magic,,,,,,,
+damage_001,Physical,,,,,,,
+damage_002,Fire,owl:sameAs <http://dbpedia.org/resource/Pontiff_Sulyvahn>,"owl:sameAs <http://dbpedia.org/resource/Aldrich,_Devourer_of_Gods>",owl:sameAs <http://dbpedia.org/resource/Iudex_Gundyr>,owl:sameAs <http://dbpedia.org/resource/Sister_Friede>,owl:sameAs <http://dbpedia.org/resource/Irithyll_of_the_Boreal_Valley>,owl:sameAs <http://dbpedia.org/resource/Anor_Londo>,owl:sameAs <http://dbpedia.org/resource/Archdragon_Peak>

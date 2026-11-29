@@ -1,0 +1,26 @@
+id,armorWeight,belongsToArmorSet,darkDefense,fireDefense,itemName,lightningDefense,magicDefense,physicalDefense,poise
+leggings_001,6.7,armor_set_001,8.0,5.9,Fallen Knight Trousers,7.0,6.3,7.5,5.0
+leggings_002,9.4,armor_set_002,7.7,7.7,Knight Leggings,6.9,6.9,9.3,6.8
+leggings_003,8.7,armor_set_003,7.4,7.4,Elite Knight Leggings,7.7,6.6,8.7,6.1
+leggings_004,9.8,armor_set_004,8.1,8.1,Lothric Knight Leggings,7.7,7.4,9.6,7.3
+leggings_005,15.7,armor_set_005,11.4,14.9,Black Iron Leggings,10.1,8.1,12.8,16.4
+leggings_006,20.7,armor_set_006,13.5,14.2,Havel Leggings,12.2,10.1,14.1,23.7
+leggings_007,10.5,armor_set_007,8.8,8.5,Silver Knight Leggings,9.3,8.1,10.1,9.3
+leggings_008,12.8,armor_set_008,10.5,13.5,Black Knight Leggings,8.8,7.4,11.4,12.7
+leggings_009,16.4,armor_set_009,11.4,12.2,Cathedral Knight Leggings,9.8,9.3,13.5,18.9
+leggings_010,11.6,armor_set_010,9.8,10.1,Sunset Leggings,8.8,8.5,10.8,10.8
+leggings_011,13.3,armor_set_011,10.1,10.5,Dragonslayer Leggings,12.2,9.3,11.9,13.4
+leggings_012,10.9,armor_set_012,9.6,9.3,Nameless Knight Leggings,10.1,8.8,10.3,9.9
+leggings_013,5.7,armor_set_013,8.1,6.4,Eastern Leggings,7.7,8.5,6.6,4.2
+leggings_014,3.5,armor_set_014,6.4,5.1,Assassin Trousers,5.9,6.9,4.3,1.8
+leggings_015,7.8,armor_set_015,8.8,7.4,Farron Leggings,6.9,8.1,8.0,5.5
+leggings_016,8.3,armor_set_016,8.5,8.1,Undead Legion Leggings,7.4,7.7,8.4,5.9
+leggings_017,4.3,armor_set_017,5.9,10.1,Fire Witch Leggings,4.6,8.8,4.9,2.6
+leggings_018,6.1,armor_set_018,7.7,6.6,Dancer Leggings,8.1,9.3,6.9,4.0
+leggings_019,10.1,armor_set_019,9.8,9.3,Drakeblood Leggings,11.4,8.5,9.9,8.8
+leggings_020,17.6,armor_set_020,14.2,12.5,Ringed Knight Leggings,10.5,10.1,13.1,20.2
+leggings_021,20.0,armor_set_021,15.1,13.3,Harald Legion Leggings,11.1,10.7,13.9,23.1
+leggings_022,15.2,armor_set_022,12.0,11.4,Millwood Knight Leggings,10.1,9.6,12.1,17.1
+leggings_023,9.1,armor_set_023,9.0,8.8,Brass Leggings,8.3,7.7,9.1,7.7
+leggings_024,15.9,armor_set_024,12.5,12.0,Catarina Leggings,10.7,10.1,12.2,17.9
+leggings_025,12.9,armor_set_025,11.1,10.7,Exile Leggings,9.6,9.0,11.4,14.3

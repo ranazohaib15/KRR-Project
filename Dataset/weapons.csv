@@ -1,0 +1,61 @@
+id,EffectValue,belongsToCategory,causesEffect,darkDamage,dealsDamageType,fireDamage,hasScaling,itemName,lightningDamage,magicDamage,physicalDamage,requiredDexterity,requiredFaith,requiredIntelligence,requiredStrength,weaponWeight
+weapon_017,20,wcat_004,effect_001,0,damage_001,0,D/C/-/-,Falchion,0,0,110,13,0,0,9,3.0
+weapon_018,15,wcat_004,effect_001,0,damage_001,0,D/C/-/-,Scimitar,0,0,104,13,0,0,7,2.5
+weapon_022,20,wcat_006,effect_001,0,damage_001,0,D/C/-/-,Uchigatana,0,0,115,16,0,0,11,5.0
+weapon_023,25,wcat_006,effect_001,0,damage_001,0,D/C/-/-,Washing Pole,0,0,126,16,0,0,18,8.5
+weapon_024,30,wcat_006,effect_003,0,damage_001,0,E/B/-/-,Chaos Blade,0,0,129,14,0,0,16,5.5
+weapon_025,0,wcat_007,,0,damage_001,0,C/C/-/-,Estoc,0,0,99,12,0,0,10,4.0
+weapon_026,0,wcat_007,,0,damage_001,0,C/B/-/-,Rapier,0,0,94,12,0,0,7,2.5
+weapon_027,0,wcat_007,,0,damage_001,0,D/A/-/-,Ricard Rapier,0,0,99,20,0,0,10,3.0
+weapon_031,20,wcat_009,effect_004,0,damage_002,105,C/E/-/-,Black Knight Greataxe,0,0,174,18,0,0,36,16.0
+weapon_032,0,wcat_010,,0,damage_001,0,C/D/-/-,Mace,0,0,114,7,0,0,12,4.0
+weapon_033,0,wcat_010,,0,damage_001,0,C/-/-/-,Reinforced Club,0,0,108,0,0,0,10,4.5
+weapon_035,0,wcat_011,,0,damage_001,0,C/-/-/-,Great Club,0,0,157,0,0,0,28,12.5
+weapon_036,0,wcat_012,,0,damage_001,0,D/D/-/-,Spear,0,0,106,11,0,0,11,4.5
+weapon_039,0,wcat_013,,0,damage_001,0,D/D/-/-,Pike,0,0,121,14,0,0,18,7.5
+weapon_040,0,wcat_014,,0,damage_001,0,D/D/-/-,Halberd,0,0,122,12,0,0,16,6.0
+weapon_041,0,wcat_014,,0,damage_001,0,D/D/-/-,Lucerne,0,0,118,12,0,0,15,6.0
+weapon_042,20,wcat_014,effect_004,0,damage_002,100,C/E/-/-,Black Knight Glaive,0,0,152,18,0,0,26,9.0
+weapon_043,25,wcat_015,effect_001,0,damage_001,0,D/B/-/-,Corvian Great Scythe,0,0,115,14,0,0,18,6.5
+weapon_044,20,wcat_015,effect_001,0,damage_001,0,D/C/-/-,Great Scythe,0,0,115,14,0,0,14,6.0
+weapon_045,0,wcat_016,,0,damage_001,0,D/C/-/-,Whip,0,0,97,13,0,0,7,2.0
+weapon_046,15,wcat_016,effect_006,0,damage_006,0,D/C/-/-,Notched Whip,0,0,94,14,0,0,8,3.0
+weapon_047,0,wcat_017,,0,damage_001,0,D/C/-/-,Caestus,0,0,73,8,0,0,5,0.5
+weapon_049,0,wcat_018,,0,damage_001,0,E/B/-/-,Manikin Claws,0,0,82,16,0,0,7,2.5
+weapon_050,0,wcat_019,,0,damage_001,0,D/C/-/-,Short Bow,0,0,65,12,0,0,7,1.5
+weapon_051,0,wcat_019,,0,damage_001,0,D/C/-/-,Longbow,0,0,75,14,0,0,9,2.5
+weapon_052,0,wcat_019,,0,damage_001,0,D/A/-/-,Black Bow of Pharis,0,0,72,18,0,0,9,2.0
+weapon_053,20,wcat_020,effect_004,0,damage_003,0,D/D/-/-,Dragonslayer Greatbow,75,0,125,20,0,0,26,10.0
+weapon_054,0,wcat_021,,0,damage_001,0,D/D/-/-,Light Crossbow,0,0,85,8,0,0,10,3.0
+weapon_055,0,wcat_021,,0,damage_001,0,D/D/-/-,Heavy Crossbow,0,0,105,8,0,0,14,5.5
+weapon_056,0,wcat_021,,0,damage_001,0,D/D/-/-,Avelyn,0,0,85,14,0,0,16,7.0
+weapon_057,0,wcat_022,,0,damage_004,0,-/-/C/-,Sorcerer Staff,0,0,40,0,0,10,6,2.5
+weapon_058,0,wcat_022,,0,damage_004,0,-/-/S/-,Court Sorcerer Staff,0,0,48,0,0,50,8,3.0
+weapon_059,0,wcat_023,,0,damage_003,0,-/-/-/C,Canvas Talisman,0,0,45,0,12,0,0,0.5
+weapon_060,20,wcat_024,effect_002,0,damage_002,130,-/-/B/B,Pyromancy Flame,0,0,0,0,10,10,0,0.5
+weapon_005,50,wcat_001,effect_005,0,damage_001,0,C/D/-/-,Dark Sword,0,0,130,14,0,0,16,6.0
+weapon_006,15,wcat_001,effect_004,0,damage_008,0,D/D/-/-,Irithyll Straight Sword,0,0,103,14,0,0,12,3.5
+weapon_008,0,wcat_002,,0,damage_001,0,C/C/-/-,Claymore,0,0,138,13,0,0,16,8.0
+weapon_009,0,wcat_002,,0,damage_001,0,C/D/-/-,Bastard Sword,0,0,138,10,0,0,16,8.0
+weapon_011,30,wcat_002,effect_001,0,damage_001,0,D/D/-/-,Hollowslayer Greatsword,0,0,125,14,0,0,14,8.0
+weapon_012,15,wcat_002,effect_002,0,damage_004,0,D/D/A/-,Moonlight Greatsword,0,178,0,11,0,26,16,8.0
+weapon_013,0,wcat_003,,0,damage_001,0,C/D/-/-,Zweihander,0,0,156,11,0,0,19,11.5
+weapon_015,25,wcat_003,effect_004,0,damage_001,0,C/D/-/-,Cathedral Knight Greatsword,0,0,152,18,0,0,26,14.0
+weapon_019,20,wcat_004,effect_003,0,damage_001,0,D/B/-/-,Carthus Curved Sword,0,0,108,18,0,0,13,3.5
+weapon_020,0,wcat_005,,0,damage_001,0,C/D/-/-,Exile Greatsword,0,0,156,16,0,0,24,12.0
+weapon_021,0,wcat_005,,0,damage_001,0,D/C/-/-,Murakumo,0,0,142,13,0,0,20,11.5
+weapon_030,25,wcat_009,effect_004,0,damage_003,0,D/-/-/-,Dragonslayer Greataxe,104,0,170,0,0,0,40,20.0
+weapon_034,0,wcat_011,,0,damage_008,0,C/-/-/-,Vordt Great Hammer,0,0,160,0,0,0,30,17.0
+weapon_037,0,wcat_012,,0,damage_001,0,D/D/-/-,Partisan,0,0,110,12,0,0,13,5.5
+weapon_038,20,wcat_012,effect_004,0,damage_003,0,D/C/-/C,Dragonslayer Spear,75,0,108,22,18,0,16,8.5
+weapon_048,20,wcat_017,effect_004,0,damage_002,110,C/D/-/-,Demon Fist,0,0,120,12,0,0,20,8.5
+weapon_001,20,wcat_001,effect_001,0,damage_001,0,C/C/-/-,Longsword,0,0,110,10,0,0,10,3.0
+weapon_004,0,wcat_001,,0,damage_001,0,D/D/C/C,Astora Straight Sword,0,0,103,10,12,12,10,3.0
+weapon_010,20,wcat_002,effect_004,0,damage_002,110,C/E/-/-,Black Knight Sword,0,0,153,18,0,0,20,8.0
+weapon_014,0,wcat_003,,0,damage_001,0,D/D/-/-,Greatsword,0,0,179,10,0,0,28,17.0
+weapon_016,0,wcat_003,,0,damage_001,0,S/-/-/-,Fume Ultra Greatsword,0,0,197,10,0,0,50,25.5
+weapon_028,0,wcat_008,,0,damage_001,0,C/D/-/-,Battle Axe,0,0,125,8,0,0,12,4.5
+weapon_029,0,wcat_008,,0,damage_001,0,C/D/-/-,Brigand Axe,0,0,129,8,0,0,14,4.5
+weapon_002,0,wcat_001,,0,damage_001,0,C/D/-/-,Broadsword,0,0,117,10,0,0,10,3.0
+weapon_007,40,wcat_001,effect_005,0,damage_001,0,D/D/-/C,Sunlight Straight Sword,0,0,110,12,16,0,12,3.0
+weapon_003,25,wcat_001,effect_001,0,damage_001,0,C/C/-/-,Lothric Knight Sword,0,0,110,18,0,0,11,3.0

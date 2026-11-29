@@ -1,0 +1,10 @@
+# CQ23 (FILTER / Basic Pattern): Which bosses are weak to Fire damage?
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?boss ?bossName ?weakness WHERE {
+    ?boss a ds3:Boss ;
+          ds3:characterName ?bossName ;
+          ds3:weakTo ?weakness .
+    FILTER(?weakness = ds3:damage_002)
+}
+ORDER BY ?bossName

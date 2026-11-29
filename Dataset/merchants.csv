@@ -1,0 +1,9 @@
+id,characterName,dropkeyitem,healthPoints,locatedIn,shopInventorySize,soulReward
+merchant_001,Shrine Handmaid,key_012,500,area_002,150,0
+merchant_002,Greirat,,800,area_002,45,500
+merchant_003,Patches,,900,area_006,30,1000
+merchant_004,Cornyx,,700,area_004,25,500
+merchant_005,Karla,,900,area_011,20,1000
+merchant_006,Irina,,500,area_004,18,0
+merchant_007,Orbeck,,800,area_005,22,1000
+merchant_008,Unbreakable Patches,,900,area_006,35,1000

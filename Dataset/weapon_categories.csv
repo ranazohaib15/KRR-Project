@@ -1,0 +1,25 @@
+id,categoryName,typicalRange
+wcat_013,Pike,melee
+wcat_018,Claw,melee
+wcat_020,Greatbow,ranged
+wcat_023,Talisman,catalyst
+wcat_024,Pyromancy Flame,catalyst
+wcat_005,Curved Greatsword,melee
+wcat_008,Axe,melee
+wcat_009,Great Axe,melee
+wcat_010,Hammer,melee
+wcat_011,Great Hammer,melee
+wcat_015,Reaper,melee
+wcat_016,Whip,melee
+wcat_017,Fist,melee
+wcat_022,Staff,catalyst
+wcat_004,Curved Sword,melee
+wcat_006,Katana,melee
+wcat_007,Thrusting Sword,melee
+wcat_012,Spear,melee
+wcat_014,Halberd,melee
+wcat_019,Bow,ranged
+wcat_021,Crossbow,ranged
+wcat_003,Ultra Greatsword,melee
+wcat_002,Greatsword,melee
+wcat_001,Straight Sword,melee

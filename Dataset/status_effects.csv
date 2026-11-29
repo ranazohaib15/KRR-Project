@@ -1,0 +1,6 @@
+id,buildupRequired,damagePerTick,duration,effectName
+effect_003,100,7,90,Toxic
+effect_005,300,100,0,Curse
+effect_002,100,3,90,Poison
+effect_001,300,15,0,Bleed
+effect_004,110,11,0,Frostbite

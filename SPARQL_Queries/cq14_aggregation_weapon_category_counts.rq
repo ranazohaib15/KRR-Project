@@ -1,0 +1,10 @@
+# CQ14 (Aggregation & Grouping): Which weapon categories have the most weapons?
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?category ?categoryName (COUNT(?weapon) AS ?weaponCount) WHERE {
+    ?weapon a ds3:Weapon ;
+            ds3:belongsToCategory ?category .
+    ?category ds3:categoryName ?categoryName .
+}
+GROUP BY ?category ?categoryName
+ORDER BY DESC(?weaponCount)

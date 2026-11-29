@@ -1,0 +1,5485 @@
+@prefix ds3: <http://www.darksouls3.org/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ds3:bonfire_001 a ds3:Bonfire ;
+    ds3:bonfireName "Cemetery of Ash"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_001 .
+
+ds3:bonfire_002 a ds3:Bonfire ;
+    ds3:bonfireName "Firelink Shrine"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_002 .
+
+ds3:bonfire_003 a ds3:Bonfire ;
+    ds3:bonfireName "High Wall of Lothric"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_003 .
+
+ds3:bonfire_004 a ds3:Bonfire ;
+    ds3:bonfireName "Tower on the Wall"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_003 .
+
+ds3:bonfire_005 a ds3:Bonfire ;
+    ds3:bonfireName "Foot of the High Wall"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_004 .
+
+ds3:bonfire_006 a ds3:Bonfire ;
+    ds3:bonfireName "Undead Settlement"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_004 .
+
+ds3:bonfire_007 a ds3:Bonfire ;
+    ds3:bonfireName "Cliff Underside"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_004 .
+
+ds3:bonfire_008 a ds3:Bonfire ;
+    ds3:bonfireName "Road of Sacrifices"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_005 .
+
+ds3:bonfire_009 a ds3:Bonfire ;
+    ds3:bonfireName "Halfway Fortress"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_005 .
+
+ds3:bonfire_010 a ds3:Bonfire ;
+    ds3:bonfireName "Crucifixion Woods"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_005 .
+
+ds3:bonfire_011 a ds3:Bonfire ;
+    ds3:bonfireName "Cathedral of the Deep"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_006 .
+
+ds3:bonfire_012 a ds3:Bonfire ;
+    ds3:bonfireName "Cleansing Chapel"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_006 .
+
+ds3:bonfire_013 a ds3:Bonfire ;
+    ds3:bonfireName "Farron Keep"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_007 .
+
+ds3:bonfire_014 a ds3:Bonfire ;
+    ds3:bonfireName "Keep Ruins"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_007 .
+
+ds3:bonfire_015 a ds3:Bonfire ;
+    ds3:bonfireName "Old Wolf of Farron"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_007 .
+
+ds3:bonfire_016 a ds3:Bonfire ;
+    ds3:bonfireName "Catacombs of Carthus"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_008 .
+
+ds3:bonfire_017 a ds3:Bonfire ;
+    ds3:bonfireName "Abandoned Tomb"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_008 .
+
+ds3:bonfire_018 a ds3:Bonfire ;
+    ds3:bonfireName "Demon Ruins"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_009 .
+
+ds3:bonfire_019 a ds3:Bonfire ;
+    ds3:bonfireName "Old King Antechamber"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_009 .
+
+ds3:bonfire_020 a ds3:Bonfire ;
+    ds3:bonfireName "Central Irithyll"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_010 .
+
+ds3:bonfire_021 a ds3:Bonfire ;
+    ds3:bonfireName "Church of Yorshka"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_010 .
+
+ds3:bonfire_022 a ds3:Bonfire ;
+    ds3:bonfireName "Distant Manor"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_010 .
+
+ds3:bonfire_023 a ds3:Bonfire ;
+    ds3:bonfireName "Irithyll Dungeon"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_011 .
+
+ds3:bonfire_024 a ds3:Bonfire ;
+    ds3:bonfireName "Profaned Capital"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_012 .
+
+ds3:bonfire_025 a ds3:Bonfire ;
+    ds3:bonfireName "Anor Londo"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_013 .
+
+ds3:bonfire_026 a ds3:Bonfire ;
+    ds3:bonfireName "Lothric Castle"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_014 .
+
+ds3:bonfire_027 a ds3:Bonfire ;
+    ds3:bonfireName "Dragon Barracks"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_014 .
+
+ds3:bonfire_028 a ds3:Bonfire ;
+    ds3:bonfireName "Consumed King Garden"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_015 .
+
+ds3:bonfire_029 a ds3:Bonfire ;
+    ds3:bonfireName "Untended Graves"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_016 .
+
+ds3:bonfire_030 a ds3:Bonfire ;
+    ds3:bonfireName "Grand Archives"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_017 .
+
+ds3:bonfire_031 a ds3:Bonfire ;
+    ds3:bonfireName "Archdragon Peak"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_018 .
+
+ds3:bonfire_032 a ds3:Bonfire ;
+    ds3:bonfireName "Great Belfry"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_018 .
+
+ds3:bonfire_033 a ds3:Bonfire ;
+    ds3:bonfireName "Flameless Shrine"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_019 .
+
+ds3:bonfire_034 a ds3:Bonfire ;
+    ds3:bonfireName "Snowfield"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_020 .
+
+ds3:bonfire_035 a ds3:Bonfire ;
+    ds3:bonfireName "Dreg Heap"^^xsd:string ;
+    ds3:canWarpTo true ;
+    ds3:withinArea ds3:area_021 .
+
+ds3:chest_001 a ds3:ChestArmor ;
+    ds3:armorWeight "11.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_001 ;
+    ds3:darkDefense "13.7"^^xsd:float ;
+    ds3:fireDefense "10.1"^^xsd:float ;
+    ds3:itemName "Fallen Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "11.9"^^xsd:float ;
+    ds3:magicDefense "10.8"^^xsd:float ;
+    ds3:physicalDefense "12.8"^^xsd:float ;
+    ds3:poise "8.6"^^xsd:float .
+
+ds3:chest_002 a ds3:ChestArmor ;
+    ds3:armorWeight "16.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_002 ;
+    ds3:darkDefense "13.2"^^xsd:float ;
+    ds3:fireDefense "13.2"^^xsd:float ;
+    ds3:itemName "Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "11.9"^^xsd:float ;
+    ds3:magicDefense "11.9"^^xsd:float ;
+    ds3:physicalDefense "15.8"^^xsd:float ;
+    ds3:poise "11.6"^^xsd:float .
+
+ds3:chest_003 a ds3:ChestArmor ;
+    ds3:armorWeight "14.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_003 ;
+    ds3:darkDefense "12.6"^^xsd:float ;
+    ds3:fireDefense "12.6"^^xsd:float ;
+    ds3:itemName "Elite Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "13.2"^^xsd:float ;
+    ds3:magicDefense "11.3"^^xsd:float ;
+    ds3:physicalDefense "14.9"^^xsd:float ;
+    ds3:poise "10.5"^^xsd:float .
+
+ds3:chest_004 a ds3:ChestArmor ;
+    ds3:armorWeight "16.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_004 ;
+    ds3:darkDefense "13.8"^^xsd:float ;
+    ds3:fireDefense "13.8"^^xsd:float ;
+    ds3:itemName "Lothric Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "13.2"^^xsd:float ;
+    ds3:magicDefense "12.6"^^xsd:float ;
+    ds3:physicalDefense "16.4"^^xsd:float ;
+    ds3:poise "12.4"^^xsd:float .
+
+ds3:chest_005 a ds3:ChestArmor ;
+    ds3:armorWeight "26.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_005 ;
+    ds3:darkDefense "19.5"^^xsd:float ;
+    ds3:fireDefense "25.5"^^xsd:float ;
+    ds3:itemName "Black Iron Armor"^^xsd:string ;
+    ds3:lightningDefense "17.3"^^xsd:float ;
+    ds3:magicDefense "13.8"^^xsd:float ;
+    ds3:physicalDefense "21.8"^^xsd:float ;
+    ds3:poise "28.1"^^xsd:float .
+
+ds3:chest_006 a ds3:ChestArmor ;
+    ds3:armorWeight "35.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_006 ;
+    ds3:darkDefense "23.0"^^xsd:float ;
+    ds3:fireDefense "24.3"^^xsd:float ;
+    ds3:itemName "Havel Armor"^^xsd:string ;
+    ds3:lightningDefense "20.8"^^xsd:float ;
+    ds3:magicDefense "17.3"^^xsd:float ;
+    ds3:physicalDefense "24.1"^^xsd:float ;
+    ds3:poise "40.5"^^xsd:float .
+
+ds3:chest_007 a ds3:ChestArmor ;
+    ds3:armorWeight "18.0"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_007 ;
+    ds3:darkDefense "15.1"^^xsd:float ;
+    ds3:fireDefense "14.5"^^xsd:float ;
+    ds3:itemName "Silver Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "15.8"^^xsd:float ;
+    ds3:magicDefense "13.8"^^xsd:float ;
+    ds3:physicalDefense "17.3"^^xsd:float ;
+    ds3:poise "15.8"^^xsd:float .
+
+ds3:chest_008 a ds3:ChestArmor ;
+    ds3:armorWeight "21.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_008 ;
+    ds3:darkDefense "18.0"^^xsd:float ;
+    ds3:fireDefense "23.0"^^xsd:float ;
+    ds3:itemName "Black Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "15.1"^^xsd:float ;
+    ds3:magicDefense "12.6"^^xsd:float ;
+    ds3:physicalDefense "19.5"^^xsd:float ;
+    ds3:poise "21.7"^^xsd:float .
+
+ds3:chest_009 a ds3:ChestArmor ;
+    ds3:armorWeight "28.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_009 ;
+    ds3:darkDefense "19.5"^^xsd:float ;
+    ds3:fireDefense "20.8"^^xsd:float ;
+    ds3:itemName "Cathedral Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "16.7"^^xsd:float ;
+    ds3:magicDefense "15.8"^^xsd:float ;
+    ds3:physicalDefense "23.0"^^xsd:float ;
+    ds3:poise "32.2"^^xsd:float .
+
+ds3:chest_010 a ds3:ChestArmor ;
+    ds3:armorWeight "19.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_010 ;
+    ds3:darkDefense "16.7"^^xsd:float ;
+    ds3:fireDefense "17.3"^^xsd:float ;
+    ds3:itemName "Sunset Armor"^^xsd:string ;
+    ds3:lightningDefense "15.1"^^xsd:float ;
+    ds3:magicDefense "14.5"^^xsd:float ;
+    ds3:physicalDefense "18.5"^^xsd:float ;
+    ds3:poise "18.4"^^xsd:float .
+
+ds3:chest_011 a ds3:ChestArmor ;
+    ds3:armorWeight "22.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_011 ;
+    ds3:darkDefense "17.3"^^xsd:float ;
+    ds3:fireDefense "18.0"^^xsd:float ;
+    ds3:itemName "Dragonslayer Armor"^^xsd:string ;
+    ds3:lightningDefense "20.8"^^xsd:float ;
+    ds3:magicDefense "15.8"^^xsd:float ;
+    ds3:physicalDefense "20.3"^^xsd:float ;
+    ds3:poise "22.9"^^xsd:float .
+
+ds3:chest_012 a ds3:ChestArmor ;
+    ds3:armorWeight "18.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_012 ;
+    ds3:darkDefense "16.4"^^xsd:float ;
+    ds3:fireDefense "15.8"^^xsd:float ;
+    ds3:itemName "Nameless Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "17.3"^^xsd:float ;
+    ds3:magicDefense "15.1"^^xsd:float ;
+    ds3:physicalDefense "17.6"^^xsd:float ;
+    ds3:poise "16.9"^^xsd:float .
+
+ds3:chest_013 a ds3:ChestArmor ;
+    ds3:armorWeight "9.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_013 ;
+    ds3:darkDefense "13.8"^^xsd:float ;
+    ds3:fireDefense "11.0"^^xsd:float ;
+    ds3:itemName "Eastern Armor"^^xsd:string ;
+    ds3:lightningDefense "13.2"^^xsd:float ;
+    ds3:magicDefense "14.5"^^xsd:float ;
+    ds3:physicalDefense "11.3"^^xsd:float ;
+    ds3:poise "7.1"^^xsd:float .
+
+ds3:chest_014 a ds3:ChestArmor ;
+    ds3:armorWeight "6.0"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_014 ;
+    ds3:darkDefense "11.0"^^xsd:float ;
+    ds3:fireDefense "8.8"^^xsd:float ;
+    ds3:itemName "Assassin Armor"^^xsd:string ;
+    ds3:lightningDefense "10.1"^^xsd:float ;
+    ds3:magicDefense "11.9"^^xsd:float ;
+    ds3:physicalDefense "7.4"^^xsd:float ;
+    ds3:poise "3.0"^^xsd:float .
+
+ds3:chest_015 a ds3:ChestArmor ;
+    ds3:armorWeight "13.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_015 ;
+    ds3:darkDefense "15.1"^^xsd:float ;
+    ds3:fireDefense "12.6"^^xsd:float ;
+    ds3:itemName "Farron Armor"^^xsd:string ;
+    ds3:lightningDefense "11.9"^^xsd:float ;
+    ds3:magicDefense "13.8"^^xsd:float ;
+    ds3:physicalDefense "13.7"^^xsd:float ;
+    ds3:poise "9.4"^^xsd:float .
+
+ds3:chest_016 a ds3:ChestArmor ;
+    ds3:armorWeight "14.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_016 ;
+    ds3:darkDefense "14.5"^^xsd:float ;
+    ds3:fireDefense "13.8"^^xsd:float ;
+    ds3:itemName "Undead Legion Armor"^^xsd:string ;
+    ds3:lightningDefense "12.6"^^xsd:float ;
+    ds3:magicDefense "13.2"^^xsd:float ;
+    ds3:physicalDefense "14.3"^^xsd:float ;
+    ds3:poise "10.1"^^xsd:float .
+
+ds3:chest_017 a ds3:ChestArmor ;
+    ds3:armorWeight "7.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_017 ;
+    ds3:darkDefense "10.1"^^xsd:float ;
+    ds3:fireDefense "17.3"^^xsd:float ;
+    ds3:itemName "Fire Witch Armor"^^xsd:string ;
+    ds3:lightningDefense "7.9"^^xsd:float ;
+    ds3:magicDefense "15.1"^^xsd:float ;
+    ds3:physicalDefense "8.3"^^xsd:float ;
+    ds3:poise "4.5"^^xsd:float .
+
+ds3:chest_018 a ds3:ChestArmor ;
+    ds3:armorWeight "10.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_018 ;
+    ds3:darkDefense "13.2"^^xsd:float ;
+    ds3:fireDefense "11.3"^^xsd:float ;
+    ds3:itemName "Dancer Armor"^^xsd:string ;
+    ds3:lightningDefense "13.8"^^xsd:float ;
+    ds3:magicDefense "15.8"^^xsd:float ;
+    ds3:physicalDefense "11.9"^^xsd:float ;
+    ds3:poise "6.8"^^xsd:float .
+
+ds3:chest_019 a ds3:ChestArmor ;
+    ds3:armorWeight "17.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_019 ;
+    ds3:darkDefense "16.7"^^xsd:float ;
+    ds3:fireDefense "15.8"^^xsd:float ;
+    ds3:itemName "Drakeblood Armor"^^xsd:string ;
+    ds3:lightningDefense "19.5"^^xsd:float ;
+    ds3:magicDefense "14.5"^^xsd:float ;
+    ds3:physicalDefense "17.0"^^xsd:float ;
+    ds3:poise "15.0"^^xsd:float .
+
+ds3:chest_020 a ds3:ChestArmor ;
+    ds3:armorWeight "30.0"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_020 ;
+    ds3:darkDefense "24.3"^^xsd:float ;
+    ds3:fireDefense "21.4"^^xsd:float ;
+    ds3:itemName "Ringed Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "18.0"^^xsd:float ;
+    ds3:magicDefense "17.3"^^xsd:float ;
+    ds3:physicalDefense "22.4"^^xsd:float ;
+    ds3:poise "34.5"^^xsd:float .
+
+ds3:chest_021 a ds3:ChestArmor ;
+    ds3:armorWeight "34.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_021 ;
+    ds3:darkDefense "25.8"^^xsd:float ;
+    ds3:fireDefense "22.7"^^xsd:float ;
+    ds3:itemName "Harald Legion Armor"^^xsd:string ;
+    ds3:lightningDefense "18.9"^^xsd:float ;
+    ds3:magicDefense "18.3"^^xsd:float ;
+    ds3:physicalDefense "23.8"^^xsd:float ;
+    ds3:poise "39.4"^^xsd:float .
+
+ds3:chest_022 a ds3:ChestArmor ;
+    ds3:armorWeight "25.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_022 ;
+    ds3:darkDefense "20.5"^^xsd:float ;
+    ds3:fireDefense "19.5"^^xsd:float ;
+    ds3:itemName "Millwood Knight Armor"^^xsd:string ;
+    ds3:lightningDefense "17.3"^^xsd:float ;
+    ds3:magicDefense "16.4"^^xsd:float ;
+    ds3:physicalDefense "20.6"^^xsd:float ;
+    ds3:poise "29.2"^^xsd:float .
+
+ds3:chest_023 a ds3:ChestArmor ;
+    ds3:armorWeight "15.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_023 ;
+    ds3:darkDefense "15.4"^^xsd:float ;
+    ds3:fireDefense "15.1"^^xsd:float ;
+    ds3:itemName "Brass Armor"^^xsd:string ;
+    ds3:lightningDefense "14.1"^^xsd:float ;
+    ds3:magicDefense "13.2"^^xsd:float ;
+    ds3:physicalDefense "15.5"^^xsd:float ;
+    ds3:poise "13.1"^^xsd:float .
+
+ds3:chest_024 a ds3:ChestArmor ;
+    ds3:armorWeight "27.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_024 ;
+    ds3:darkDefense "21.4"^^xsd:float ;
+    ds3:fireDefense "20.5"^^xsd:float ;
+    ds3:itemName "Catarina Armor"^^xsd:string ;
+    ds3:lightningDefense "18.2"^^xsd:float ;
+    ds3:magicDefense "17.3"^^xsd:float ;
+    ds3:physicalDefense "20.9"^^xsd:float ;
+    ds3:poise "30.5"^^xsd:float .
+
+ds3:chest_025 a ds3:ChestArmor ;
+    ds3:armorWeight "22.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_025 ;
+    ds3:darkDefense "18.9"^^xsd:float ;
+    ds3:fireDefense "18.2"^^xsd:float ;
+    ds3:itemName "Exile Armor"^^xsd:string ;
+    ds3:lightningDefense "16.4"^^xsd:float ;
+    ds3:magicDefense "15.4"^^xsd:float ;
+    ds3:physicalDefense "19.4"^^xsd:float ;
+    ds3:poise "24.4"^^xsd:float .
+
+ds3:consumable_013 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Lightning Urn"^^xsd:string ;
+    ds3:maxCarryAmount 20 .
+
+ds3:consumable_018 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:hasEffect ds3:effect_002 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Dung Pie"^^xsd:string ;
+    ds3:maxCarryAmount 20 .
+
+ds3:consumable_019 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:hasEffect ds3:effect_002 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Poison Throwing Knife"^^xsd:string ;
+    ds3:maxCarryAmount 30 .
+
+ds3:consumable_020 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Rope Firebomb"^^xsd:string ;
+    ds3:maxCarryAmount 20 .
+
+ds3:consumable_021 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:hasEffect ds3:effect_002 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Stalk Dung Pie"^^xsd:string ;
+    ds3:maxCarryAmount 20 .
+
+ds3:consumable_022 a ds3:Consumable ;
+    ds3:duration 60 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Budding Green Blossom"^^xsd:string ;
+    ds3:maxCarryAmount 3 .
+
+ds3:consumable_024 a ds3:Consumable ;
+    ds3:duration 90 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Blue Bug Pellet"^^xsd:string ;
+    ds3:maxCarryAmount 3 .
+
+ds3:consumable_025 a ds3:Consumable ;
+    ds3:duration 90 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Red Bug Pellet"^^xsd:string ;
+    ds3:maxCarryAmount 3 .
+
+ds3:covenant_009 a ds3:Covenant ;
+    ds3:covenantName "Spears of the Church"^^xsd:string ;
+    ds3:hostileTo ds3: ;
+    ds3:maxRank 2 .
+
+ds3:damage_009 a ds3:DamageType ;
+    ds3:damageTypeName "Curse"^^xsd:string .
+
+ds3:ending_001 a ds3:Ending ;
+    ds3:endingName "Link the Fire"^^xsd:string ;
+    ds3:isSecretEnding false .
+
+ds3:enemy_001 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 15 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Hollow"^^xsd:string ;
+    ds3:healthPoints 120 ;
+    ds3:packSize 3 ;
+    ds3:respawns true ;
+    ds3:soulReward 50 ;
+    ds3:spawnLocation ds3:area_003 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_002 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Lothric Knight"^^xsd:string ;
+    ds3:healthPoints 450 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 350 ;
+    ds3:spawnLocation ds3:area_003 ;
+    ds3:weakTo ds3:damage_005 .
+
+ds3:enemy_003 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 35 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Cathedral Knight"^^xsd:string ;
+    ds3:healthPoints 650 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 500 ;
+    ds3:spawnLocation ds3:area_006 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:enemy_004 a ds3:Enemy ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 40 ;
+    ds3:FrostRes 300 ;
+    ds3:LightAbsorb 0 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Silver Knight"^^xsd:string ;
+    ds3:healthPoints 700 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1000 ;
+    ds3:spawnLocation ds3:area_013 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_005 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 180 ;
+    ds3:ToxicRes 350 ;
+    ds3:characterName "Black Knight"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1500 ;
+    ds3:spawnLocation ds3:area_004 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_006 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 35 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Winged Knight"^^xsd:string ;
+    ds3:healthPoints 850 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1200 ;
+    ds3:spawnLocation ds3:area_003 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_007 a ds3:Enemy ;
+    ds3:BleedRes 250 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 20 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 20 ;
+    ds3:PoisonRes 180 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Darkwraith"^^xsd:string ;
+    ds3:healthPoints 800 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1000 ;
+    ds3:spawnLocation ds3:area_007 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_008 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 15 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Ghru"^^xsd:string ;
+    ds3:healthPoints 300 ;
+    ds3:packSize 4 ;
+    ds3:respawns true ;
+    ds3:soulReward 150 ;
+    ds3:spawnLocation ds3:area_007 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_009 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 20 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Corvian"^^xsd:string ;
+    ds3:healthPoints 250 ;
+    ds3:packSize 3 ;
+    ds3:respawns true ;
+    ds3:soulReward 100 ;
+    ds3:spawnLocation ds3:area_005 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_010 a ds3:Enemy ;
+    ds3:BleedRes 150 ;
+    ds3:CurseRes 400 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 120 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 10 ;
+    ds3:PoisonRes 120 ;
+    ds3:ToxicRes 250 ;
+    ds3:characterName "Thrall"^^xsd:string ;
+    ds3:healthPoints 80 ;
+    ds3:packSize 5 ;
+    ds3:respawns true ;
+    ds3:soulReward 30 ;
+    ds3:spawnLocation ds3:area_004 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_011 a ds3:Enemy ;
+    ds3:BleedRes 250 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 180 ;
+    ds3:ToxicRes 350 ;
+    ds3:characterName "Evangelist"^^xsd:string ;
+    ds3:healthPoints 550 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 400 ;
+    ds3:spawnLocation ds3:area_004 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_012 a ds3:Enemy ;
+    ds3:BleedRes 180 ;
+    ds3:CurseRes 400 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 120 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 10 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Skeleton"^^xsd:string ;
+    ds3:healthPoints 200 ;
+    ds3:packSize 4 ;
+    ds3:respawns true ;
+    ds3:soulReward 80 ;
+    ds3:spawnLocation ds3:area_008 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_013 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 35 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 30 ;
+    ds3:PhysicalAbsorb 50 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Giant Slave"^^xsd:string ;
+    ds3:healthPoints 1200 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1500 ;
+    ds3:spawnLocation ds3:area_012 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_014 a ds3:Enemy ;
+    ds3:BleedRes 250 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 20 ;
+    ds3:PoisonRes 180 ;
+    ds3:ToxicRes 350 ;
+    ds3:characterName "Jailer"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_014 ;
+    ds3:healthPoints 300 ;
+    ds3:packSize 2 ;
+    ds3:respawns true ;
+    ds3:soulReward 200 ;
+    ds3:spawnLocation ds3:area_011 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_015 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Pontiff Knight"^^xsd:string ;
+    ds3:healthPoints 600 ;
+    ds3:packSize 2 ;
+    ds3:respawns true ;
+    ds3:soulReward 800 ;
+    ds3:spawnLocation ds3:area_010 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_016 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 20 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Fire Witch"^^xsd:string ;
+    ds3:healthPoints 400 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 300 ;
+    ds3:spawnLocation ds3:area_010 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:enemy_017 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 15 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Irithyll Slave"^^xsd:string ;
+    ds3:healthPoints 250 ;
+    ds3:packSize 3 ;
+    ds3:respawns true ;
+    ds3:soulReward 150 ;
+    ds3:spawnLocation ds3:area_010 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_018 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Deep Accursed"^^xsd:string ;
+    ds3:healthPoints 1100 ;
+    ds3:packSize 1 ;
+    ds3:respawns false ;
+    ds3:soulReward 2000 ;
+    ds3:spawnLocation ds3:area_006 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_019 a ds3:Enemy ;
+    ds3:BleedRes 180 ;
+    ds3:CurseRes 400 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 120 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 10 ;
+    ds3:PoisonRes 120 ;
+    ds3:ToxicRes 250 ;
+    ds3:characterName "Crystal Lizard"^^xsd:string ;
+    ds3:healthPoints 200 ;
+    ds3:packSize 1 ;
+    ds3:respawns false ;
+    ds3:soulReward 2000 ;
+    ds3:spawnLocation ds3:area_003 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:enemy_020 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Mimic"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_013 ;
+    ds3:healthPoints 800 ;
+    ds3:packSize 1 ;
+    ds3:respawns false ;
+    ds3:soulReward 1000 ;
+    ds3:spawnLocation ds3:area_003 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:enemy_021 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 15 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Basilisk"^^xsd:string ;
+    ds3:healthPoints 150 ;
+    ds3:packSize 5 ;
+    ds3:respawns true ;
+    ds3:soulReward 100 ;
+    ds3:spawnLocation ds3:area_012 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_022 a ds3:Enemy ;
+    ds3:BleedRes 100 ;
+    ds3:CurseRes 300 ;
+    ds3:DarkAbsorb 5 ;
+    ds3:FireAbsorb 10 ;
+    ds3:FrostRes 80 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 5 ;
+    ds3:PhysicalAbsorb 5 ;
+    ds3:PoisonRes 80 ;
+    ds3:ToxicRes 150 ;
+    ds3:characterName "Rat"^^xsd:string ;
+    ds3:healthPoints 50 ;
+    ds3:packSize 8 ;
+    ds3:respawns true ;
+    ds3:soulReward 10 ;
+    ds3:spawnLocation ds3:area_004 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_023 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Giant Crab"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 600 ;
+    ds3:spawnLocation ds3:area_005 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_024 a ds3:Enemy ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Rock Lizard"^^xsd:string ;
+    ds3:healthPoints 1000 ;
+    ds3:packSize 2 ;
+    ds3:respawns true ;
+    ds3:soulReward 800 ;
+    ds3:spawnLocation ds3:area_018 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_025 a ds3:Enemy ;
+    ds3:BleedRes 250 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 180 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Elder Ghru"^^xsd:string ;
+    ds3:healthPoints 800 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1000 ;
+    ds3:spawnLocation ds3:area_007 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_026 a ds3:Enemy ;
+    ds3:BleedRes 200 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 5 ;
+    ds3:MagicAbsorb 10 ;
+    ds3:PhysicalAbsorb 15 ;
+    ds3:PoisonRes 150 ;
+    ds3:ToxicRes 300 ;
+    ds3:characterName "Rotten Slug"^^xsd:string ;
+    ds3:healthPoints 300 ;
+    ds3:packSize 4 ;
+    ds3:respawns true ;
+    ds3:soulReward 150 ;
+    ds3:spawnLocation ds3:area_007 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_027 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 35 ;
+    ds3:PhysicalAbsorb 50 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Demon"^^xsd:string ;
+    ds3:healthPoints 2000 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 3000 ;
+    ds3:spawnLocation ds3:area_009 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:enemy_028 a ds3:Enemy ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Gargoyle"^^xsd:string ;
+    ds3:healthPoints 700 ;
+    ds3:packSize 2 ;
+    ds3:respawns true ;
+    ds3:soulReward 800 ;
+    ds3:spawnLocation ds3:area_012 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:enemy_029 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 35 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Hand Ogre"^^xsd:string ;
+    ds3:healthPoints 1500 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1000 ;
+    ds3:spawnLocation ds3:area_004 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_030 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Pus of Man"^^xsd:string ;
+    ds3:healthPoints 600 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 500 ;
+    ds3:spawnLocation ds3:area_003 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_031 a ds3:Enemy ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Lycanthrope"^^xsd:string ;
+    ds3:healthPoints 700 ;
+    ds3:packSize 2 ;
+    ds3:respawns true ;
+    ds3:soulReward 600 ;
+    ds3:spawnLocation ds3:area_011 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_032 a ds3:Enemy ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Monstrosity of Sin"^^xsd:string ;
+    ds3:healthPoints 800 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 700 ;
+    ds3:spawnLocation ds3:area_012 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_033 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 30 ;
+    ds3:FireAbsorb 35 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 30 ;
+    ds3:PhysicalAbsorb 45 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Ringed Knight"^^xsd:string ;
+    ds3:healthPoints 1200 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 2000 ;
+    ds3:spawnLocation ds3:area_022 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_034 a ds3:Enemy ;
+    ds3:BleedRes 450 ;
+    ds3:CurseRes 750 ;
+    ds3:DarkAbsorb 35 ;
+    ds3:FireAbsorb 40 ;
+    ds3:FrostRes 300 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 35 ;
+    ds3:PhysicalAbsorb 50 ;
+    ds3:PoisonRes 350 ;
+    ds3:ToxicRes 550 ;
+    ds3:characterName "Harald Legion Knight"^^xsd:string ;
+    ds3:healthPoints 1500 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 2500 ;
+    ds3:spawnLocation ds3:area_022 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:enemy_035 a ds3:Enemy ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 35 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Millwood Knight"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:packSize 1 ;
+    ds3:respawns true ;
+    ds3:soulReward 1500 ;
+    ds3:spawnLocation ds3:area_020 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:gauntlets_001 a ds3:Gauntlets ;
+    ds3:armorWeight "2.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_001 ;
+    ds3:darkDefense "3.3"^^xsd:float ;
+    ds3:fireDefense "2.5"^^xsd:float ;
+    ds3:itemName "Fallen Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "2.9"^^xsd:float ;
+    ds3:magicDefense "2.6"^^xsd:float ;
+    ds3:physicalDefense "3.1"^^xsd:float ;
+    ds3:poise "2.1"^^xsd:float .
+
+ds3:gauntlets_002 a ds3:Gauntlets ;
+    ds3:armorWeight "3.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_002 ;
+    ds3:darkDefense "3.2"^^xsd:float ;
+    ds3:fireDefense "3.2"^^xsd:float ;
+    ds3:itemName "Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "2.9"^^xsd:float ;
+    ds3:magicDefense "2.9"^^xsd:float ;
+    ds3:physicalDefense "3.8"^^xsd:float ;
+    ds3:poise "2.8"^^xsd:float .
+
+ds3:gauntlets_003 a ds3:Gauntlets ;
+    ds3:armorWeight "3.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_003 ;
+    ds3:darkDefense "3.1"^^xsd:float ;
+    ds3:fireDefense "3.1"^^xsd:float ;
+    ds3:itemName "Elite Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.2"^^xsd:float ;
+    ds3:magicDefense "2.7"^^xsd:float ;
+    ds3:physicalDefense "3.6"^^xsd:float ;
+    ds3:poise "2.5"^^xsd:float .
+
+ds3:gauntlets_004 a ds3:Gauntlets ;
+    ds3:armorWeight "4.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_004 ;
+    ds3:darkDefense "3.3"^^xsd:float ;
+    ds3:fireDefense "3.3"^^xsd:float ;
+    ds3:itemName "Lothric Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.2"^^xsd:float ;
+    ds3:magicDefense "3.1"^^xsd:float ;
+    ds3:physicalDefense "4.0"^^xsd:float ;
+    ds3:poise "3.0"^^xsd:float .
+
+ds3:gauntlets_005 a ds3:Gauntlets ;
+    ds3:armorWeight "6.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_005 ;
+    ds3:darkDefense "4.7"^^xsd:float ;
+    ds3:fireDefense "6.2"^^xsd:float ;
+    ds3:itemName "Black Iron Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.2"^^xsd:float ;
+    ds3:magicDefense "3.3"^^xsd:float ;
+    ds3:physicalDefense "5.3"^^xsd:float ;
+    ds3:poise "6.8"^^xsd:float .
+
+ds3:gauntlets_006 a ds3:Gauntlets ;
+    ds3:armorWeight "8.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_006 ;
+    ds3:darkDefense "5.6"^^xsd:float ;
+    ds3:fireDefense "5.9"^^xsd:float ;
+    ds3:itemName "Havel Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "5.1"^^xsd:float ;
+    ds3:magicDefense "4.2"^^xsd:float ;
+    ds3:physicalDefense "5.8"^^xsd:float ;
+    ds3:poise "9.8"^^xsd:float .
+
+ds3:gauntlets_007 a ds3:Gauntlets ;
+    ds3:armorWeight "4.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_007 ;
+    ds3:darkDefense "3.7"^^xsd:float ;
+    ds3:fireDefense "3.5"^^xsd:float ;
+    ds3:itemName "Silver Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.8"^^xsd:float ;
+    ds3:magicDefense "3.3"^^xsd:float ;
+    ds3:physicalDefense "4.2"^^xsd:float ;
+    ds3:poise "3.8"^^xsd:float .
+
+ds3:gauntlets_008 a ds3:Gauntlets ;
+    ds3:armorWeight "5.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_008 ;
+    ds3:darkDefense "4.4"^^xsd:float ;
+    ds3:fireDefense "5.6"^^xsd:float ;
+    ds3:itemName "Black Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.7"^^xsd:float ;
+    ds3:magicDefense "3.1"^^xsd:float ;
+    ds3:physicalDefense "4.7"^^xsd:float ;
+    ds3:poise "5.3"^^xsd:float .
+
+ds3:gauntlets_009 a ds3:Gauntlets ;
+    ds3:armorWeight "6.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_009 ;
+    ds3:darkDefense "4.7"^^xsd:float ;
+    ds3:fireDefense "5.1"^^xsd:float ;
+    ds3:itemName "Cathedral Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.1"^^xsd:float ;
+    ds3:magicDefense "3.8"^^xsd:float ;
+    ds3:physicalDefense "5.6"^^xsd:float ;
+    ds3:poise "7.8"^^xsd:float .
+
+ds3:gauntlets_010 a ds3:Gauntlets ;
+    ds3:armorWeight "4.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_010 ;
+    ds3:darkDefense "4.1"^^xsd:float ;
+    ds3:fireDefense "4.2"^^xsd:float ;
+    ds3:itemName "Sunset Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.7"^^xsd:float ;
+    ds3:magicDefense "3.5"^^xsd:float ;
+    ds3:physicalDefense "4.5"^^xsd:float ;
+    ds3:poise "4.5"^^xsd:float .
+
+ds3:gauntlets_011 a ds3:Gauntlets ;
+    ds3:armorWeight "5.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_011 ;
+    ds3:darkDefense "4.2"^^xsd:float ;
+    ds3:fireDefense "4.4"^^xsd:float ;
+    ds3:itemName "Dragonslayer Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "5.1"^^xsd:float ;
+    ds3:magicDefense "3.8"^^xsd:float ;
+    ds3:physicalDefense "4.9"^^xsd:float ;
+    ds3:poise "5.5"^^xsd:float .
+
+ds3:gauntlets_012 a ds3:Gauntlets ;
+    ds3:armorWeight "4.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_012 ;
+    ds3:darkDefense "4.0"^^xsd:float ;
+    ds3:fireDefense "3.8"^^xsd:float ;
+    ds3:itemName "Nameless Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.2"^^xsd:float ;
+    ds3:magicDefense "3.7"^^xsd:float ;
+    ds3:physicalDefense "4.3"^^xsd:float ;
+    ds3:poise "4.1"^^xsd:float .
+
+ds3:gauntlets_013 a ds3:Gauntlets ;
+    ds3:armorWeight "2.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_013 ;
+    ds3:darkDefense "3.3"^^xsd:float ;
+    ds3:fireDefense "2.7"^^xsd:float ;
+    ds3:itemName "Eastern Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.2"^^xsd:float ;
+    ds3:magicDefense "3.5"^^xsd:float ;
+    ds3:physicalDefense "2.7"^^xsd:float ;
+    ds3:poise "1.7"^^xsd:float .
+
+ds3:gauntlets_014 a ds3:Gauntlets ;
+    ds3:armorWeight "1.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_014 ;
+    ds3:darkDefense "2.7"^^xsd:float ;
+    ds3:fireDefense "2.1"^^xsd:float ;
+    ds3:itemName "Assassin Gloves"^^xsd:string ;
+    ds3:lightningDefense "2.5"^^xsd:float ;
+    ds3:magicDefense "2.9"^^xsd:float ;
+    ds3:physicalDefense "1.8"^^xsd:float ;
+    ds3:poise "0.7"^^xsd:float .
+
+ds3:gauntlets_015 a ds3:Gauntlets ;
+    ds3:armorWeight "3.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_015 ;
+    ds3:darkDefense "3.7"^^xsd:float ;
+    ds3:fireDefense "3.1"^^xsd:float ;
+    ds3:itemName "Farron Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "2.9"^^xsd:float ;
+    ds3:magicDefense "3.3"^^xsd:float ;
+    ds3:physicalDefense "3.3"^^xsd:float ;
+    ds3:poise "2.3"^^xsd:float .
+
+ds3:gauntlets_016 a ds3:Gauntlets ;
+    ds3:armorWeight "3.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_016 ;
+    ds3:darkDefense "3.5"^^xsd:float ;
+    ds3:fireDefense "3.3"^^xsd:float ;
+    ds3:itemName "Undead Legion Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.1"^^xsd:float ;
+    ds3:magicDefense "3.2"^^xsd:float ;
+    ds3:physicalDefense "3.5"^^xsd:float ;
+    ds3:poise "2.5"^^xsd:float .
+
+ds3:gauntlets_017 a ds3:Gauntlets ;
+    ds3:armorWeight "1.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_017 ;
+    ds3:darkDefense "2.5"^^xsd:float ;
+    ds3:fireDefense "4.2"^^xsd:float ;
+    ds3:itemName "Fire Witch Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "1.9"^^xsd:float ;
+    ds3:magicDefense "3.7"^^xsd:float ;
+    ds3:physicalDefense "2.0"^^xsd:float ;
+    ds3:poise "1.1"^^xsd:float .
+
+ds3:gauntlets_018 a ds3:Gauntlets ;
+    ds3:armorWeight "2.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_018 ;
+    ds3:darkDefense "3.2"^^xsd:float ;
+    ds3:fireDefense "2.7"^^xsd:float ;
+    ds3:itemName "Dancer Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.3"^^xsd:float ;
+    ds3:magicDefense "3.8"^^xsd:float ;
+    ds3:physicalDefense "2.9"^^xsd:float ;
+    ds3:poise "1.6"^^xsd:float .
+
+ds3:gauntlets_019 a ds3:Gauntlets ;
+    ds3:armorWeight "4.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_019 ;
+    ds3:darkDefense "4.1"^^xsd:float ;
+    ds3:fireDefense "3.8"^^xsd:float ;
+    ds3:itemName "Drakeblood Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.7"^^xsd:float ;
+    ds3:magicDefense "3.5"^^xsd:float ;
+    ds3:physicalDefense "4.1"^^xsd:float ;
+    ds3:poise "3.6"^^xsd:float .
+
+ds3:gauntlets_020 a ds3:Gauntlets ;
+    ds3:armorWeight "7.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_020 ;
+    ds3:darkDefense "5.9"^^xsd:float ;
+    ds3:fireDefense "5.2"^^xsd:float ;
+    ds3:itemName "Ringed Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.4"^^xsd:float ;
+    ds3:magicDefense "4.2"^^xsd:float ;
+    ds3:physicalDefense "5.4"^^xsd:float ;
+    ds3:poise "8.4"^^xsd:float .
+
+ds3:gauntlets_021 a ds3:Gauntlets ;
+    ds3:armorWeight "8.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_021 ;
+    ds3:darkDefense "6.3"^^xsd:float ;
+    ds3:fireDefense "5.5"^^xsd:float ;
+    ds3:itemName "Harald Legion Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.6"^^xsd:float ;
+    ds3:magicDefense "4.5"^^xsd:float ;
+    ds3:physicalDefense "5.8"^^xsd:float ;
+    ds3:poise "9.6"^^xsd:float .
+
+ds3:gauntlets_022 a ds3:Gauntlets ;
+    ds3:armorWeight "6.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_022 ;
+    ds3:darkDefense "5.0"^^xsd:float ;
+    ds3:fireDefense "4.7"^^xsd:float ;
+    ds3:itemName "Millwood Knight Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.2"^^xsd:float ;
+    ds3:magicDefense "4.0"^^xsd:float ;
+    ds3:physicalDefense "5.0"^^xsd:float ;
+    ds3:poise "7.1"^^xsd:float .
+
+ds3:gauntlets_023 a ds3:Gauntlets ;
+    ds3:armorWeight "3.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_023 ;
+    ds3:darkDefense "3.7"^^xsd:float ;
+    ds3:fireDefense "3.7"^^xsd:float ;
+    ds3:itemName "Brass Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "3.4"^^xsd:float ;
+    ds3:magicDefense "3.2"^^xsd:float ;
+    ds3:physicalDefense "3.8"^^xsd:float ;
+    ds3:poise "3.2"^^xsd:float .
+
+ds3:gauntlets_024 a ds3:Gauntlets ;
+    ds3:armorWeight "6.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_024 ;
+    ds3:darkDefense "5.2"^^xsd:float ;
+    ds3:fireDefense "5.0"^^xsd:float ;
+    ds3:itemName "Catarina Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.4"^^xsd:float ;
+    ds3:magicDefense "4.2"^^xsd:float ;
+    ds3:physicalDefense "5.1"^^xsd:float ;
+    ds3:poise "7.4"^^xsd:float .
+
+ds3:gauntlets_025 a ds3:Gauntlets ;
+    ds3:armorWeight "5.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_025 ;
+    ds3:darkDefense "4.6"^^xsd:float ;
+    ds3:fireDefense "4.4"^^xsd:float ;
+    ds3:itemName "Exile Gauntlets"^^xsd:string ;
+    ds3:lightningDefense "4.0"^^xsd:float ;
+    ds3:magicDefense "3.7"^^xsd:float ;
+    ds3:physicalDefense "4.7"^^xsd:float ;
+    ds3:poise "5.9"^^xsd:float .
+
+ds3:helmet_001 a ds3:Helmet ;
+    ds3:armorWeight "3.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_001 ;
+    ds3:darkDefense "4.6"^^xsd:float ;
+    ds3:fireDefense "3.2"^^xsd:float ;
+    ds3:itemName "Fallen Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "4.0"^^xsd:float ;
+    ds3:magicDefense "3.6"^^xsd:float ;
+    ds3:physicalDefense "4.3"^^xsd:float ;
+    ds3:poise "2.3"^^xsd:float .
+
+ds3:helmet_002 a ds3:Helmet ;
+    ds3:armorWeight "5.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_002 ;
+    ds3:darkDefense "4.2"^^xsd:float ;
+    ds3:fireDefense "4.2"^^xsd:float ;
+    ds3:itemName "Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "3.8"^^xsd:float ;
+    ds3:magicDefense "3.8"^^xsd:float ;
+    ds3:physicalDefense "5.3"^^xsd:float ;
+    ds3:poise "3.1"^^xsd:float .
+
+ds3:helmet_003 a ds3:Helmet ;
+    ds3:armorWeight "4.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_003 ;
+    ds3:darkDefense "4.0"^^xsd:float ;
+    ds3:fireDefense "4.0"^^xsd:float ;
+    ds3:itemName "Elite Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "4.2"^^xsd:float ;
+    ds3:magicDefense "3.6"^^xsd:float ;
+    ds3:physicalDefense "5.0"^^xsd:float ;
+    ds3:poise "2.8"^^xsd:float .
+
+ds3:helmet_004 a ds3:Helmet ;
+    ds3:armorWeight "5.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_004 ;
+    ds3:darkDefense "4.4"^^xsd:float ;
+    ds3:fireDefense "4.4"^^xsd:float ;
+    ds3:itemName "Lothric Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "4.2"^^xsd:float ;
+    ds3:magicDefense "4.0"^^xsd:float ;
+    ds3:physicalDefense "5.5"^^xsd:float ;
+    ds3:poise "3.3"^^xsd:float .
+
+ds3:helmet_005 a ds3:Helmet ;
+    ds3:armorWeight "8.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_005 ;
+    ds3:darkDefense "6.2"^^xsd:float ;
+    ds3:fireDefense "8.1"^^xsd:float ;
+    ds3:itemName "Black Iron Helm"^^xsd:string ;
+    ds3:lightningDefense "5.5"^^xsd:float ;
+    ds3:magicDefense "4.4"^^xsd:float ;
+    ds3:physicalDefense "7.3"^^xsd:float ;
+    ds3:poise "7.5"^^xsd:float .
+
+ds3:helmet_006 a ds3:Helmet ;
+    ds3:armorWeight "11.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_006 ;
+    ds3:darkDefense "7.3"^^xsd:float ;
+    ds3:fireDefense "7.7"^^xsd:float ;
+    ds3:itemName "Havel Helm"^^xsd:string ;
+    ds3:lightningDefense "6.6"^^xsd:float ;
+    ds3:magicDefense "5.5"^^xsd:float ;
+    ds3:physicalDefense "8.1"^^xsd:float ;
+    ds3:poise "10.8"^^xsd:float .
+
+ds3:helmet_007 a ds3:Helmet ;
+    ds3:armorWeight "5.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_007 ;
+    ds3:darkDefense "4.8"^^xsd:float ;
+    ds3:fireDefense "4.6"^^xsd:float ;
+    ds3:itemName "Silver Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "5.0"^^xsd:float ;
+    ds3:magicDefense "4.4"^^xsd:float ;
+    ds3:physicalDefense "5.8"^^xsd:float ;
+    ds3:poise "4.2"^^xsd:float .
+
+ds3:helmet_008 a ds3:Helmet ;
+    ds3:armorWeight "6.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_008 ;
+    ds3:darkDefense "5.7"^^xsd:float ;
+    ds3:fireDefense "7.3"^^xsd:float ;
+    ds3:itemName "Black Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "4.8"^^xsd:float ;
+    ds3:magicDefense "4.0"^^xsd:float ;
+    ds3:physicalDefense "6.5"^^xsd:float ;
+    ds3:poise "5.8"^^xsd:float .
+
+ds3:helmet_009 a ds3:Helmet ;
+    ds3:armorWeight "8.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_009 ;
+    ds3:darkDefense "6.2"^^xsd:float ;
+    ds3:fireDefense "6.6"^^xsd:float ;
+    ds3:itemName "Cathedral Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "5.3"^^xsd:float ;
+    ds3:magicDefense "5.0"^^xsd:float ;
+    ds3:physicalDefense "7.7"^^xsd:float ;
+    ds3:poise "8.6"^^xsd:float .
+
+ds3:helmet_010 a ds3:Helmet ;
+    ds3:armorWeight "6.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_010 ;
+    ds3:darkDefense "5.3"^^xsd:float ;
+    ds3:fireDefense "5.5"^^xsd:float ;
+    ds3:itemName "Sunset Helm"^^xsd:string ;
+    ds3:lightningDefense "4.8"^^xsd:float ;
+    ds3:magicDefense "4.6"^^xsd:float ;
+    ds3:physicalDefense "6.2"^^xsd:float ;
+    ds3:poise "4.9"^^xsd:float .
+
+ds3:helmet_011 a ds3:Helmet ;
+    ds3:armorWeight "7.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_011 ;
+    ds3:darkDefense "5.5"^^xsd:float ;
+    ds3:fireDefense "5.7"^^xsd:float ;
+    ds3:itemName "Dragonslayer Helm"^^xsd:string ;
+    ds3:lightningDefense "6.6"^^xsd:float ;
+    ds3:magicDefense "5.0"^^xsd:float ;
+    ds3:physicalDefense "6.8"^^xsd:float ;
+    ds3:poise "6.1"^^xsd:float .
+
+ds3:helmet_012 a ds3:Helmet ;
+    ds3:armorWeight "5.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_012 ;
+    ds3:darkDefense "5.2"^^xsd:float ;
+    ds3:fireDefense "5.0"^^xsd:float ;
+    ds3:itemName "Nameless Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "5.5"^^xsd:float ;
+    ds3:magicDefense "4.8"^^xsd:float ;
+    ds3:physicalDefense "5.9"^^xsd:float ;
+    ds3:poise "4.5"^^xsd:float .
+
+ds3:helmet_013 a ds3:Helmet ;
+    ds3:armorWeight "3.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_013 ;
+    ds3:darkDefense "4.4"^^xsd:float ;
+    ds3:fireDefense "3.5"^^xsd:float ;
+    ds3:itemName "Eastern Helm"^^xsd:string ;
+    ds3:lightningDefense "4.2"^^xsd:float ;
+    ds3:magicDefense "4.6"^^xsd:float ;
+    ds3:physicalDefense "3.8"^^xsd:float ;
+    ds3:poise "1.9"^^xsd:float .
+
+ds3:helmet_014 a ds3:Helmet ;
+    ds3:armorWeight "1.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_014 ;
+    ds3:darkDefense "3.5"^^xsd:float ;
+    ds3:fireDefense "2.8"^^xsd:float ;
+    ds3:itemName "Assassin Hood"^^xsd:string ;
+    ds3:lightningDefense "3.2"^^xsd:float ;
+    ds3:magicDefense "3.8"^^xsd:float ;
+    ds3:physicalDefense "2.5"^^xsd:float ;
+    ds3:poise "0.8"^^xsd:float .
+
+ds3:helmet_015 a ds3:Helmet ;
+    ds3:armorWeight "4.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_015 ;
+    ds3:darkDefense "4.8"^^xsd:float ;
+    ds3:fireDefense "4.0"^^xsd:float ;
+    ds3:itemName "Farron Helm"^^xsd:string ;
+    ds3:lightningDefense "3.8"^^xsd:float ;
+    ds3:magicDefense "4.4"^^xsd:float ;
+    ds3:physicalDefense "4.6"^^xsd:float ;
+    ds3:poise "2.5"^^xsd:float .
+
+ds3:helmet_016 a ds3:Helmet ;
+    ds3:armorWeight "4.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_016 ;
+    ds3:darkDefense "4.6"^^xsd:float ;
+    ds3:fireDefense "4.4"^^xsd:float ;
+    ds3:itemName "Undead Legion Helm"^^xsd:string ;
+    ds3:lightningDefense "4.0"^^xsd:float ;
+    ds3:magicDefense "4.2"^^xsd:float ;
+    ds3:physicalDefense "4.8"^^xsd:float ;
+    ds3:poise "2.7"^^xsd:float .
+
+ds3:helmet_017 a ds3:Helmet ;
+    ds3:armorWeight "2.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_017 ;
+    ds3:darkDefense "3.2"^^xsd:float ;
+    ds3:fireDefense "5.5"^^xsd:float ;
+    ds3:itemName "Fire Witch Helm"^^xsd:string ;
+    ds3:lightningDefense "2.5"^^xsd:float ;
+    ds3:magicDefense "4.8"^^xsd:float ;
+    ds3:physicalDefense "2.8"^^xsd:float ;
+    ds3:poise "1.2"^^xsd:float .
+
+ds3:helmet_018 a ds3:Helmet ;
+    ds3:armorWeight "3.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_018 ;
+    ds3:darkDefense "4.2"^^xsd:float ;
+    ds3:fireDefense "3.6"^^xsd:float ;
+    ds3:itemName "Dancer Crown"^^xsd:string ;
+    ds3:lightningDefense "4.4"^^xsd:float ;
+    ds3:magicDefense "5.0"^^xsd:float ;
+    ds3:physicalDefense "4.0"^^xsd:float ;
+    ds3:poise "1.8"^^xsd:float .
+
+ds3:helmet_019 a ds3:Helmet ;
+    ds3:armorWeight "5.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_019 ;
+    ds3:darkDefense "5.3"^^xsd:float ;
+    ds3:fireDefense "5.0"^^xsd:float ;
+    ds3:itemName "Drakeblood Helm"^^xsd:string ;
+    ds3:lightningDefense "6.2"^^xsd:float ;
+    ds3:magicDefense "4.6"^^xsd:float ;
+    ds3:physicalDefense "5.7"^^xsd:float ;
+    ds3:poise "4.0"^^xsd:float .
+
+ds3:helmet_020 a ds3:Helmet ;
+    ds3:armorWeight "9.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_020 ;
+    ds3:darkDefense "7.7"^^xsd:float ;
+    ds3:fireDefense "6.8"^^xsd:float ;
+    ds3:itemName "Ringed Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "5.7"^^xsd:float ;
+    ds3:magicDefense "5.5"^^xsd:float ;
+    ds3:physicalDefense "7.5"^^xsd:float ;
+    ds3:poise "9.2"^^xsd:float .
+
+ds3:helmet_021 a ds3:Helmet ;
+    ds3:armorWeight "10.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_021 ;
+    ds3:darkDefense "8.2"^^xsd:float ;
+    ds3:fireDefense "7.2"^^xsd:float ;
+    ds3:itemName "Harald Legion Helm"^^xsd:string ;
+    ds3:lightningDefense "6.0"^^xsd:float ;
+    ds3:magicDefense "5.8"^^xsd:float ;
+    ds3:physicalDefense "8.0"^^xsd:float ;
+    ds3:poise "10.5"^^xsd:float .
+
+ds3:helmet_022 a ds3:Helmet ;
+    ds3:armorWeight "8.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_022 ;
+    ds3:darkDefense "6.5"^^xsd:float ;
+    ds3:fireDefense "6.2"^^xsd:float ;
+    ds3:itemName "Millwood Knight Helm"^^xsd:string ;
+    ds3:lightningDefense "5.5"^^xsd:float ;
+    ds3:magicDefense "5.2"^^xsd:float ;
+    ds3:physicalDefense "6.9"^^xsd:float ;
+    ds3:poise "7.8"^^xsd:float .
+
+ds3:helmet_023 a ds3:Helmet ;
+    ds3:armorWeight "4.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_023 ;
+    ds3:darkDefense "4.9"^^xsd:float ;
+    ds3:fireDefense "4.8"^^xsd:float ;
+    ds3:itemName "Brass Helm"^^xsd:string ;
+    ds3:lightningDefense "4.5"^^xsd:float ;
+    ds3:magicDefense "4.2"^^xsd:float ;
+    ds3:physicalDefense "5.2"^^xsd:float ;
+    ds3:poise "3.5"^^xsd:float .
+
+ds3:helmet_024 a ds3:Helmet ;
+    ds3:armorWeight "8.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_024 ;
+    ds3:darkDefense "6.8"^^xsd:float ;
+    ds3:fireDefense "6.5"^^xsd:float ;
+    ds3:itemName "Catarina Helm"^^xsd:string ;
+    ds3:lightningDefense "5.8"^^xsd:float ;
+    ds3:magicDefense "5.5"^^xsd:float ;
+    ds3:physicalDefense "7.0"^^xsd:float ;
+    ds3:poise "8.0"^^xsd:float .
+
+ds3:helmet_025 a ds3:Helmet ;
+    ds3:armorWeight "7.0"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_025 ;
+    ds3:darkDefense "6.0"^^xsd:float ;
+    ds3:fireDefense "5.8"^^xsd:float ;
+    ds3:itemName "Exile Mask"^^xsd:string ;
+    ds3:lightningDefense "5.2"^^xsd:float ;
+    ds3:magicDefense "4.9"^^xsd:float ;
+    ds3:physicalDefense "6.5"^^xsd:float ;
+    ds3:poise "6.5"^^xsd:float .
+
+ds3:key_002 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Lift Chamber Key"^^xsd:string ;
+    ds3:opensLocation ds3:area_003 .
+
+ds3:key_003 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Contraption Key"^^xsd:string ;
+    ds3:opensLocation ds3:area_012 .
+
+ds3:key_004 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Small Doll"^^xsd:string ;
+    ds3:opensLocation ds3:area_010 .
+
+ds3:leggings_001 a ds3:Leggings ;
+    ds3:armorWeight "6.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_001 ;
+    ds3:darkDefense "8.0"^^xsd:float ;
+    ds3:fireDefense "5.9"^^xsd:float ;
+    ds3:itemName "Fallen Knight Trousers"^^xsd:string ;
+    ds3:lightningDefense "7.0"^^xsd:float ;
+    ds3:magicDefense "6.3"^^xsd:float ;
+    ds3:physicalDefense "7.5"^^xsd:float ;
+    ds3:poise "5.0"^^xsd:float .
+
+ds3:leggings_002 a ds3:Leggings ;
+    ds3:armorWeight "9.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_002 ;
+    ds3:darkDefense "7.7"^^xsd:float ;
+    ds3:fireDefense "7.7"^^xsd:float ;
+    ds3:itemName "Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "6.9"^^xsd:float ;
+    ds3:magicDefense "6.9"^^xsd:float ;
+    ds3:physicalDefense "9.3"^^xsd:float ;
+    ds3:poise "6.8"^^xsd:float .
+
+ds3:leggings_003 a ds3:Leggings ;
+    ds3:armorWeight "8.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_003 ;
+    ds3:darkDefense "7.4"^^xsd:float ;
+    ds3:fireDefense "7.4"^^xsd:float ;
+    ds3:itemName "Elite Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "7.7"^^xsd:float ;
+    ds3:magicDefense "6.6"^^xsd:float ;
+    ds3:physicalDefense "8.7"^^xsd:float ;
+    ds3:poise "6.1"^^xsd:float .
+
+ds3:leggings_004 a ds3:Leggings ;
+    ds3:armorWeight "9.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_004 ;
+    ds3:darkDefense "8.1"^^xsd:float ;
+    ds3:fireDefense "8.1"^^xsd:float ;
+    ds3:itemName "Lothric Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "7.7"^^xsd:float ;
+    ds3:magicDefense "7.4"^^xsd:float ;
+    ds3:physicalDefense "9.6"^^xsd:float ;
+    ds3:poise "7.3"^^xsd:float .
+
+ds3:leggings_005 a ds3:Leggings ;
+    ds3:armorWeight "15.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_005 ;
+    ds3:darkDefense "11.4"^^xsd:float ;
+    ds3:fireDefense "14.9"^^xsd:float ;
+    ds3:itemName "Black Iron Leggings"^^xsd:string ;
+    ds3:lightningDefense "10.1"^^xsd:float ;
+    ds3:magicDefense "8.1"^^xsd:float ;
+    ds3:physicalDefense "12.8"^^xsd:float ;
+    ds3:poise "16.4"^^xsd:float .
+
+ds3:leggings_006 a ds3:Leggings ;
+    ds3:armorWeight "20.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_006 ;
+    ds3:darkDefense "13.5"^^xsd:float ;
+    ds3:fireDefense "14.2"^^xsd:float ;
+    ds3:itemName "Havel Leggings"^^xsd:string ;
+    ds3:lightningDefense "12.2"^^xsd:float ;
+    ds3:magicDefense "10.1"^^xsd:float ;
+    ds3:physicalDefense "14.1"^^xsd:float ;
+    ds3:poise "23.7"^^xsd:float .
+
+ds3:leggings_007 a ds3:Leggings ;
+    ds3:armorWeight "10.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_007 ;
+    ds3:darkDefense "8.8"^^xsd:float ;
+    ds3:fireDefense "8.5"^^xsd:float ;
+    ds3:itemName "Silver Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "9.3"^^xsd:float ;
+    ds3:magicDefense "8.1"^^xsd:float ;
+    ds3:physicalDefense "10.1"^^xsd:float ;
+    ds3:poise "9.3"^^xsd:float .
+
+ds3:leggings_008 a ds3:Leggings ;
+    ds3:armorWeight "12.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_008 ;
+    ds3:darkDefense "10.5"^^xsd:float ;
+    ds3:fireDefense "13.5"^^xsd:float ;
+    ds3:itemName "Black Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "8.8"^^xsd:float ;
+    ds3:magicDefense "7.4"^^xsd:float ;
+    ds3:physicalDefense "11.4"^^xsd:float ;
+    ds3:poise "12.7"^^xsd:float .
+
+ds3:leggings_009 a ds3:Leggings ;
+    ds3:armorWeight "16.4"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_009 ;
+    ds3:darkDefense "11.4"^^xsd:float ;
+    ds3:fireDefense "12.2"^^xsd:float ;
+    ds3:itemName "Cathedral Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "9.8"^^xsd:float ;
+    ds3:magicDefense "9.3"^^xsd:float ;
+    ds3:physicalDefense "13.5"^^xsd:float ;
+    ds3:poise "18.9"^^xsd:float .
+
+ds3:leggings_010 a ds3:Leggings ;
+    ds3:armorWeight "11.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_010 ;
+    ds3:darkDefense "9.8"^^xsd:float ;
+    ds3:fireDefense "10.1"^^xsd:float ;
+    ds3:itemName "Sunset Leggings"^^xsd:string ;
+    ds3:lightningDefense "8.8"^^xsd:float ;
+    ds3:magicDefense "8.5"^^xsd:float ;
+    ds3:physicalDefense "10.8"^^xsd:float ;
+    ds3:poise "10.8"^^xsd:float .
+
+ds3:leggings_011 a ds3:Leggings ;
+    ds3:armorWeight "13.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_011 ;
+    ds3:darkDefense "10.1"^^xsd:float ;
+    ds3:fireDefense "10.5"^^xsd:float ;
+    ds3:itemName "Dragonslayer Leggings"^^xsd:string ;
+    ds3:lightningDefense "12.2"^^xsd:float ;
+    ds3:magicDefense "9.3"^^xsd:float ;
+    ds3:physicalDefense "11.9"^^xsd:float ;
+    ds3:poise "13.4"^^xsd:float .
+
+ds3:leggings_012 a ds3:Leggings ;
+    ds3:armorWeight "10.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_012 ;
+    ds3:darkDefense "9.6"^^xsd:float ;
+    ds3:fireDefense "9.3"^^xsd:float ;
+    ds3:itemName "Nameless Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "10.1"^^xsd:float ;
+    ds3:magicDefense "8.8"^^xsd:float ;
+    ds3:physicalDefense "10.3"^^xsd:float ;
+    ds3:poise "9.9"^^xsd:float .
+
+ds3:leggings_013 a ds3:Leggings ;
+    ds3:armorWeight "5.7"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_013 ;
+    ds3:darkDefense "8.1"^^xsd:float ;
+    ds3:fireDefense "6.4"^^xsd:float ;
+    ds3:itemName "Eastern Leggings"^^xsd:string ;
+    ds3:lightningDefense "7.7"^^xsd:float ;
+    ds3:magicDefense "8.5"^^xsd:float ;
+    ds3:physicalDefense "6.6"^^xsd:float ;
+    ds3:poise "4.2"^^xsd:float .
+
+ds3:leggings_014 a ds3:Leggings ;
+    ds3:armorWeight "3.5"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_014 ;
+    ds3:darkDefense "6.4"^^xsd:float ;
+    ds3:fireDefense "5.1"^^xsd:float ;
+    ds3:itemName "Assassin Trousers"^^xsd:string ;
+    ds3:lightningDefense "5.9"^^xsd:float ;
+    ds3:magicDefense "6.9"^^xsd:float ;
+    ds3:physicalDefense "4.3"^^xsd:float ;
+    ds3:poise "1.8"^^xsd:float .
+
+ds3:leggings_015 a ds3:Leggings ;
+    ds3:armorWeight "7.8"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_015 ;
+    ds3:darkDefense "8.8"^^xsd:float ;
+    ds3:fireDefense "7.4"^^xsd:float ;
+    ds3:itemName "Farron Leggings"^^xsd:string ;
+    ds3:lightningDefense "6.9"^^xsd:float ;
+    ds3:magicDefense "8.1"^^xsd:float ;
+    ds3:physicalDefense "8.0"^^xsd:float ;
+    ds3:poise "5.5"^^xsd:float .
+
+ds3:leggings_016 a ds3:Leggings ;
+    ds3:armorWeight "8.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_016 ;
+    ds3:darkDefense "8.5"^^xsd:float ;
+    ds3:fireDefense "8.1"^^xsd:float ;
+    ds3:itemName "Undead Legion Leggings"^^xsd:string ;
+    ds3:lightningDefense "7.4"^^xsd:float ;
+    ds3:magicDefense "7.7"^^xsd:float ;
+    ds3:physicalDefense "8.4"^^xsd:float ;
+    ds3:poise "5.9"^^xsd:float .
+
+ds3:leggings_017 a ds3:Leggings ;
+    ds3:armorWeight "4.3"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_017 ;
+    ds3:darkDefense "5.9"^^xsd:float ;
+    ds3:fireDefense "10.1"^^xsd:float ;
+    ds3:itemName "Fire Witch Leggings"^^xsd:string ;
+    ds3:lightningDefense "4.6"^^xsd:float ;
+    ds3:magicDefense "8.8"^^xsd:float ;
+    ds3:physicalDefense "4.9"^^xsd:float ;
+    ds3:poise "2.6"^^xsd:float .
+
+ds3:leggings_018 a ds3:Leggings ;
+    ds3:armorWeight "6.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_018 ;
+    ds3:darkDefense "7.7"^^xsd:float ;
+    ds3:fireDefense "6.6"^^xsd:float ;
+    ds3:itemName "Dancer Leggings"^^xsd:string ;
+    ds3:lightningDefense "8.1"^^xsd:float ;
+    ds3:magicDefense "9.3"^^xsd:float ;
+    ds3:physicalDefense "6.9"^^xsd:float ;
+    ds3:poise "4.0"^^xsd:float .
+
+ds3:leggings_019 a ds3:Leggings ;
+    ds3:armorWeight "10.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_019 ;
+    ds3:darkDefense "9.8"^^xsd:float ;
+    ds3:fireDefense "9.3"^^xsd:float ;
+    ds3:itemName "Drakeblood Leggings"^^xsd:string ;
+    ds3:lightningDefense "11.4"^^xsd:float ;
+    ds3:magicDefense "8.5"^^xsd:float ;
+    ds3:physicalDefense "9.9"^^xsd:float ;
+    ds3:poise "8.8"^^xsd:float .
+
+ds3:leggings_020 a ds3:Leggings ;
+    ds3:armorWeight "17.6"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_020 ;
+    ds3:darkDefense "14.2"^^xsd:float ;
+    ds3:fireDefense "12.5"^^xsd:float ;
+    ds3:itemName "Ringed Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "10.5"^^xsd:float ;
+    ds3:magicDefense "10.1"^^xsd:float ;
+    ds3:physicalDefense "13.1"^^xsd:float ;
+    ds3:poise "20.2"^^xsd:float .
+
+ds3:leggings_021 a ds3:Leggings ;
+    ds3:armorWeight "20.0"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_021 ;
+    ds3:darkDefense "15.1"^^xsd:float ;
+    ds3:fireDefense "13.3"^^xsd:float ;
+    ds3:itemName "Harald Legion Leggings"^^xsd:string ;
+    ds3:lightningDefense "11.1"^^xsd:float ;
+    ds3:magicDefense "10.7"^^xsd:float ;
+    ds3:physicalDefense "13.9"^^xsd:float ;
+    ds3:poise "23.1"^^xsd:float .
+
+ds3:leggings_022 a ds3:Leggings ;
+    ds3:armorWeight "15.2"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_022 ;
+    ds3:darkDefense "12.0"^^xsd:float ;
+    ds3:fireDefense "11.4"^^xsd:float ;
+    ds3:itemName "Millwood Knight Leggings"^^xsd:string ;
+    ds3:lightningDefense "10.1"^^xsd:float ;
+    ds3:magicDefense "9.6"^^xsd:float ;
+    ds3:physicalDefense "12.1"^^xsd:float ;
+    ds3:poise "17.1"^^xsd:float .
+
+ds3:leggings_023 a ds3:Leggings ;
+    ds3:armorWeight "9.1"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_023 ;
+    ds3:darkDefense "9.0"^^xsd:float ;
+    ds3:fireDefense "8.8"^^xsd:float ;
+    ds3:itemName "Brass Leggings"^^xsd:string ;
+    ds3:lightningDefense "8.3"^^xsd:float ;
+    ds3:magicDefense "7.7"^^xsd:float ;
+    ds3:physicalDefense "9.1"^^xsd:float ;
+    ds3:poise "7.7"^^xsd:float .
+
+ds3:leggings_024 a ds3:Leggings ;
+    ds3:armorWeight "15.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_024 ;
+    ds3:darkDefense "12.5"^^xsd:float ;
+    ds3:fireDefense "12.0"^^xsd:float ;
+    ds3:itemName "Catarina Leggings"^^xsd:string ;
+    ds3:lightningDefense "10.7"^^xsd:float ;
+    ds3:magicDefense "10.1"^^xsd:float ;
+    ds3:physicalDefense "12.2"^^xsd:float ;
+    ds3:poise "17.9"^^xsd:float .
+
+ds3:leggings_025 a ds3:Leggings ;
+    ds3:armorWeight "12.9"^^xsd:float ;
+    ds3:belongsToArmorSet ds3:armor_set_025 ;
+    ds3:darkDefense "11.1"^^xsd:float ;
+    ds3:fireDefense "10.7"^^xsd:float ;
+    ds3:itemName "Exile Leggings"^^xsd:string ;
+    ds3:lightningDefense "9.6"^^xsd:float ;
+    ds3:magicDefense "9.0"^^xsd:float ;
+    ds3:physicalDefense "11.4"^^xsd:float ;
+    ds3:poise "14.3"^^xsd:float .
+
+ds3:merchant_001 a ds3:Merchant ;
+    ds3:characterName "Shrine Handmaid"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_012 ;
+    ds3:healthPoints 500 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:sellsItem ds3:consumable_001,
+        ds3:consumable_002,
+        ds3:consumable_003,
+        ds3:consumable_004,
+        ds3:consumable_005,
+        ds3:consumable_011,
+        ds3:weapon_001,
+        ds3:weapon_002,
+        ds3:weapon_003,
+        ds3:weapon_004,
+        ds3:weapon_005,
+        ds3:weapon_006,
+        ds3:weapon_007 ;
+    ds3:shopInventorySize 150 ;
+    ds3:soulReward 0 .
+
+ds3:merchant_002 a ds3:Merchant ;
+    ds3:characterName "Greirat"^^xsd:string ;
+    ds3:healthPoints 800 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:sellsItem ds3:weapon_001,
+        ds3:weapon_002,
+        ds3:weapon_003,
+        ds3:weapon_004,
+        ds3:weapon_008,
+        ds3:weapon_009,
+        ds3:weapon_010,
+        ds3:weapon_013,
+        ds3:weapon_014,
+        ds3:weapon_015,
+        ds3:weapon_016,
+        ds3:weapon_020,
+        ds3:weapon_021 ;
+    ds3:shopInventorySize 45 ;
+    ds3:soulReward 500 .
+
+ds3:merchant_003 a ds3:Merchant ;
+    ds3:characterName "Patches"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_006 ;
+    ds3:sellsItem ds3:consumable_014,
+        ds3:consumable_015,
+        ds3:consumable_016,
+        ds3:consumable_017,
+        ds3:weapon_028,
+        ds3:weapon_029 ;
+    ds3:shopInventorySize 30 ;
+    ds3:soulReward 1000 .
+
+ds3:merchant_004 a ds3:Merchant ;
+    ds3:characterName "Cornyx"^^xsd:string ;
+    ds3:healthPoints 700 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:sellsItem ds3:consumable_006,
+        ds3:consumable_007,
+        ds3:consumable_008,
+        ds3:consumable_009,
+        ds3:consumable_010,
+        ds3:spell_025,
+        ds3:spell_026,
+        ds3:spell_027,
+        ds3:spell_028,
+        ds3:spell_029,
+        ds3:spell_030,
+        ds3:spell_031,
+        ds3:spell_032,
+        ds3:spell_033,
+        ds3:spell_034,
+        ds3:spell_035,
+        ds3:spell_036,
+        ds3:spell_037,
+        ds3:spell_038,
+        ds3:spell_039,
+        ds3:spell_040 ;
+    ds3:shopInventorySize 25 ;
+    ds3:soulReward 500 .
+
+ds3:merchant_005 a ds3:Merchant ;
+    ds3:characterName "Karla"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_011 ;
+    ds3:sellsItem ds3:spell_001,
+        ds3:spell_002,
+        ds3:spell_003,
+        ds3:spell_004,
+        ds3:spell_005,
+        ds3:spell_006,
+        ds3:spell_007,
+        ds3:spell_008,
+        ds3:spell_009,
+        ds3:spell_010,
+        ds3:spell_011,
+        ds3:spell_012 ;
+    ds3:shopInventorySize 20 ;
+    ds3:soulReward 1000 .
+
+ds3:merchant_006 a ds3:Merchant ;
+    ds3:characterName "Irina"^^xsd:string ;
+    ds3:healthPoints 500 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:sellsItem ds3:spell_013,
+        ds3:spell_014,
+        ds3:spell_015,
+        ds3:spell_016,
+        ds3:spell_017,
+        ds3:spell_018,
+        ds3:spell_019,
+        ds3:spell_020,
+        ds3:spell_021,
+        ds3:spell_022,
+        ds3:spell_023,
+        ds3:spell_024 ;
+    ds3:shopInventorySize 18 ;
+    ds3:soulReward 0 .
+
+ds3:merchant_007 a ds3:Merchant ;
+    ds3:characterName "Orbeck"^^xsd:string ;
+    ds3:healthPoints 800 ;
+    ds3:locatedIn ds3:area_005 ;
+    ds3:sellsItem ds3:spell_001,
+        ds3:spell_002,
+        ds3:spell_003,
+        ds3:spell_004,
+        ds3:spell_005,
+        ds3:spell_006,
+        ds3:spell_007,
+        ds3:spell_008,
+        ds3:spell_009,
+        ds3:spell_010,
+        ds3:spell_011,
+        ds3:spell_012 ;
+    ds3:shopInventorySize 22 ;
+    ds3:soulReward 1000 .
+
+ds3:merchant_008 a ds3:Merchant ;
+    ds3:characterName "Unbreakable Patches"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_006 ;
+    ds3:sellsItem ds3:consumable_014,
+        ds3:consumable_015,
+        ds3:consumable_016,
+        ds3:consumable_017,
+        ds3:weapon_028,
+        ds3:weapon_029 ;
+    ds3:shopInventorySize 35 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_007 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_008 ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Yuria of Londor"^^xsd:string ;
+    ds3:healthPoints 1100 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 2000 .
+
+ds3:npc_011 a ds3:NPC ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Eygon of Carim"^^xsd:string ;
+    ds3:healthPoints 1400 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_017 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_005 ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Ringfinger Leonhard"^^xsd:string ;
+    ds3:givesItem ds3:weapon_007 ;
+    ds3:healthPoints 1000 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_018 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_005 ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Yellowfinger Heysel"^^xsd:string ;
+    ds3:givesItem ds3:consumable_017 ;
+    ds3:healthPoints 1100 ;
+    ds3:locatedIn ds3:area_005 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_019 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Alva Seeker of the Spurned"^^xsd:string ;
+    ds3:healthPoints 1200 ;
+    ds3:locatedIn ds3:area_011 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_020 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Creighton the Wanderer"^^xsd:string ;
+    ds3:healthPoints 1300 ;
+    ds3:locatedIn ds3:area_011 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_021 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Fire Keeper"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_011 ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 0 .
+
+ds3:npc_022 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Blacksmith Andre"^^xsd:string ;
+    ds3:healthPoints 1200 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 500 .
+
+ds3:npc_023 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Shrine Handmaid"^^xsd:string ;
+    ds3:healthPoints 800 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 500 .
+
+ds3:npc_025 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_002 ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Company Captain Yorshka"^^xsd:string ;
+    ds3:givesItem ds3:weapon_010 ;
+    ds3:healthPoints 1000 ;
+    ds3:locatedIn ds3:area_013 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_026 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_006 ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Archdeacon McDonnell"^^xsd:string ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_010 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 800 .
+
+ds3:npc_027 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_005 ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Rosaria Mother of Rebirth"^^xsd:string ;
+    ds3:givesItem ds3:key_021 ;
+    ds3:healthPoints 1100 ;
+    ds3:locatedIn ds3:area_006 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_028 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Giant of the Undead Settlement"^^xsd:string ;
+    ds3:healthPoints 1500 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_032 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Filianore"^^xsd:string ;
+    ds3:healthPoints 500 ;
+    ds3:locatedIn ds3:area_022 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 0 .
+
+ds3:npc_034 a ds3:NPC ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Black Hand Gotthard"^^xsd:string ;
+    ds3:givesItem ds3:weapon_037 ;
+    ds3:healthPoints 1400 ;
+    ds3:locatedIn ds3:area_014 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_035 a ds3:NPC ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Sword Master"^^xsd:string ;
+    ds3:givesItem ds3:weapon_003 ;
+    ds3:healthPoints 1200 ;
+    ds3:locatedIn ds3:area_003 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_036 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_008 ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Pale Shade of Londor"^^xsd:string ;
+    ds3:givesItem ds3:weapon_019 ;
+    ds3:healthPoints 1100 ;
+    ds3:locatedIn ds3:area_011 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:quest_013 a ds3:Quest ;
+    ds3:dropkeyitem ds3:key_011 ;
+    ds3:isMissable true ;
+    ds3:leadsToEnding ds3:ending_002 ;
+    ds3:numberOfStages 3 ;
+    ds3:questName "Fire Keeper Questline"^^xsd:string .
+
+ds3:weapon_017 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_004 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Falchion"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 110 ;
+    ds3:requiredDexterity 13 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 9 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_018 a ds3:Weapon ;
+    ds3:EffectValue 15 ;
+    ds3:belongsToCategory ds3:wcat_004 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Scimitar"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 104 ;
+    ds3:requiredDexterity 13 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 7 ;
+    ds3:weaponWeight "2.5"^^xsd:float .
+
+ds3:weapon_022 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_006 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Uchigatana"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 115 ;
+    ds3:requiredDexterity 16 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 11 ;
+    ds3:weaponWeight "5.0"^^xsd:float .
+
+ds3:weapon_023 a ds3:Weapon ;
+    ds3:EffectValue 25 ;
+    ds3:belongsToCategory ds3:wcat_006 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Washing Pole"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 126 ;
+    ds3:requiredDexterity 16 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 18 ;
+    ds3:weaponWeight "8.5"^^xsd:float .
+
+ds3:weapon_024 a ds3:Weapon ;
+    ds3:EffectValue 30 ;
+    ds3:belongsToCategory ds3:wcat_006 ;
+    ds3:causesEffect ds3:effect_003 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "E/B/-/-"^^xsd:string ;
+    ds3:itemName "Chaos Blade"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 129 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "5.5"^^xsd:float .
+
+ds3:weapon_025 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_007 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/C/-/-"^^xsd:string ;
+    ds3:itemName "Estoc"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 99 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "4.0"^^xsd:float .
+
+ds3:weapon_026 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_007 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/B/-/-"^^xsd:string ;
+    ds3:itemName "Rapier"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 94 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 7 ;
+    ds3:weaponWeight "2.5"^^xsd:float .
+
+ds3:weapon_027 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_007 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/A/-/-"^^xsd:string ;
+    ds3:itemName "Ricard Rapier"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 99 ;
+    ds3:requiredDexterity 20 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_031 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_009 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:fireDamage 105 ;
+    ds3:hasScaling "C/E/-/-"^^xsd:string ;
+    ds3:itemName "Black Knight Greataxe"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 174 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 36 ;
+    ds3:weaponWeight "16.0"^^xsd:float .
+
+ds3:weapon_032 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_010 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Mace"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 114 ;
+    ds3:requiredDexterity 7 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 12 ;
+    ds3:weaponWeight "4.0"^^xsd:float .
+
+ds3:weapon_033 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_010 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/-/-/-"^^xsd:string ;
+    ds3:itemName "Reinforced Club"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 108 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "4.5"^^xsd:float .
+
+ds3:weapon_035 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_011 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/-/-/-"^^xsd:string ;
+    ds3:itemName "Great Club"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 157 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 28 ;
+    ds3:weaponWeight "12.5"^^xsd:float .
+
+ds3:weapon_036 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_012 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Spear"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 106 ;
+    ds3:requiredDexterity 11 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 11 ;
+    ds3:weaponWeight "4.5"^^xsd:float .
+
+ds3:weapon_039 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_013 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Pike"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 121 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 18 ;
+    ds3:weaponWeight "7.5"^^xsd:float .
+
+ds3:weapon_040 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_014 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Halberd"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 122 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "6.0"^^xsd:float .
+
+ds3:weapon_041 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_014 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Lucerne"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 118 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 15 ;
+    ds3:weaponWeight "6.0"^^xsd:float .
+
+ds3:weapon_042 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_014 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:fireDamage 100 ;
+    ds3:hasScaling "C/E/-/-"^^xsd:string ;
+    ds3:itemName "Black Knight Glaive"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 152 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 26 ;
+    ds3:weaponWeight "9.0"^^xsd:float .
+
+ds3:weapon_043 a ds3:Weapon ;
+    ds3:EffectValue 25 ;
+    ds3:belongsToCategory ds3:wcat_015 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/B/-/-"^^xsd:string ;
+    ds3:itemName "Corvian Great Scythe"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 115 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 18 ;
+    ds3:weaponWeight "6.5"^^xsd:float .
+
+ds3:weapon_044 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_015 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Great Scythe"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 115 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 14 ;
+    ds3:weaponWeight "6.0"^^xsd:float .
+
+ds3:weapon_045 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_016 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Whip"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 97 ;
+    ds3:requiredDexterity 13 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 7 ;
+    ds3:weaponWeight "2.0"^^xsd:float .
+
+ds3:weapon_046 a ds3:Weapon ;
+    ds3:EffectValue 15 ;
+    ds3:belongsToCategory ds3:wcat_016 ;
+    ds3:causesEffect ds3:effect_006 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_006 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Notched Whip"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 94 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 8 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_047 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_017 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Caestus"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 73 ;
+    ds3:requiredDexterity 8 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 5 ;
+    ds3:weaponWeight "0.5"^^xsd:float .
+
+ds3:weapon_049 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_018 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "E/B/-/-"^^xsd:string ;
+    ds3:itemName "Manikin Claws"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 82 ;
+    ds3:requiredDexterity 16 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 7 ;
+    ds3:weaponWeight "2.5"^^xsd:float .
+
+ds3:weapon_050 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_019 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Short Bow"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 65 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 7 ;
+    ds3:weaponWeight "1.5"^^xsd:float .
+
+ds3:weapon_051 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_019 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Longbow"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 75 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 9 ;
+    ds3:weaponWeight "2.5"^^xsd:float .
+
+ds3:weapon_052 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_019 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/A/-/-"^^xsd:string ;
+    ds3:itemName "Black Bow of Pharis"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 72 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 9 ;
+    ds3:weaponWeight "2.0"^^xsd:float .
+
+ds3:weapon_053 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_020 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Dragonslayer Greatbow"^^xsd:string ;
+    ds3:lightningDamage 75 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 125 ;
+    ds3:requiredDexterity 20 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 26 ;
+    ds3:weaponWeight "10.0"^^xsd:float .
+
+ds3:weapon_054 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_021 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Light Crossbow"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 85 ;
+    ds3:requiredDexterity 8 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_055 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_021 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Heavy Crossbow"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 105 ;
+    ds3:requiredDexterity 8 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 14 ;
+    ds3:weaponWeight "5.5"^^xsd:float .
+
+ds3:weapon_056 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_021 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Avelyn"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 85 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "7.0"^^xsd:float .
+
+ds3:weapon_057 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_022 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "-/-/C/-"^^xsd:string ;
+    ds3:itemName "Sorcerer Staff"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 40 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 10 ;
+    ds3:requiredStrength 6 ;
+    ds3:weaponWeight "2.5"^^xsd:float .
+
+ds3:weapon_058 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_022 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "-/-/S/-"^^xsd:string ;
+    ds3:itemName "Court Sorcerer Staff"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 48 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 50 ;
+    ds3:requiredStrength 8 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_059 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_023 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "-/-/-/C"^^xsd:string ;
+    ds3:itemName "Canvas Talisman"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 45 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 0 ;
+    ds3:weaponWeight "0.5"^^xsd:float .
+
+ds3:weapon_060 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_024 ;
+    ds3:causesEffect ds3:effect_002 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:fireDamage 130 ;
+    ds3:hasScaling "-/-/B/B"^^xsd:string ;
+    ds3:itemName "Pyromancy Flame"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 0 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 ;
+    ds3:requiredStrength 0 ;
+    ds3:weaponWeight "0.5"^^xsd:float .
+
+ds3:boss_001 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 20 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Iudex Gundyr"^^xsd:string ;
+    ds3:difficultyRating 3 ;
+    ds3:dropkeyitem ds3:key_009 ;
+    ds3:dropsItem ds3:boss_soul_001 ;
+    ds3:hasSoulItem ds3:boss_soul_001 ;
+    ds3:healthPoints 1037 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_001 ;
+    ds3:soulReward 3000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_002 a ds3:Boss ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 350 ;
+    ds3:characterName "Vordt of the Boreal Valley"^^xsd:string ;
+    ds3:difficultyRating 2 ;
+    ds3:dropkeyitem ds3:key_001 ;
+    ds3:dropsItem ds3:boss_soul_002 ;
+    ds3:hasSoulItem ds3:boss_soul_002 ;
+    ds3:healthPoints 1328 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_002 ;
+    ds3:soulReward 3000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_003 a ds3:Boss ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Curse-rotted Greatwood"^^xsd:string ;
+    ds3:difficultyRating 3 ;
+    ds3:dropsItem ds3:boss_soul_003 ;
+    ds3:hasSoulItem ds3:boss_soul_003 ;
+    ds3:healthPoints 3084 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_003 ;
+    ds3:soulReward 7000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_004 a ds3:Boss ;
+    ds3:BleedRes 250 ;
+    ds3:CurseRes 500 ;
+    ds3:DarkAbsorb 10 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 15 ;
+    ds3:PhysicalAbsorb 20 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 350 ;
+    ds3:characterName "Crystal Sage"^^xsd:string ;
+    ds3:difficultyRating 2 ;
+    ds3:dropsItem ds3:boss_soul_004 ;
+    ds3:hasSoulItem ds3:boss_soul_004 ;
+    ds3:healthPoints 1403 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_004 ;
+    ds3:soulReward 9000 ;
+    ds3:usesMagic ds3:spell_001,
+        ds3:spell_003 ;
+    ds3:weakTo ds3:damage_004 .
+
+ds3:boss_005 a ds3:Boss ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Deacons of the Deep"^^xsd:string ;
+    ds3:difficultyRating 2 ;
+    ds3:dropsItem ds3:boss_soul_005 ;
+    ds3:hasSoulItem ds3:boss_soul_005 ;
+    ds3:healthPoints 2269 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_005 ;
+    ds3:soulReward 13000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_006 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Abyss Watchers"^^xsd:string ;
+    ds3:difficultyRating 6 ;
+    ds3:dropkeyitem ds3:key_005 ;
+    ds3:dropsItem ds3:boss_soul_006 ;
+    ds3:hasSoulItem ds3:boss_soul_006 ;
+    ds3:healthPoints 4038 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_006 ;
+    ds3:soulReward 18000 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:boss_007 a ds3:Boss ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 30 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "High Lord Wolnir"^^xsd:string ;
+    ds3:difficultyRating 3 ;
+    ds3:dropsItem ds3:boss_soul_007 ;
+    ds3:hasSoulItem ds3:boss_soul_007 ;
+    ds3:healthPoints 8648 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_007 ;
+    ds3:soulReward 15000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_008 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Old Demon King"^^xsd:string ;
+    ds3:difficultyRating 4 ;
+    ds3:dropsItem ds3:boss_soul_008 ;
+    ds3:hasSoulItem ds3:boss_soul_008 ;
+    ds3:healthPoints 4504 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_008 ;
+    ds3:soulReward 15000 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:boss_009 a ds3:Boss ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Pontiff Sulyvahn"^^xsd:string ;
+    ds3:difficultyRating 8 ;
+    ds3:dropsItem ds3:boss_soul_009 ;
+    ds3:hasSoulItem ds3:boss_soul_009 ;
+    ds3:healthPoints 4006 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_009 ;
+    ds3:soulReward 26000 ;
+    ds3:usesMagic ds3:spell_047 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_010 a ds3:Boss ;
+    ds3:BleedRes 250 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 200 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Aldrich Devourer of Gods"^^xsd:string ;
+    ds3:difficultyRating 7 ;
+    ds3:dropkeyitem ds3:key_006 ;
+    ds3:dropsItem ds3:boss_soul_010 ;
+    ds3:hasSoulItem ds3:boss_soul_010 ;
+    ds3:healthPoints 5196 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_010 ;
+    ds3:soulReward 50000 ;
+    ds3:usesMagic ds3:spell_048 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_011 a ds3:Boss ;
+    ds3:BleedRes 500 ;
+    ds3:CurseRes 750 ;
+    ds3:DarkAbsorb 30 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 20 ;
+    ds3:MagicAbsorb 35 ;
+    ds3:PhysicalAbsorb 45 ;
+    ds3:PoisonRes 400 ;
+    ds3:ToxicRes 600 ;
+    ds3:characterName "Yhorm the Giant"^^xsd:string ;
+    ds3:difficultyRating 5 ;
+    ds3:dropkeyitem ds3:key_007 ;
+    ds3:dropsItem ds3:boss_soul_011 ;
+    ds3:hasSoulItem ds3:boss_soul_011 ;
+    ds3:healthPoints 27822 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_011 ;
+    ds3:soulReward 36000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_012 a ds3:Boss ;
+    ds3:BleedRes 600 ;
+    ds3:CurseRes 800 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 300 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 30 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 500 ;
+    ds3:ToxicRes 700 ;
+    ds3:characterName "Dancer of the Boreal Valley"^^xsd:string ;
+    ds3:difficultyRating 7 ;
+    ds3:dropkeyitem ds3:key_010 ;
+    ds3:dropsItem ds3:boss_soul_012 ;
+    ds3:hasSoulItem ds3:boss_soul_012 ;
+    ds3:healthPoints 3212 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_012 ;
+    ds3:soulReward 60000 ;
+    ds3:weakTo ds3:damage_005 .
+
+ds3:boss_013 a ds3:Boss ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Oceiros the Consumed King"^^xsd:string ;
+    ds3:difficultyRating 5 ;
+    ds3:dropkeyitem ds3:key_017 ;
+    ds3:dropsItem ds3:boss_soul_013 ;
+    ds3:hasSoulItem ds3:boss_soul_013 ;
+    ds3:healthPoints 3291 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_013 ;
+    ds3:soulReward 43000 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:boss_014 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Champion Gundyr"^^xsd:string ;
+    ds3:difficultyRating 6 ;
+    ds3:dropsItem ds3:boss_soul_014 ;
+    ds3:hasSoulItem ds3:boss_soul_014 ;
+    ds3:healthPoints 3595 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_014 ;
+    ds3:soulReward 45000 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:boss_015 a ds3:Boss ;
+    ds3:BleedRes 450 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 30 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 350 ;
+    ds3:ToxicRes 550 ;
+    ds3:characterName "Dragonslayer Armour"^^xsd:string ;
+    ds3:difficultyRating 6 ;
+    ds3:dropsItem ds3:boss_soul_015 ;
+    ds3:hasSoulItem ds3:boss_soul_015 ;
+    ds3:healthPoints 3451 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_015 ;
+    ds3:soulReward 48000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_016 a ds3:Boss ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Ancient Wyvern"^^xsd:string ;
+    ds3:difficultyRating 3 ;
+    ds3:dropsItem ds3:boss_soul_016 ;
+    ds3:hasSoulItem ds3:boss_soul_016 ;
+    ds3:healthPoints 7521 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_016 ;
+    ds3:soulReward 25000 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:boss_017 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Nameless King"^^xsd:string ;
+    ds3:difficultyRating 10 ;
+    ds3:dropsItem ds3:boss_soul_017 ;
+    ds3:hasSoulItem ds3:boss_soul_017 ;
+    ds3:healthPoints 8246 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_017 ;
+    ds3:soulReward 80000 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:boss_018 a ds3:Boss ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 15 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Lothric Prince"^^xsd:string ;
+    ds3:difficultyRating 8 ;
+    ds3:dropkeyitem ds3:key_008 ;
+    ds3:dropsItem ds3:boss_soul_018 ;
+    ds3:hasSoulItem ds3:boss_soul_018 ;
+    ds3:healthPoints 3194 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_018 ;
+    ds3:soulReward 85000 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:boss_019 a ds3:Boss ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 350 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Soul of Cinder"^^xsd:string ;
+    ds3:difficultyRating 9 ;
+    ds3:dropsItem ds3:boss_soul_019 ;
+    ds3:hasSoulItem ds3:boss_soul_019 ;
+    ds3:healthPoints 4146 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_019 ;
+    ds3:soulReward 100000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_020 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Sister Friede"^^xsd:string ;
+    ds3:difficultyRating 9 ;
+    ds3:dropsItem ds3:boss_soul_020 ;
+    ds3:hasSoulItem ds3:boss_soul_020 ;
+    ds3:healthPoints 7244 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_020 ;
+    ds3:soulReward 70000 ;
+    ds3:usesMagic ds3:spell_049 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_021 a ds3:Boss ;
+    ds3:BleedRes 300 ;
+    ds3:CurseRes 600 ;
+    ds3:DarkAbsorb 15 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 25 ;
+    ds3:PoisonRes 250 ;
+    ds3:ToxicRes 400 ;
+    ds3:characterName "Champion Gravetender"^^xsd:string ;
+    ds3:difficultyRating 4 ;
+    ds3:dropsItem ds3:boss_soul_021 ;
+    ds3:hasSoulItem ds3:boss_soul_021 ;
+    ds3:healthPoints 1347 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_021 ;
+    ds3:soulReward 15000 ;
+    ds3:weakTo ds3:damage_002 .
+
+ds3:boss_022 a ds3:Boss ;
+    ds3:BleedRes 400 ;
+    ds3:CurseRes 700 ;
+    ds3:DarkAbsorb 25 ;
+    ds3:FireAbsorb 20 ;
+    ds3:FrostRes 200 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 25 ;
+    ds3:PhysicalAbsorb 35 ;
+    ds3:PoisonRes 350 ;
+    ds3:ToxicRes 500 ;
+    ds3:characterName "Demon Prince"^^xsd:string ;
+    ds3:difficultyRating 8 ;
+    ds3:dropsItem ds3:boss_soul_022 ;
+    ds3:hasSoulItem ds3:boss_soul_022 ;
+    ds3:healthPoints 7015 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_022 ;
+    ds3:soulReward 75000 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:boss_023 a ds3:Boss ;
+    ds3:BleedRes 350 ;
+    ds3:CurseRes 650 ;
+    ds3:DarkAbsorb 20 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 150 ;
+    ds3:LightAbsorb 10 ;
+    ds3:MagicAbsorb 20 ;
+    ds3:PhysicalAbsorb 30 ;
+    ds3:PoisonRes 300 ;
+    ds3:ToxicRes 450 ;
+    ds3:characterName "Halflight Spear of Church"^^xsd:string ;
+    ds3:difficultyRating 5 ;
+    ds3:dropsItem ds3:boss_soul_023 ;
+    ds3:hasSoulItem ds3:boss_soul_023 ;
+    ds3:healthPoints 2570 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_023 ;
+    ds3:soulReward 20000 ;
+    ds3:weakTo ds3:damage_005 .
+
+ds3:boss_024 a ds3:Boss ;
+    ds3:BleedRes 600 ;
+    ds3:CurseRes 800 ;
+    ds3:DarkAbsorb 35 ;
+    ds3:FireAbsorb 30 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 35 ;
+    ds3:PhysicalAbsorb 45 ;
+    ds3:PoisonRes 500 ;
+    ds3:ToxicRes 700 ;
+    ds3:characterName "Darkeater Midir"^^xsd:string ;
+    ds3:difficultyRating 10 ;
+    ds3:dropsItem ds3:boss_soul_024 ;
+    ds3:hasSoulItem ds3:boss_soul_024 ;
+    ds3:healthPoints 15860 ;
+    ds3:isOptional true ;
+    ds3:locatedIn ds3:boss_arena_024 ;
+    ds3:soulReward 120000 ;
+    ds3:weakTo ds3:damage_003 .
+
+ds3:boss_arena_001 a ds3:BossArena ;
+    ds3:areaName "Iudex Gundyr Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_001 ;
+    ds3:containsBoss ds3:boss_001 .
+
+ds3:boss_arena_002 a ds3:BossArena ;
+    ds3:areaName "Vordt Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_003 ;
+    ds3:containsBoss ds3:boss_002 .
+
+ds3:boss_arena_003 a ds3:BossArena ;
+    ds3:areaName "Greatwood Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_004 ;
+    ds3:containsBoss ds3:boss_003 .
+
+ds3:boss_arena_004 a ds3:BossArena ;
+    ds3:areaName "Crystal Sage Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_005 ;
+    ds3:containsBoss ds3:boss_004 .
+
+ds3:boss_arena_005 a ds3:BossArena ;
+    ds3:areaName "Deacons Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_006 ;
+    ds3:containsBoss ds3:boss_005 .
+
+ds3:boss_arena_006 a ds3:BossArena ;
+    ds3:areaName "Abyss Watchers Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_007 ;
+    ds3:containsBoss ds3:boss_006 .
+
+ds3:boss_arena_007 a ds3:BossArena ;
+    ds3:areaName "Wolnir Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_008 ;
+    ds3:containsBoss ds3:boss_007 .
+
+ds3:boss_arena_008 a ds3:BossArena ;
+    ds3:areaName "Old Demon King Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_009 ;
+    ds3:containsBoss ds3:boss_008 .
+
+ds3:boss_arena_009 a ds3:BossArena ;
+    ds3:areaName "Pontiff Sulyvahn Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_010 ;
+    ds3:containsBoss ds3:boss_009 .
+
+ds3:boss_arena_010 a ds3:BossArena ;
+    ds3:areaName "Aldrich Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_013 ;
+    ds3:containsBoss ds3:boss_010 .
+
+ds3:boss_arena_011 a ds3:BossArena ;
+    ds3:areaName "Yhorm Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_012 ;
+    ds3:containsBoss ds3:boss_011 .
+
+ds3:boss_arena_012 a ds3:BossArena ;
+    ds3:areaName "Dancer Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_003 ;
+    ds3:containsBoss ds3:boss_012 .
+
+ds3:boss_arena_013 a ds3:BossArena ;
+    ds3:areaName "Oceiros Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_015 ;
+    ds3:containsBoss ds3:boss_013 .
+
+ds3:boss_arena_014 a ds3:BossArena ;
+    ds3:areaName "Champion Gundyr Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_016 ;
+    ds3:containsBoss ds3:boss_014 .
+
+ds3:boss_arena_015 a ds3:BossArena ;
+    ds3:areaName "Dragonslayer Armour Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_014 ;
+    ds3:containsBoss ds3:boss_015 .
+
+ds3:boss_arena_016 a ds3:BossArena ;
+    ds3:areaName "Ancient Wyvern Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_018 ;
+    ds3:containsBoss ds3:boss_016 .
+
+ds3:boss_arena_017 a ds3:BossArena ;
+    ds3:areaName "Nameless King Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_018 ;
+    ds3:containsBoss ds3:boss_017 .
+
+ds3:boss_arena_018 a ds3:BossArena ;
+    ds3:areaName "Lothric Prince Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_014 ;
+    ds3:containsBoss ds3:boss_018 .
+
+ds3:boss_arena_019 a ds3:BossArena ;
+    ds3:areaName "Soul of Cinder Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_019 ;
+    ds3:containsBoss ds3:boss_019 .
+
+ds3:boss_arena_020 a ds3:BossArena ;
+    ds3:areaName "Sister Friede Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_020 ;
+    ds3:containsBoss ds3:boss_020 .
+
+ds3:boss_arena_021 a ds3:BossArena ;
+    ds3:areaName "Champion Gravetender Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_020 ;
+    ds3:containsBoss ds3:boss_021 .
+
+ds3:boss_arena_022 a ds3:BossArena ;
+    ds3:areaName "Demon Prince Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_021 ;
+    ds3:containsBoss ds3:boss_022 .
+
+ds3:boss_arena_023 a ds3:BossArena ;
+    ds3:areaName "Halflight Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_022 ;
+    ds3:containsBoss ds3:boss_023 .
+
+ds3:boss_arena_024 a ds3:BossArena ;
+    ds3:areaName "Darkeater Midir Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_022 ;
+    ds3:containsBoss ds3:boss_024 .
+
+ds3:boss_arena_025 a ds3:BossArena ;
+    ds3:areaName "Slave Knight Gael Arena"^^xsd:string ;
+    ds3:bossarenatoarea ds3:area_022 ;
+    ds3:containsBoss ds3:boss_025 .
+
+ds3:consumable_002 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Ashen Estus Flask"^^xsd:string ;
+    ds3:maxCarryAmount 15 .
+
+ds3:consumable_003 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 500 ;
+    ds3:itemName "Divine Blessing"^^xsd:string ;
+    ds3:maxCarryAmount 1 .
+
+ds3:consumable_004 a ds3:Consumable ;
+    ds3:duration 45 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Green Blossom"^^xsd:string ;
+    ds3:maxCarryAmount 5 .
+
+ds3:consumable_005 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Ember"^^xsd:string ;
+    ds3:maxCarryAmount 99 .
+
+ds3:consumable_006 a ds3:Consumable ;
+    ds3:duration 60 ;
+    ds3:hasEffect ds3:effect_002 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Charcoal Pine Bundle"^^xsd:string ;
+    ds3:maxCarryAmount 5 .
+
+ds3:consumable_007 a ds3:Consumable ;
+    ds3:duration 60 ;
+    ds3:hasEffect ds3:effect_003 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Gold Pine Bundle"^^xsd:string ;
+    ds3:maxCarryAmount 5 .
+
+ds3:consumable_008 a ds3:Consumable ;
+    ds3:duration 60 ;
+    ds3:hasEffect ds3:effect_004 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Pale Pine Resin"^^xsd:string ;
+    ds3:maxCarryAmount 3 .
+
+ds3:consumable_009 a ds3:Consumable ;
+    ds3:duration 60 ;
+    ds3:hasEffect ds3:effect_005 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Human Pine Resin"^^xsd:string ;
+    ds3:maxCarryAmount 3 .
+
+ds3:consumable_010 a ds3:Consumable ;
+    ds3:duration 60 ;
+    ds3:hasEffect ds3:effect_001 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Carthus Rouge"^^xsd:string ;
+    ds3:maxCarryAmount 3 .
+
+ds3:consumable_011 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Homeward Bone"^^xsd:string ;
+    ds3:maxCarryAmount 99 .
+
+ds3:consumable_012 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Black Firebomb"^^xsd:string ;
+    ds3:maxCarryAmount 20 .
+
+ds3:consumable_023 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 750 ;
+    ds3:itemName "Siegbrau"^^xsd:string ;
+    ds3:maxCarryAmount 1 .
+
+ds3:damage_006 a ds3:DamageType ;
+    ds3:damageTypeName "Bleed"^^xsd:string .
+
+ds3:ending_002 a ds3:Ending ;
+    ds3:endingName "End of Fire"^^xsd:string ;
+    ds3:isSecretEnding true .
+
+ds3:ending_004 a ds3:Ending ;
+    ds3:endingName "Lord of Hollows"^^xsd:string ;
+    ds3:isSecretEnding true .
+
+ds3:key_001 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Small Lothric Banner"^^xsd:string ;
+    ds3:opensLocation ds3:area_003 .
+
+ds3:key_005 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Cinders of a Lord - Abyss Watcher"^^xsd:string .
+
+ds3:key_006 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Cinders of a Lord - Aldrich"^^xsd:string .
+
+ds3:key_007 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Cinders of a Lord - Yhorm"^^xsd:string .
+
+ds3:key_008 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Cinders of a Lord - Lothric Prince"^^xsd:string .
+
+ds3:key_009 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Coiled Sword"^^xsd:string .
+
+ds3:key_012 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Tower Key"^^xsd:string .
+
+ds3:key_013 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Cell Key"^^xsd:string .
+
+ds3:key_014 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Jailers Key Ring"^^xsd:string .
+
+ds3:key_017 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Path of the Dragon"^^xsd:string ;
+    ds3:opensLocation ds3:area_018 .
+
+ds3:npc_001 a ds3:NPC ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Anri of Astora"^^xsd:string ;
+    ds3:givesItem ds3:consumable_001 ;
+    ds3:hasQuestline ds3:quest_001 ;
+    ds3:healthPoints 1200 ;
+    ds3:locatedIn ds3:area_005 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_002 a ds3:NPC ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Siegward of Catarina"^^xsd:string ;
+    ds3:givesItem ds3:weapon_002 ;
+    ds3:hasQuestline ds3:quest_002 ;
+    ds3:healthPoints 1500 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_004 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Greirat of the Undead Settlement"^^xsd:string ;
+    ds3:givesItem ds3:consumable_012 ;
+    ds3:hasQuestline ds3:quest_004 ;
+    ds3:healthPoints 800 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 500 .
+
+ds3:npc_006 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Yoel of Londor"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_018 ;
+    ds3:hasQuestline ds3:quest_006 ;
+    ds3:healthPoints 600 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 0 .
+
+ds3:npc_008 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Cornyx of the Great Swamp"^^xsd:string ;
+    ds3:givesItem ds3:spell_025 ;
+    ds3:hasQuestline ds3:quest_008 ;
+    ds3:healthPoints 700 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 500 .
+
+ds3:npc_009 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Karla"^^xsd:string ;
+    ds3:givesItem ds3:spell_037 ;
+    ds3:hasQuestline ds3:quest_009 ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_011 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_010 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Irina of Carim"^^xsd:string ;
+    ds3:givesItem ds3:spell_013 ;
+    ds3:hasQuestline ds3:quest_007 ;
+    ds3:healthPoints 500 ;
+    ds3:locatedIn ds3:area_004 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 0 .
+
+ds3:npc_012 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Orbeck of Vinheim"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_015 ;
+    ds3:givesItem ds3:spell_001 ;
+    ds3:hasQuestline ds3:quest_010 ;
+    ds3:healthPoints 800 ;
+    ds3:locatedIn ds3:area_005 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_013 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Hawkwood the Deserter"^^xsd:string ;
+    ds3:hasQuestline ds3:quest_011 ;
+    ds3:healthPoints 1200 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_014 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Ludleth of Courland"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_019 ;
+    ds3:hasQuestline ds3:quest_014 ;
+    ds3:healthPoints 1000 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 0 .
+
+ds3:npc_015 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Patches"^^xsd:string ;
+    ds3:hasQuestline ds3:quest_012 ;
+    ds3:healthPoints 900 ;
+    ds3:locatedIn ds3:area_006 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_016 a ds3:NPC ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Horace the Hushed"^^xsd:string ;
+    ds3:hasQuestline ds3:quest_015 ;
+    ds3:healthPoints 1300 ;
+    ds3:locatedIn ds3:area_005 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_024 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Emma High Priestess"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_010 ;
+    ds3:hasQuestline ds3:quest_016 ;
+    ds3:healthPoints 1000 ;
+    ds3:locatedIn ds3:area_003 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 500 .
+
+ds3:npc_029 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Sir Vilhelm"^^xsd:string ;
+    ds3:hasQuestline ds3:quest_017 ;
+    ds3:healthPoints 1300 ;
+    ds3:locatedIn ds3:area_020 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_030 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Slave Knight Gael"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_020 ;
+    ds3:givesItem ds3:weapon_016 ;
+    ds3:hasQuestline ds3:quest_018 ;
+    ds3:healthPoints 1500 ;
+    ds3:locatedIn ds3:area_020 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_031 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Shira Knight of Filianore"^^xsd:string ;
+    ds3:hasQuestline ds3:quest_019 ;
+    ds3:healthPoints 1400 ;
+    ds3:locatedIn ds3:area_022 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:npc_033 a ds3:NPC ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Lapp"^^xsd:string ;
+    ds3:givesItem ds3:consumable_023 ;
+    ds3:hasQuestline ds3:quest_020 ;
+    ds3:healthPoints 1300 ;
+    ds3:locatedIn ds3:area_022 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1500 .
+
+ds3:quest_001 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_001 ;
+    ds3:isMissable true ;
+    ds3:leadsToEnding ds3:ending_003 ;
+    ds3:numberOfStages 6 ;
+    ds3:questName "Anri of Astora Questline"^^xsd:string .
+
+ds3:quest_002 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_002 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 8 ;
+    ds3:questName "Siegward of Catarina Questline"^^xsd:string .
+
+ds3:quest_003 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_003 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 7 ;
+    ds3:questName "Sirris Questline"^^xsd:string .
+
+ds3:quest_004 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_004 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 3 ;
+    ds3:questName "Greirat Questline"^^xsd:string .
+
+ds3:quest_005 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_005 ;
+    ds3:dropkeyitem ds3:key_016 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 5 ;
+    ds3:questName "Leonhard Questline"^^xsd:string .
+
+ds3:quest_006 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_006 ;
+    ds3:dropkeyitem ds3:key_018 ;
+    ds3:isMissable true ;
+    ds3:leadsToEnding ds3:ending_003 ;
+    ds3:numberOfStages 6 ;
+    ds3:questName "Yoel and Yuria Questline"^^xsd:string .
+
+ds3:quest_007 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_010 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 3 ;
+    ds3:questName "Irina of Carim Questline"^^xsd:string .
+
+ds3:quest_008 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_008 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 2 ;
+    ds3:questName "Cornyx Questline"^^xsd:string .
+
+ds3:quest_009 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_009 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 2 ;
+    ds3:questName "Karla Questline"^^xsd:string .
+
+ds3:quest_010 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_012 ;
+    ds3:dropkeyitem ds3:key_015 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 4 ;
+    ds3:questName "Orbeck Questline"^^xsd:string .
+
+ds3:quest_011 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_013 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 5 ;
+    ds3:questName "Hawkwood Questline"^^xsd:string .
+
+ds3:quest_012 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_015 ;
+    ds3:isMissable false ;
+    ds3:numberOfStages 4 ;
+    ds3:questName "Patches Questline"^^xsd:string .
+
+ds3:quest_014 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_014 ;
+    ds3:dropkeyitem ds3:key_019 ;
+    ds3:isMissable false ;
+    ds3:numberOfStages 2 ;
+    ds3:questName "Ludleth Questline"^^xsd:string .
+
+ds3:quest_015 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_016 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 5 ;
+    ds3:questName "Horace and Anri Questline"^^xsd:string .
+
+ds3:quest_016 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_024 ;
+    ds3:dropkeyitem ds3:key_010 ;
+    ds3:isMissable false ;
+    ds3:numberOfStages 2 ;
+    ds3:questName "Emma High Priestess Questline"^^xsd:string .
+
+ds3:quest_017 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_029 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 3 ;
+    ds3:questName "Sir Vilhelm Questline"^^xsd:string .
+
+ds3:quest_018 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_030 ;
+    ds3:dropkeyitem ds3:key_020 ;
+    ds3:isMissable false ;
+    ds3:leadsToEnding ds3:ending_004 ;
+    ds3:numberOfStages 3 ;
+    ds3:questName "Slave Knight Gael Questline"^^xsd:string ;
+    ds3:requiresDefeat ds3:boss_025 .
+
+ds3:quest_019 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_031 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 4 ;
+    ds3:questName "Shira Knight of Filianore Questline"^^xsd:string .
+
+ds3:quest_020 a ds3:Quest ;
+    ds3:associatedNPC ds3:npc_033 ;
+    ds3:isMissable true ;
+    ds3:numberOfStages 5 ;
+    ds3:questName "Lapp Questline"^^xsd:string .
+
+ds3:spell_014 a ds3:Spell ;
+    ds3:FPCost 45 ;
+    ds3:castTime "1.8"^^xsd:float ;
+    ds3:itemName "Great Heal"^^xsd:string ;
+    ds3:requiredFaith 30 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_015 a ds3:Spell ;
+    ds3:FPCost 90 ;
+    ds3:castTime "2.0"^^xsd:float ;
+    ds3:itemName "Soothing Sunlight"^^xsd:string ;
+    ds3:requiredFaith 55 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_016 a ds3:Spell ;
+    ds3:FPCost 25 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:itemName "Lightning Spear"^^xsd:string ;
+    ds3:requiredFaith 20 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_017 a ds3:Spell ;
+    ds3:FPCost 40 ;
+    ds3:castTime "1.3"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:itemName "Great Lightning Spear"^^xsd:string ;
+    ds3:requiredFaith 30 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_018 a ds3:Spell ;
+    ds3:FPCost 60 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:itemName "Sunlight Spear"^^xsd:string ;
+    ds3:requiredFaith 50 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_019 a ds3:Spell ;
+    ds3:FPCost 42 ;
+    ds3:castTime "1.4"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:itemName "Lightning Stake"^^xsd:string ;
+    ds3:requiredFaith 35 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_020 a ds3:Spell ;
+    ds3:FPCost 50 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:itemName "Wrath of the Gods"^^xsd:string ;
+    ds3:requiredFaith 30 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_021 a ds3:Spell ;
+    ds3:FPCost 17 ;
+    ds3:castTime "0.8"^^xsd:float ;
+    ds3:itemName "Force"^^xsd:string ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_022 a ds3:Spell ;
+    ds3:FPCost 26 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:itemName "Emit Force"^^xsd:string ;
+    ds3:requiredFaith 18 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_023 a ds3:Spell ;
+    ds3:FPCost 65 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:itemName "Sacred Oath"^^xsd:string ;
+    ds3:requiredFaith 28 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_024 a ds3:Spell ;
+    ds3:FPCost 100 ;
+    ds3:castTime "2.0"^^xsd:float ;
+    ds3:itemName "Tears of Denial"^^xsd:string ;
+    ds3:requiredFaith 15 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_026 a ds3:Spell ;
+    ds3:FPCost 17 ;
+    ds3:castTime "1.1"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Fire Orb"^^xsd:string ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:spell_027 a ds3:Spell ;
+    ds3:FPCost 33 ;
+    ds3:castTime "1.3"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Great Chaos Fire Orb"^^xsd:string ;
+    ds3:requiredFaith 18 ;
+    ds3:requiredIntelligence 18 .
+
+ds3:spell_028 a ds3:Spell ;
+    ds3:FPCost 38 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Chaos Bed Vestiges"^^xsd:string ;
+    ds3:requiredFaith 20 ;
+    ds3:requiredIntelligence 20 .
+
+ds3:spell_029 a ds3:Spell ;
+    ds3:FPCost 15 ;
+    ds3:castTime "0.8"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Black Flame"^^xsd:string ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 12 .
+
+ds3:spell_030 a ds3:Spell ;
+    ds3:FPCost 14 ;
+    ds3:castTime "0.7"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Great Combustion"^^xsd:string ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:spell_031 a ds3:Spell ;
+    ds3:FPCost 8 ;
+    ds3:castTime "0.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Fire Surge"^^xsd:string ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 12 .
+
+ds3:spell_032 a ds3:Spell ;
+    ds3:FPCost 25 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Carthus Flame Arc"^^xsd:string ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:spell_033 a ds3:Spell ;
+    ds3:FPCost 30 ;
+    ds3:castTime "1.2"^^xsd:float ;
+    ds3:itemName "Power Within"^^xsd:string ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:spell_034 a ds3:Spell ;
+    ds3:FPCost 25 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:itemName "Iron Flesh"^^xsd:string ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 12 .
+
+ds3:spell_035 a ds3:Spell ;
+    ds3:FPCost 15 ;
+    ds3:castTime "0.8"^^xsd:float ;
+    ds3:itemName "Flash Sweat"^^xsd:string ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:spell_036 a ds3:Spell ;
+    ds3:FPCost 20 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_007 ;
+    ds3:itemName "Toxic Mist"^^xsd:string ;
+    ds3:requiredFaith 10 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:spell_038 a ds3:Spell ;
+    ds3:FPCost 60 ;
+    ds3:castTime "2.0"^^xsd:float ;
+    ds3:itemName "Warmth"^^xsd:string ;
+    ds3:requiredFaith 25 ;
+    ds3:requiredIntelligence 25 .
+
+ds3:spell_039 a ds3:Spell ;
+    ds3:FPCost 25 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:itemName "Rapport"^^xsd:string ;
+    ds3:requiredFaith 15 ;
+    ds3:requiredIntelligence 15 .
+
+ds3:spell_040 a ds3:Spell ;
+    ds3:FPCost 28 ;
+    ds3:castTime "1.2"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Sacred Flame"^^xsd:string ;
+    ds3:requiredFaith 15 ;
+    ds3:requiredIntelligence 15 .
+
+ds3:wcat_013 a ds3:WeaponCategory ;
+    ds3:categoryName "Pike"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_018 a ds3:WeaponCategory ;
+    ds3:categoryName "Claw"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_020 a ds3:WeaponCategory ;
+    ds3:categoryName "Greatbow"^^xsd:string ;
+    ds3:typicalRange "ranged"^^xsd:string .
+
+ds3:wcat_023 a ds3:WeaponCategory ;
+    ds3:categoryName "Talisman"^^xsd:string ;
+    ds3:typicalRange "catalyst"^^xsd:string .
+
+ds3:wcat_024 a ds3:WeaponCategory ;
+    ds3:categoryName "Pyromancy Flame"^^xsd:string ;
+    ds3:typicalRange "catalyst"^^xsd:string .
+
+ds3:weapon_005 a ds3:Weapon ;
+    ds3:EffectValue 50 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3:effect_005 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Dark Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 130 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "6.0"^^xsd:float .
+
+ds3:weapon_006 a ds3:Weapon ;
+    ds3:EffectValue 15 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_008 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Irithyll Straight Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 103 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 12 ;
+    ds3:weaponWeight "3.5"^^xsd:float .
+
+ds3:weapon_008 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_002 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/C/-/-"^^xsd:string ;
+    ds3:itemName "Claymore"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 138 ;
+    ds3:requiredDexterity 13 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "8.0"^^xsd:float .
+
+ds3:weapon_009 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_002 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Bastard Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 138 ;
+    ds3:requiredDexterity 10 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "8.0"^^xsd:float .
+
+ds3:weapon_011 a ds3:Weapon ;
+    ds3:EffectValue 30 ;
+    ds3:belongsToCategory ds3:wcat_002 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Hollowslayer Greatsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 125 ;
+    ds3:requiredDexterity 14 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 14 ;
+    ds3:weaponWeight "8.0"^^xsd:float .
+
+ds3:weapon_012 a ds3:Weapon ;
+    ds3:EffectValue 15 ;
+    ds3:belongsToCategory ds3:wcat_002 ;
+    ds3:causesEffect ds3:effect_002 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/A/-"^^xsd:string ;
+    ds3:itemName "Moonlight Greatsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 178 ;
+    ds3:physicalDamage 0 ;
+    ds3:requiredDexterity 11 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 26 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "8.0"^^xsd:float .
+
+ds3:weapon_013 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_003 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Zweihander"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 156 ;
+    ds3:requiredDexterity 11 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 19 ;
+    ds3:weaponWeight "11.5"^^xsd:float .
+
+ds3:weapon_015 a ds3:Weapon ;
+    ds3:EffectValue 25 ;
+    ds3:belongsToCategory ds3:wcat_003 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Cathedral Knight Greatsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 152 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 26 ;
+    ds3:weaponWeight "14.0"^^xsd:float .
+
+ds3:weapon_019 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_004 ;
+    ds3:causesEffect ds3:effect_003 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/B/-/-"^^xsd:string ;
+    ds3:itemName "Carthus Curved Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 108 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 13 ;
+    ds3:weaponWeight "3.5"^^xsd:float .
+
+ds3:weapon_020 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_005 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Exile Greatsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 156 ;
+    ds3:requiredDexterity 16 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 24 ;
+    ds3:weaponWeight "12.0"^^xsd:float .
+
+ds3:weapon_021 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_005 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/-"^^xsd:string ;
+    ds3:itemName "Murakumo"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 142 ;
+    ds3:requiredDexterity 13 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 20 ;
+    ds3:weaponWeight "11.5"^^xsd:float .
+
+ds3:weapon_030 a ds3:Weapon ;
+    ds3:EffectValue 25 ;
+    ds3:belongsToCategory ds3:wcat_009 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/-/-/-"^^xsd:string ;
+    ds3:itemName "Dragonslayer Greataxe"^^xsd:string ;
+    ds3:lightningDamage 104 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 170 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 40 ;
+    ds3:weaponWeight "20.0"^^xsd:float .
+
+ds3:weapon_034 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_011 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_008 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/-/-/-"^^xsd:string ;
+    ds3:itemName "Vordt Great Hammer"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 160 ;
+    ds3:requiredDexterity 0 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 30 ;
+    ds3:weaponWeight "17.0"^^xsd:float .
+
+ds3:weapon_037 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_012 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Partisan"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 110 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 13 ;
+    ds3:weaponWeight "5.5"^^xsd:float .
+
+ds3:weapon_038 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_012 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_003 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/C/-/C"^^xsd:string ;
+    ds3:itemName "Dragonslayer Spear"^^xsd:string ;
+    ds3:lightningDamage 75 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 108 ;
+    ds3:requiredDexterity 22 ;
+    ds3:requiredFaith 18 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 16 ;
+    ds3:weaponWeight "8.5"^^xsd:float .
+
+ds3:weapon_048 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_017 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:fireDamage 110 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Demon Fist"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 120 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 20 ;
+    ds3:weaponWeight "8.5"^^xsd:float .
+
+ds3:boss_025 a ds3:Boss ;
+    ds3:BleedRes 550 ;
+    ds3:CurseRes 800 ;
+    ds3:DarkAbsorb 30 ;
+    ds3:FireAbsorb 25 ;
+    ds3:FrostRes 250 ;
+    ds3:LightAbsorb 15 ;
+    ds3:MagicAbsorb 30 ;
+    ds3:PhysicalAbsorb 40 ;
+    ds3:PoisonRes 450 ;
+    ds3:ToxicRes 650 ;
+    ds3:characterName "Slave Knight Gael"^^xsd:string ;
+    ds3:difficultyRating 10 ;
+    ds3:dropkeyitem ds3:key_020 ;
+    ds3:dropsItem ds3:boss_soul_025 ;
+    ds3:hasSoulItem ds3:boss_soul_025 ;
+    ds3:healthPoints 12036 ;
+    ds3:isOptional false ;
+    ds3:locatedIn ds3:boss_arena_025 ;
+    ds3:soulReward 150000 ;
+    ds3:weakTo ds3:damage_001 .
+
+ds3:boss_soul_001 a ds3:BossSoul ;
+    ds3:itemName "Soul of Iudex Gundyr"^^xsd:string ;
+    ds3:soulValue 3000 ;
+    ds3:transposesInto ds3:weapon_101 .
+
+ds3:boss_soul_002 a ds3:BossSoul ;
+    ds3:itemName "Soul of Boreal Valley Vordt"^^xsd:string ;
+    ds3:soulValue 3000 ;
+    ds3:transposesInto ds3:weapon_034 .
+
+ds3:boss_soul_003 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Rotted Greatwood"^^xsd:string ;
+    ds3:soulValue 7000 ;
+    ds3:transposesInto ds3:weapon_011 .
+
+ds3:boss_soul_004 a ds3:BossSoul ;
+    ds3:itemName "Soul of a Crystal Sage"^^xsd:string ;
+    ds3:soulValue 9000 ;
+    ds3:transposesInto ds3:weapon_104 .
+
+ds3:boss_soul_005 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Deacons of the Deep"^^xsd:string ;
+    ds3:soulValue 13000 ;
+    ds3:transposesInto ds3:spell_041 .
+
+ds3:boss_soul_006 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Blood of the Wolf"^^xsd:string ;
+    ds3:soulValue 18000 ;
+    ds3:transposesInto ds3:weapon_105 .
+
+ds3:boss_soul_007 a ds3:BossSoul ;
+    ds3:itemName "Soul of High Lord Wolnir"^^xsd:string ;
+    ds3:soulValue 15000 ;
+    ds3:transposesInto ds3:weapon_106 .
+
+ds3:boss_soul_008 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Old Demon King"^^xsd:string ;
+    ds3:soulValue 15000 ;
+    ds3:transposesInto ds3:weapon_107 .
+
+ds3:boss_soul_009 a ds3:BossSoul ;
+    ds3:itemName "Soul of Pontiff Sulyvahn"^^xsd:string ;
+    ds3:soulValue 26000 ;
+    ds3:transposesInto ds3:spell_042,
+        ds3:weapon_014 .
+
+ds3:boss_soul_010 a ds3:BossSoul ;
+    ds3:itemName "Soul of Aldrich"^^xsd:string ;
+    ds3:soulValue 50000 ;
+    ds3:transposesInto ds3:spell_043,
+        ds3:weapon_109 .
+
+ds3:boss_soul_011 a ds3:BossSoul ;
+    ds3:itemName "Soul of Yhorm the Giant"^^xsd:string ;
+    ds3:soulValue 36000 ;
+    ds3:transposesInto ds3:weapon_110 .
+
+ds3:boss_soul_012 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Dancer"^^xsd:string ;
+    ds3:soulValue 60000 ;
+    ds3:transposesInto ds3:weapon_111 .
+
+ds3:boss_soul_013 a ds3:BossSoul ;
+    ds3:itemName "Soul of Consumed Oceiros"^^xsd:string ;
+    ds3:soulValue 43000 ;
+    ds3:transposesInto ds3:weapon_012 .
+
+ds3:boss_soul_014 a ds3:BossSoul ;
+    ds3:itemName "Soul of Champion Gundyr"^^xsd:string ;
+    ds3:soulValue 45000 ;
+    ds3:transposesInto ds3:weapon_113 .
+
+ds3:boss_soul_015 a ds3:BossSoul ;
+    ds3:itemName "Soul of Dragonslayer Armour"^^xsd:string ;
+    ds3:soulValue 48000 ;
+    ds3:transposesInto ds3:weapon_030 .
+
+ds3:boss_soul_016 a ds3:BossSoul ;
+    ds3:itemName "Soul of Ancient Wyvern"^^xsd:string ;
+    ds3:soulValue 25000 ;
+    ds3:transposesInto ds3:weapon_115 .
+
+ds3:boss_soul_017 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Nameless King"^^xsd:string ;
+    ds3:soulValue 80000 ;
+    ds3:transposesInto ds3:spell_044,
+        ds3:weapon_038 .
+
+ds3:boss_soul_018 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Twin Princes"^^xsd:string ;
+    ds3:soulValue 85000 ;
+    ds3:transposesInto ds3:spell_045,
+        ds3:weapon_003 .
+
+ds3:boss_soul_019 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Lords"^^xsd:string ;
+    ds3:soulValue 100000 ;
+    ds3:transposesInto ds3:weapon_118 .
+
+ds3:boss_soul_020 a ds3:BossSoul ;
+    ds3:itemName "Soul of Sister Friede"^^xsd:string ;
+    ds3:soulValue 70000 ;
+    ds3:transposesInto ds3:spell_046,
+        ds3:weapon_119 .
+
+ds3:boss_soul_021 a ds3:BossSoul ;
+    ds3:itemName "Soul of Champion Gravetender"^^xsd:string ;
+    ds3:soulValue 15000 .
+
+ds3:boss_soul_022 a ds3:BossSoul ;
+    ds3:itemName "Soul of the Demon Prince"^^xsd:string ;
+    ds3:soulValue 75000 ;
+    ds3:transposesInto ds3:weapon_048 .
+
+ds3:boss_soul_023 a ds3:BossSoul ;
+    ds3:itemName "Spear of the Church"^^xsd:string ;
+    ds3:soulValue 20000 .
+
+ds3:boss_soul_024 a ds3:BossSoul ;
+    ds3:itemName "Soul of Darkeater Midir"^^xsd:string ;
+    ds3:soulValue 120000 .
+
+ds3:boss_soul_025 a ds3:BossSoul ;
+    ds3:itemName "Soul of Slave Knight Gael"^^xsd:string ;
+    ds3:soulValue 150000 .
+
+ds3:consumable_001 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 250 ;
+    ds3:itemName "Estus Flask"^^xsd:string ;
+    ds3:maxCarryAmount 15 .
+
+ds3:consumable_014 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Kukri"^^xsd:string ;
+    ds3:maxCarryAmount 40 .
+
+ds3:consumable_015 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Throwing Knife"^^xsd:string ;
+    ds3:maxCarryAmount 40 .
+
+ds3:consumable_016 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Alluring Skull"^^xsd:string ;
+    ds3:maxCarryAmount 10 .
+
+ds3:damage_007 a ds3:DamageType ;
+    ds3:damageTypeName "Poison"^^xsd:string .
+
+ds3:damage_008 a ds3:DamageType ;
+    ds3:damageTypeName "Frostbite"^^xsd:string .
+
+ds3:ending_003 a ds3:Ending ;
+    ds3:endingName "Usurpation of Fire"^^xsd:string ;
+    ds3:isSecretEnding true .
+
+ds3:key_011 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Eyes of a Fire Keeper"^^xsd:string .
+
+ds3:key_015 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Grand Archives Key"^^xsd:string ;
+    ds3:opensLocation ds3:area_017 .
+
+ds3:key_016 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Elevator Chamber Key"^^xsd:string .
+
+ds3:key_018 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Dark Sigil"^^xsd:string .
+
+ds3:key_019 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Coiled Sword Fragment"^^xsd:string .
+
+ds3:spell_002 a ds3:Spell ;
+    ds3:FPCost 10 ;
+    ds3:castTime "1.2"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Great Soul Arrow"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 14 .
+
+ds3:spell_004 a ds3:Spell ;
+    ds3:FPCost 46 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Soul Spear"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 48 .
+
+ds3:spell_005 a ds3:Spell ;
+    ds3:FPCost 56 ;
+    ds3:castTime "1.7"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Crystal Soul Spear"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 53 .
+
+ds3:spell_006 a ds3:Spell ;
+    ds3:FPCost 5 ;
+    ds3:castTime "0.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Farron Flashsword"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 23 .
+
+ds3:spell_007 a ds3:Spell ;
+    ds3:FPCost 32 ;
+    ds3:castTime "1.3"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Soul Greatsword"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 45 .
+
+ds3:spell_008 a ds3:Spell ;
+    ds3:FPCost 19 ;
+    ds3:castTime "1.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Homing Soulmass"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 24 .
+
+ds3:spell_009 a ds3:Spell ;
+    ds3:FPCost 32 ;
+    ds3:castTime "1.7"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Homing Crystal Soulmass"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 50 .
+
+ds3:spell_010 a ds3:Spell ;
+    ds3:FPCost 14 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Magic Weapon"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 15 .
+
+ds3:spell_011 a ds3:Spell ;
+    ds3:FPCost 27 ;
+    ds3:castTime "1.2"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Great Magic Weapon"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 27 .
+
+ds3:spell_012 a ds3:Spell ;
+    ds3:FPCost 30 ;
+    ds3:castTime "1.3"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Crystal Magic Weapon"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 30 .
+
+ds3:spell_013 a ds3:Spell ;
+    ds3:FPCost 15 ;
+    ds3:castTime "1.2"^^xsd:float ;
+    ds3:itemName "Heal"^^xsd:string ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 0 .
+
+ds3:spell_025 a ds3:Spell ;
+    ds3:FPCost 11 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:itemName "Fireball"^^xsd:string ;
+    ds3:requiredFaith 8 ;
+    ds3:requiredIntelligence 8 .
+
+ds3:spell_037 a ds3:Spell ;
+    ds3:FPCost 15 ;
+    ds3:castTime "1.3"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_007 ;
+    ds3:itemName "Poison Mist"^^xsd:string ;
+    ds3:requiredFaith 8 ;
+    ds3:requiredIntelligence 8 .
+
+ds3:wcat_005 a ds3:WeaponCategory ;
+    ds3:categoryName "Curved Greatsword"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_008 a ds3:WeaponCategory ;
+    ds3:categoryName "Axe"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_009 a ds3:WeaponCategory ;
+    ds3:categoryName "Great Axe"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_010 a ds3:WeaponCategory ;
+    ds3:categoryName "Hammer"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_011 a ds3:WeaponCategory ;
+    ds3:categoryName "Great Hammer"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_015 a ds3:WeaponCategory ;
+    ds3:categoryName "Reaper"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_016 a ds3:WeaponCategory ;
+    ds3:categoryName "Whip"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_017 a ds3:WeaponCategory ;
+    ds3:categoryName "Fist"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_022 a ds3:WeaponCategory ;
+    ds3:categoryName "Staff"^^xsd:string ;
+    ds3:typicalRange "catalyst"^^xsd:string .
+
+ds3:weapon_001 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/C/-/-"^^xsd:string ;
+    ds3:itemName "Longsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 110 ;
+    ds3:requiredDexterity 10 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_004 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/C/C"^^xsd:string ;
+    ds3:itemName "Astora Straight Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 103 ;
+    ds3:requiredDexterity 10 ;
+    ds3:requiredFaith 12 ;
+    ds3:requiredIntelligence 12 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_010 a ds3:Weapon ;
+    ds3:EffectValue 20 ;
+    ds3:belongsToCategory ds3:wcat_002 ;
+    ds3:causesEffect ds3:effect_004 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_002 ;
+    ds3:fireDamage 110 ;
+    ds3:hasScaling "C/E/-/-"^^xsd:string ;
+    ds3:itemName "Black Knight Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 153 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 20 ;
+    ds3:weaponWeight "8.0"^^xsd:float .
+
+ds3:weapon_014 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_003 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/-"^^xsd:string ;
+    ds3:itemName "Greatsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 179 ;
+    ds3:requiredDexterity 10 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 28 ;
+    ds3:weaponWeight "17.0"^^xsd:float .
+
+ds3:weapon_016 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_003 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "S/-/-/-"^^xsd:string ;
+    ds3:itemName "Fume Ultra Greatsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 197 ;
+    ds3:requiredDexterity 10 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 50 ;
+    ds3:weaponWeight "25.5"^^xsd:float .
+
+ds3:weapon_028 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_008 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Battle Axe"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 125 ;
+    ds3:requiredDexterity 8 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 12 ;
+    ds3:weaponWeight "4.5"^^xsd:float .
+
+ds3:weapon_029 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_008 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Brigand Axe"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 129 ;
+    ds3:requiredDexterity 8 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 14 ;
+    ds3:weaponWeight "4.5"^^xsd:float .
+
+ds3:area_001 a ds3:Area ;
+    ds3:areaName "Cemetery of Ash"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 1 .
+
+ds3:area_015 a ds3:Area ;
+    ds3:areaName "Consumed King Garden"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 75 ;
+    ds3:succeedsArea ds3:area_014 .
+
+ds3:area_016 a ds3:Area ;
+    ds3:areaName "Untended Graves"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 80 ;
+    ds3:succeedsArea ds3:area_015 .
+
+ds3:area_017 a ds3:Area ;
+    ds3:areaName "Grand Archives"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 80 ;
+    ds3:succeedsArea ds3:area_014 .
+
+ds3:area_019 a ds3:Area ;
+    ds3:areaName "Kiln of the First Flame"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 90 ;
+    ds3:succeedsArea ds3:area_017 .
+
+ds3:area_021 a ds3:Area ;
+    ds3:areaName "Dreg Heap"^^xsd:string ;
+    ds3:isDLCArea true ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 95 ;
+    ds3:succeedsArea ds3:area_019 .
+
+ds3:consumable_017 a ds3:Consumable ;
+    ds3:duration 0 ;
+    ds3:healAmount 0 ;
+    ds3:itemName "Undead Hunter Charm"^^xsd:string ;
+    ds3:maxCarryAmount 10 .
+
+ds3:damage_005 a ds3:DamageType ;
+    ds3:damageTypeName "Dark"^^xsd:string .
+
+ds3:effect_003 a ds3:StatusEffect ;
+    ds3:buildupRequired 100 ;
+    ds3:damagePerTick 7 ;
+    ds3:duration 90 ;
+    ds3:effectName "Toxic"^^xsd:string .
+
+ds3:effect_005 a ds3:StatusEffect ;
+    ds3:buildupRequired 300 ;
+    ds3:damagePerTick 100 ;
+    ds3:duration 0 ;
+    ds3:effectName "Curse"^^xsd:string .
+
+ds3:key_010 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Basin of Vows"^^xsd:string .
+
+ds3:key_020 a ds3:KeyItem ;
+    ds3:isUnique true ;
+    ds3:itemName "Champion Bones"^^xsd:string .
+
+ds3:npc_003 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_002 ;
+    ds3:canBeSummoned true ;
+    ds3:characterName "Sirris of the Sunless Realms"^^xsd:string ;
+    ds3:givesItem ds3:weapon_003 ;
+    ds3:hasQuestline ds3:quest_003 ;
+    ds3:healthPoints 1100 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:npc_005 a ds3:NPC ;
+    ds3:belongsToCovenant ds3:covenant_005 ;
+    ds3:canBeSummoned false ;
+    ds3:characterName "Leonhard"^^xsd:string ;
+    ds3:dropkeyitem ds3:key_016 ;
+    ds3:givesItem ds3:weapon_007 ;
+    ds3:hasQuestline ds3:quest_005 ;
+    ds3:healthPoints 1000 ;
+    ds3:locatedIn ds3:area_002 ;
+    ds3:questStage 1 ;
+    ds3:soulReward 1000 .
+
+ds3:spell_003 a ds3:Spell ;
+    ds3:FPCost 9 ;
+    ds3:castTime "1.1"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Heavy Soul Arrow"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 12 .
+
+ds3:wcat_004 a ds3:WeaponCategory ;
+    ds3:categoryName "Curved Sword"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_006 a ds3:WeaponCategory ;
+    ds3:categoryName "Katana"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_007 a ds3:WeaponCategory ;
+    ds3:categoryName "Thrusting Sword"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_012 a ds3:WeaponCategory ;
+    ds3:categoryName "Spear"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_014 a ds3:WeaponCategory ;
+    ds3:categoryName "Halberd"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:wcat_019 a ds3:WeaponCategory ;
+    ds3:categoryName "Bow"^^xsd:string ;
+    ds3:typicalRange "ranged"^^xsd:string .
+
+ds3:wcat_021 a ds3:WeaponCategory ;
+    ds3:categoryName "Crossbow"^^xsd:string ;
+    ds3:typicalRange "ranged"^^xsd:string .
+
+ds3:weapon_002 a ds3:Weapon ;
+    ds3:EffectValue 0 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3: ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/D/-/-"^^xsd:string ;
+    ds3:itemName "Broadsword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 117 ;
+    ds3:requiredDexterity 10 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 10 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:weapon_007 a ds3:Weapon ;
+    ds3:EffectValue 40 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3:effect_005 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "D/D/-/C"^^xsd:string ;
+    ds3:itemName "Sunlight Straight Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 110 ;
+    ds3:requiredDexterity 12 ;
+    ds3:requiredFaith 16 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 12 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:area_009 a ds3:Area ;
+    ds3:areaName "Smouldering Lake"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 50 ;
+    ds3:succeedsArea ds3:area_008 .
+
+ds3:armor_set_001 a ds3:ArmorSet ;
+    ds3:setName "Fallen Knight Set"^^xsd:string .
+
+ds3:armor_set_002 a ds3:ArmorSet ;
+    ds3:setName "Knight Set"^^xsd:string .
+
+ds3:armor_set_003 a ds3:ArmorSet ;
+    ds3:setName "Elite Knight Set"^^xsd:string .
+
+ds3:armor_set_004 a ds3:ArmorSet ;
+    ds3:setName "Lothric Knight Set"^^xsd:string .
+
+ds3:armor_set_005 a ds3:ArmorSet ;
+    ds3:setName "Black Iron Set"^^xsd:string .
+
+ds3:armor_set_006 a ds3:ArmorSet ;
+    ds3:setName "Havel Set"^^xsd:string .
+
+ds3:armor_set_007 a ds3:ArmorSet ;
+    ds3:setName "Silver Knight Set"^^xsd:string .
+
+ds3:armor_set_008 a ds3:ArmorSet ;
+    ds3:setName "Black Knight Set"^^xsd:string .
+
+ds3:armor_set_009 a ds3:ArmorSet ;
+    ds3:setName "Cathedral Knight Set"^^xsd:string .
+
+ds3:armor_set_010 a ds3:ArmorSet ;
+    ds3:setName "Sunset Set"^^xsd:string .
+
+ds3:armor_set_011 a ds3:ArmorSet ;
+    ds3:setName "Dragonslayer Set"^^xsd:string .
+
+ds3:armor_set_012 a ds3:ArmorSet ;
+    ds3:setName "Nameless Knight Set"^^xsd:string .
+
+ds3:armor_set_013 a ds3:ArmorSet ;
+    ds3:setName "Eastern Set"^^xsd:string .
+
+ds3:armor_set_014 a ds3:ArmorSet ;
+    ds3:setName "Assassin Set"^^xsd:string .
+
+ds3:armor_set_015 a ds3:ArmorSet ;
+    ds3:setName "Farron Set"^^xsd:string .
+
+ds3:armor_set_016 a ds3:ArmorSet ;
+    ds3:setName "Undead Legion Set"^^xsd:string .
+
+ds3:armor_set_017 a ds3:ArmorSet ;
+    ds3:setName "Fire Witch Set"^^xsd:string .
+
+ds3:armor_set_018 a ds3:ArmorSet ;
+    ds3:setName "Dancer Set"^^xsd:string .
+
+ds3:armor_set_019 a ds3:ArmorSet ;
+    ds3:setName "Drakeblood Set"^^xsd:string .
+
+ds3:armor_set_020 a ds3:ArmorSet ;
+    ds3:setName "Ringed Knight Set"^^xsd:string .
+
+ds3:armor_set_021 a ds3:ArmorSet ;
+    ds3:setName "Harald Legion Set"^^xsd:string .
+
+ds3:armor_set_022 a ds3:ArmorSet ;
+    ds3:setName "Millwood Knight Set"^^xsd:string .
+
+ds3:armor_set_023 a ds3:ArmorSet ;
+    ds3:setName "Brass Set"^^xsd:string .
+
+ds3:armor_set_024 a ds3:ArmorSet ;
+    ds3:setName "Catarina Set"^^xsd:string .
+
+ds3:armor_set_025 a ds3:ArmorSet ;
+    ds3:setName "Exile Set"^^xsd:string .
+
+ds3:covenant_001 a ds3:Covenant ;
+    ds3:covenantName "Way of Blue"^^xsd:string ;
+    ds3:hostileTo ds3:,
+        ds3:covenant_002,
+        ds3:covenant_003,
+        ds3:covenant_005,
+        ds3:covenant_006,
+        ds3:covenant_007,
+        ds3:covenant_008 ;
+    ds3:maxRank 2 .
+
+ds3:covenant_004 a ds3:Covenant ;
+    ds3:covenantName "Warriors of Sunlight"^^xsd:string ;
+    ds3:hostileTo ds3:,
+        ds3:covenant_005,
+        ds3:covenant_006,
+        ds3:covenant_007,
+        ds3:covenant_008 ;
+    ds3:maxRank 2 .
+
+ds3:covenant_007 a ds3:Covenant ;
+    ds3:covenantName "Watchdogs of Farron"^^xsd:string ;
+    ds3:hostileTo ds3:,
+        ds3:covenant_001,
+        ds3:covenant_002,
+        ds3:covenant_003,
+        ds3:covenant_004 ;
+    ds3:maxRank 2 .
+
+ds3:spell_001 a ds3:Spell ;
+    ds3:FPCost 7 ;
+    ds3:castTime "1.0"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_004 ;
+    ds3:itemName "Soul Arrow"^^xsd:string ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 10 .
+
+ds3:wcat_003 a ds3:WeaponCategory ;
+    ds3:categoryName "Ultra Greatsword"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:area_013 a ds3:Area ;
+    ds3:areaName "Anor Londo"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 60 ;
+    ds3:succeedsArea ds3:area_010 .
+
+ds3:covenant_003 a ds3:Covenant ;
+    ds3:covenantName "Blue Sentinels"^^xsd:string ;
+    ds3:hostileTo ds3:,
+        ds3:covenant_005,
+        ds3:covenant_006,
+        ds3:covenant_007,
+        ds3:covenant_008 ;
+    ds3:maxRank 2 .
+
+ds3:covenant_006 a ds3:Covenant ;
+    ds3:covenantName "Aldrich Faithful"^^xsd:string ;
+    ds3:hostileTo ds3:,
+        ds3:covenant_001,
+        ds3:covenant_002,
+        ds3:covenant_003,
+        ds3:covenant_004 ;
+    ds3:maxRank 2 .
+
+ds3:wcat_002 a ds3:WeaponCategory ;
+    ds3:categoryName "Greatsword"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:weapon_003 a ds3:Weapon ;
+    ds3:EffectValue 25 ;
+    ds3:belongsToCategory ds3:wcat_001 ;
+    ds3:causesEffect ds3:effect_001 ;
+    ds3:darkDamage 0 ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:fireDamage 0 ;
+    ds3:hasScaling "C/C/-/-"^^xsd:string ;
+    ds3:itemName "Lothric Knight Sword"^^xsd:string ;
+    ds3:lightningDamage 0 ;
+    ds3:magicDamage 0 ;
+    ds3:physicalDamage 110 ;
+    ds3:requiredDexterity 18 ;
+    ds3:requiredFaith 0 ;
+    ds3:requiredIntelligence 0 ;
+    ds3:requiredStrength 11 ;
+    ds3:weaponWeight "3.0"^^xsd:float .
+
+ds3:area_008 a ds3:Area ;
+    ds3:areaName "Catacombs of Carthus"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 45 ;
+    ds3:succeedsArea ds3:area_007 .
+
+ds3:area_018 a ds3:Area ;
+    ds3:areaName "Archdragon Peak"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 85 ;
+    ds3:succeedsArea ds3:area_016 .
+
+ds3:area_020 a ds3:Area ;
+    ds3:areaName "Painted World of Ariandel"^^xsd:string ;
+    ds3:isDLCArea true ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 80 ;
+    ds3:succeedsArea ds3:area_006 .
+
+ds3:covenant_008 a ds3:Covenant ;
+    ds3:covenantName "Mound-Makers"^^xsd:string ;
+    ds3:hostileTo ds3:,
+        ds3:covenant_001,
+        ds3:covenant_002,
+        ds3:covenant_003,
+        ds3:covenant_004 ;
+    ds3:maxRank 2 .
+
+ds3:effect_002 a ds3:StatusEffect ;
+    ds3:buildupRequired 100 ;
+    ds3:damagePerTick 3 ;
+    ds3:duration 90 ;
+    ds3:effectName "Poison"^^xsd:string .
+
+ds3:area_012 a ds3:Area ;
+    ds3:areaName "Profaned Capital"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 65 ;
+    ds3:succeedsArea ds3:area_011 .
+
+ds3:area_014 a ds3:Area ;
+    ds3:areaName "Lothric Castle"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 70 ;
+    ds3:succeedsArea ds3:area_013 .
+
+ds3:covenant_002 a ds3:Covenant ;
+    ds3:covenantName "Blades of the Darkmoon"^^xsd:string ;
+    ds3:hasCovenantLeader ds3:npc_003 ;
+    ds3:hostileTo ds3:covenant_005,
+        ds3:covenant_006,
+        ds3:covenant_007,
+        ds3:covenant_008,
+        ds3:npc_003 ;
+    ds3:maxRank 2 .
+
+ds3:wcat_001 a ds3:WeaponCategory ;
+    ds3:categoryName "Straight Sword"^^xsd:string ;
+    ds3:typicalRange "melee"^^xsd:string .
+
+ds3:area_022 a ds3:Area ;
+    ds3:areaName "Ringed City"^^xsd:string ;
+    ds3:isDLCArea true ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 100 ;
+    ds3:succeedsArea ds3:area_021 .
+
+ds3:covenant_005 a ds3:Covenant ;
+    ds3:covenantName "Rosarias Fingers"^^xsd:string ;
+    ds3:hasCovenantLeader ds3:npc_005 ;
+    ds3:hostileTo ds3:covenant_001,
+        ds3:covenant_002,
+        ds3:covenant_003,
+        ds3:covenant_004,
+        ds3:npc_005 ;
+    ds3:maxRank 2 .
+
+ds3:area_007 a ds3:Area ;
+    ds3:areaName "Farron Keep"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 35 ;
+    ds3:succeedsArea ds3:area_005 .
+
+ds3:area_011 a ds3:Area ;
+    ds3:areaName "Irithyll Dungeon"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 60 ;
+    ds3:succeedsArea ds3:area_010 .
+
+ds3:area_006 a ds3:Area ;
+    ds3:areaName "Cathedral of the Deep"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 40 ;
+    ds3:succeedsArea ds3:area_005 .
+
+ds3:effect_001 a ds3:StatusEffect ;
+    ds3:buildupRequired 300 ;
+    ds3:damagePerTick 15 ;
+    ds3:duration 0 ;
+    ds3:effectName "Bleed"^^xsd:string .
+
+ds3:effect_004 a ds3:StatusEffect ;
+    ds3:buildupRequired 110 ;
+    ds3:damagePerTick 11 ;
+    ds3:duration 0 ;
+    ds3:effectName "Frostbite"^^xsd:string .
+
+ds3:area_010 a ds3:Area ;
+    ds3:areaName "Irithyll of the Boreal Valley"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 55 ;
+    ds3:succeedsArea ds3:area_008 .
+
+ds3:area_005 a ds3:Area ;
+    ds3:areaName "Road of Sacrifices"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 30 ;
+    ds3:succeedsArea ds3:area_004 .
+
+ds3:area_002 a ds3:Area ;
+    ds3:areaName "Firelink Shrine"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 1 ;
+    ds3:succeedsArea ds3:area_001 .
+
+ds3:area_003 a ds3:Area ;
+    ds3:areaName "High Wall of Lothric"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 10 ;
+    ds3:succeedsArea ds3:area_002 .
+
+ds3:damage_003 a ds3:DamageType ;
+    ds3:damageTypeName "Lightning"^^xsd:string .
+
+ds3:damage_004 a ds3:DamageType ;
+    ds3:damageTypeName "Magic"^^xsd:string .
+
+ds3:area_004 a ds3:Area ;
+    ds3:areaName "Undead Settlement"^^xsd:string ;
+    ds3:isDLCArea false ;
+    ds3:numberOfBonfires 2 ;
+    ds3:recommendedLevel 20 ;
+    ds3:succeedsArea ds3:area_003 .
+
+ds3:damage_001 a ds3:DamageType ;
+    ds3:damageTypeName "Physical"^^xsd:string .
+
+ds3:damage_002 a ds3:DamageType ;
+    ds3:damageTypeName "Fire"^^xsd:string .
+
+#################################################################
+# External Linked Data: DBpedia owl:sameAs Links
+#################################################################
+
+# ---- Linking Bosses ----
+ds3:boss_009 owl:sameAs <http://dbpedia.org/resource/Pontiff_Sulyvahn> .
+ds3:boss_010 owl:sameAs <http://dbpedia.org/resource/Aldrich,_Devourer_of_Gods> .
+ds3:boss_001 owl:sameAs <http://dbpedia.org/resource/Iudex_Gundyr> .
+ds3:boss_020 owl:sameAs <http://dbpedia.org/resource/Sister_Friede> .
+
+# ---- Linking Areas ----
+ds3:area_010 owl:sameAs <http://dbpedia.org/resource/Irithyll_of_the_Boreal_Valley> .
+ds3:area_013 owl:sameAs <http://dbpedia.org/resource/Anor_Londo> .
+ds3:area_018 owl:sameAs <http://dbpedia.org/resource/Archdragon_Peak> .
+
+

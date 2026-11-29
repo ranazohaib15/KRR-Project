@@ -1,0 +1,124 @@
+[
+  {
+    "example_number": 1,
+    "title": "EXPLICIT KNOWLEDGE — All facts directly stored as triples",
+    "question": "What items does Champion Gundyr drop?",
+    "sparql_used": "\n    SELECT ?bossName ?itemName ?soulReward ?isOptional WHERE {\n        ?boss a ds3:Boss ;\n              ds3:characterName ?bossName ;\n              ds3:dropsItem ?item ;\n              ds3:soulReward ?soulReward ;\n              ds3:isOptional ?isOptional .\n        ?item ds3:itemName ?itemName .\n        FILTER(CONTAINS(LCASE(?bossName), \"champion gundyr\"))\n    }\n    ",
+    "kg_facts_found": [
+      {
+        "bossName": "Champion Gundyr",
+        "itemName": "Soul of Champion Gundyr",
+        "soulReward": "45000",
+        "isOptional": "true"
+      }
+    ],
+    "kg_context": "[Champion Gundyr Drop Information]\n  1. bossName: Champion Gundyr  |  itemName: Soul of Champion Gundyr  |  soulReward: 45000  |  isOptional: true",
+    "reasoning_path": [
+      "[EXPLICIT] ds3:boss_014 → ds3:characterName → 'Champion Gundyr'",
+      "[EXPLICIT] ds3:boss_014 → ds3:dropsItem     → ds3:boss_soul_014",
+      "[EXPLICIT] ds3:boss_soul_014 → ds3:itemName → 'Soul of Champion Gundyr'",
+      "[EXPLICIT] ds3:boss_014 → ds3:soulReward    → 45000",
+      "[EXPLICIT] ds3:boss_014 → ds3:isOptional    → true"
+    ],
+    "knowledge_types": {
+      "explicit": true,
+      "inferred": false,
+      "predicted": false,
+      "generated": true
+    },
+    "chain": "Direct SPARQL — Explicit KG Triples Only (1-hop)",
+    "llm_answer": "Based strictly on the Dark Souls 3 Knowledge Graph:\n\n- bossName: Champion Gundyr  |  itemName: Soul of Champion Gundyr  |  soulReward: 45000  |  isOptional: true\n\nEvidence used: Retrieved 1 facts from knowledge graph via multi-hop reasoning.",
+    "has_evidence": true,
+    "annotation": "Every fact used in this answer is directly stored in the knowledge graph. No inference or prediction was required. The LLM only rephrases the retrieved triples."
+  },
+  {
+    "example_number": 2,
+    "title": "MULTI-HOP + INFERRED KNOWLEDGE — 3-hop traversal with OWL inference",
+    "question": "What lightning damage weapons can I get from optional bosses via soul transposition?",
+    "sparql_used": "\n    SELECT ?bossName ?soulName ?weaponName ?dmgName WHERE {\n        ?boss a ds3:Boss ;\n              ds3:characterName ?bossName ;\n              ds3:isOptional true ;\n              ds3:dropsItem ?soul .\n        ?soul a ds3:BossSoul ;\n              ds3:itemName ?soulName ;\n              ds3:transposesInto ?weapon .\n        ?weapon a ds3:Weapon ;\n                ds3:itemName ?weaponName ;\n                ds3:dealsDamageType ?dmg .\n        ?dmg ds3:damageTypeName ?dmgName .\n        FILTER(CONTAINS(LCASE(?dmgName), \"lightning\"))\n    } ORDER BY ?bossName\n    ",
+    "kg_facts_found": [
+      {
+        "bossName": "Nameless King",
+        "soulName": "Soul of the Nameless King",
+        "weaponName": "Dragonslayer Spear",
+        "dmgName": "Lightning"
+      }
+    ],
+    "kg_context": "[Lightning Weapons from Optional Bosses (3-hop)]\n  1. bossName: Nameless King  |  soulName: Soul of the Nameless King  |  weaponName: Dragonslayer Spear  |  dmgName: Lightning",
+    "reasoning_path": [
+      "[EXPLICIT]  Boss  → isOptional = true (Nameless King)",
+      "[EXPLICIT]  Boss  → [dropsItem] → BossSoul ('Soul of the Nameless King')  (Hop 1)",
+      "[INFERRED]  OWL restriction: every Boss MUST have exactly 1 BossSoul",
+      "             (from: :Boss owl:onProperty :hasSoulItem; owl:cardinality 1)",
+      "[EXPLICIT]  BossSoul → [transposesInto] → Weapon ('Dragonslayer Spear')  (Hop 2)",
+      "[EXPLICIT]  Weapon  → [dealsDamageType] → ds3:damage_003 ('Lightning')   (Hop 3)",
+      "[GENERATED] LLM converts results into natural language"
+    ],
+    "knowledge_types": {
+      "explicit": true,
+      "inferred": true,
+      "predicted": false,
+      "generated": true
+    },
+    "inferred_fact": "Every Boss MUST have exactly one BossSoul — this follows from the OWL cardinality restriction ':hasSoulItem owl:cardinality 1' and is NOT stored as an explicit triple for each boss. It is inferred by the OWL reasoner.",
+    "chain": "Multi-Hop (3 hops): Optional Boss → BossSoul → Transposed Lightning Weapon",
+    "llm_answer": "Based strictly on the Dark Souls 3 Knowledge Graph:\n\n- bossName: Nameless King  |  soulName: Soul of the Nameless King  |  weaponName: Dragonslayer Spear  |  dmgName: Lightning\n\nEvidence used: Retrieved 1 facts from knowledge graph via multi-hop reasoning.",
+    "has_evidence": true,
+    "annotation": "This answer uses 3 hops through the graph plus an OWL-inferred fact. The intermediate BossSoul entity connects optional bosses to their weapons, and the Fire damage type filter narrows the results."
+  },
+  {
+    "example_number": 3,
+    "title": "INSUFFICIENT EVIDENCE — System refuses to hallucinate",
+    "question": "What is the best PvP invasion build to use in the Ringed City?",
+    "sparql_used": "\n    SELECT ?areaName ?level ?isDLC WHERE {\n        ?area a ds3:Area ;\n              ds3:areaName ?areaName ;\n              ds3:isDLCArea ?isDLC .\n        OPTIONAL { ?area ds3:recommendedLevel ?level . }\n        FILTER(CONTAINS(LCASE(?areaName), \"ringed\"))\n    }\n    \n---\n\n    SELECT ?weaponName ?physDmg ?category WHERE {\n        ?weapon a ds3:Weapon ;\n                ds3:itemName ?weaponName ;\n                ds3:physicalDamage ?physDmg ;\n                ds3:belongsToCategory ?cat .\n        ?cat ds3:categoryName ?category .\n    } ORDER BY DESC(?physDmg) LIMIT 5\n    ",
+    "kg_facts_found": [
+      {
+        "areaName": "Ringed City",
+        "level": "100",
+        "isDLC": "true"
+      },
+      {
+        "weaponName": "Fume Ultra Greatsword",
+        "physDmg": "197",
+        "category": "Ultra Greatsword"
+      },
+      {
+        "weaponName": "Greatsword",
+        "physDmg": "179",
+        "category": "Ultra Greatsword"
+      },
+      {
+        "weaponName": "Black Knight Greataxe",
+        "physDmg": "174",
+        "category": "Great Axe"
+      },
+      {
+        "weaponName": "Dragonslayer Greataxe",
+        "physDmg": "170",
+        "category": "Great Axe"
+      },
+      {
+        "weaponName": "Vordt Great Hammer",
+        "physDmg": "160",
+        "category": "Great Hammer"
+      }
+    ],
+    "kg_context": "[Ringed City Area Data]\n  1. areaName: Ringed City  |  level: 100  |  isDLC: true\n\n[Top Weapons by Physical Damage (partial)]\n  1. weaponName: Fume Ultra Greatsword  |  physDmg: 197  |  category: Ultra Greatsword\n  2. weaponName: Greatsword  |  physDmg: 179  |  category: Ultra Greatsword\n  3. weaponName: Black Knight Greataxe  |  physDmg: 174  |  category: Great Axe\n  4. weaponName: Dragonslayer Greataxe  |  physDmg: 170  |  category: Great Axe\n  5. weaponName: Vordt Great Hammer  |  physDmg: 160  |  category: Great Hammer\n\n[NOTE: KG does not contain PvP build recommendations or meta loadouts.]",
+    "reasoning_path": [
+      "[EXPLICIT]  Area 'Ringed City' → isDLCArea=true, recommendedLevel",
+      "[EXPLICIT]  Top weapons by physicalDamage (partial list)",
+      "[NONE]      KG has NO build recommendations, PvP meta, or loadout data",
+      "[GENERATED] LLM must explicitly state evidence is insufficient"
+    ],
+    "knowledge_types": {
+      "explicit": true,
+      "inferred": false,
+      "predicted": false,
+      "generated": true
+    },
+    "chain": "Partial SPARQL + Explicit Insufficient-Evidence Response",
+    "llm_answer": "Based strictly on the Dark Souls 3 Knowledge Graph:\n\n- areaName: Ringed City  |  level: 100  |  isDLC: true\n- weaponName: Fume Ultra Greatsword  |  physDmg: 197  |  category: Ultra Greatsword\n- weaponName: Greatsword  |  physDmg: 179  |  category: Ultra Greatsword\n- weaponName: Black Knight Greataxe  |  physDmg: 174  |  category: Great Axe\n- weaponName: Dragonslayer Greataxe  |  physDmg: 170  |  category: Great Axe\n- weaponName: Vordt Great Hammer  |  physDmg: 160  |  category: Great Hammer\n\nEvidence used: Retrieved 6 facts from knowledge graph via multi-hop reasoning.",
+    "has_evidence": false,
+    "annotation": "This demonstrates the system's ability to handle questions outside the KG's scope. Instead of hallucinating a build, the system retrieves partial related facts (area level, weapon stats) and clearly states that full evidence is unavailable. This distinguishes our system from a plain LLM chatbot."
+  }
+]

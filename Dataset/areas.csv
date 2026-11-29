@@ -1,0 +1,23 @@
+id,areaName,isDLCArea,numberOfBonfires,recommendedLevel,succeedsArea
+area_001,Cemetery of Ash,false,2,1,
+area_015,Consumed King Garden,false,2,75,area_014
+area_016,Untended Graves,false,2,80,area_015
+area_017,Grand Archives,false,2,80,area_014
+area_019,Kiln of the First Flame,false,2,90,area_017
+area_021,Dreg Heap,true,2,95,area_019
+area_009,Smouldering Lake,false,2,50,area_008
+area_013,Anor Londo,false,2,60,area_010
+area_008,Catacombs of Carthus,false,2,45,area_007
+area_018,Archdragon Peak,false,2,85,area_016
+area_020,Painted World of Ariandel,true,2,80,area_006
+area_012,Profaned Capital,false,2,65,area_011
+area_014,Lothric Castle,false,2,70,area_013
+area_022,Ringed City,true,2,100,area_021
+area_007,Farron Keep,false,2,35,area_005
+area_011,Irithyll Dungeon,false,2,60,area_010
+area_006,Cathedral of the Deep,false,2,40,area_005
+area_010,Irithyll of the Boreal Valley,false,2,55,area_008
+area_005,Road of Sacrifices,false,2,30,area_004
+area_002,Firelink Shrine,false,2,1,area_001
+area_003,High Wall of Lothric,false,2,10,area_002
+area_004,Undead Settlement,false,2,20,area_003

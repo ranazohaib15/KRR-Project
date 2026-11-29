@@ -1,0 +1,9 @@
+# CQ33 (Transitive Property Path): Areas reachable from Firelink Shrine (area_002)
+# Utilizes owl:TransitiveProperty ds3:succeedsArea+
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?area ?areaName WHERE {
+    ds3:area_002 ds3:succeedsArea+ ?area .
+    ?area ds3:areaName ?areaName .
+}
+ORDER BY ?areaName

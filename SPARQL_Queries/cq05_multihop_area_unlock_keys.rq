@@ -1,0 +1,15 @@
+# CQ5 (Multi-Hop): Key items that unlock areas containing more than one boss
+# Traversal: KeyItem -> Area <- BossArena -> Boss
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?keyItem ?itemName ?area ?areaName (COUNT(DISTINCT ?boss) AS ?bossCount) WHERE {
+    ?keyItem a ds3:KeyItem ;
+             ds3:itemName ?itemName ;
+             ds3:opensLocation ?area .
+    ?area a ds3:Area ;
+          ds3:areaName ?areaName .
+    ?arena ds3:bossarenatoarea ?area ;
+           ds3:containsBoss ?boss .
+}
+GROUP BY ?keyItem ?itemName ?area ?areaName
+HAVING (COUNT(DISTINCT ?boss) > 1)

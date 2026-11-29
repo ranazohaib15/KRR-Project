@@ -1,0 +1,26 @@
+id,armorWeight,belongsToArmorSet,darkDefense,fireDefense,itemName,lightningDefense,magicDefense,physicalDefense,poise
+helmet_001,3.5,armor_set_001,4.6,3.2,Fallen Knight Helm,4.0,3.6,4.3,2.3
+helmet_002,5.1,armor_set_002,4.2,4.2,Knight Helm,3.8,3.8,5.3,3.1
+helmet_003,4.7,armor_set_003,4.0,4.0,Elite Knight Helm,4.2,3.6,5.0,2.8
+helmet_004,5.3,armor_set_004,4.4,4.4,Lothric Knight Helm,4.2,4.0,5.5,3.3
+helmet_005,8.5,armor_set_005,6.2,8.1,Black Iron Helm,5.5,4.4,7.3,7.5
+helmet_006,11.2,armor_set_006,7.3,7.7,Havel Helm,6.6,5.5,8.1,10.8
+helmet_007,5.7,armor_set_007,4.8,4.6,Silver Knight Helm,5.0,4.4,5.8,4.2
+helmet_008,6.9,armor_set_008,5.7,7.3,Black Knight Helm,4.8,4.0,6.5,5.8
+helmet_009,8.9,armor_set_009,6.2,6.6,Cathedral Knight Helm,5.3,5.0,7.7,8.6
+helmet_010,6.3,armor_set_010,5.3,5.5,Sunset Helm,4.8,4.6,6.2,4.9
+helmet_011,7.2,armor_set_011,5.5,5.7,Dragonslayer Helm,6.6,5.0,6.8,6.1
+helmet_012,5.9,armor_set_012,5.2,5.0,Nameless Knight Helm,5.5,4.8,5.9,4.5
+helmet_013,3.1,armor_set_013,4.4,3.5,Eastern Helm,4.2,4.6,3.8,1.9
+helmet_014,1.9,armor_set_014,3.5,2.8,Assassin Hood,3.2,3.8,2.5,0.8
+helmet_015,4.2,armor_set_015,4.8,4.0,Farron Helm,3.8,4.4,4.6,2.5
+helmet_016,4.5,armor_set_016,4.6,4.4,Undead Legion Helm,4.0,4.2,4.8,2.7
+helmet_017,2.3,armor_set_017,3.2,5.5,Fire Witch Helm,2.5,4.8,2.8,1.2
+helmet_018,3.3,armor_set_018,4.2,3.6,Dancer Crown,4.4,5.0,4.0,1.8
+helmet_019,5.5,armor_set_019,5.3,5.0,Drakeblood Helm,6.2,4.6,5.7,4.0
+helmet_020,9.5,armor_set_020,7.7,6.8,Ringed Knight Helm,5.7,5.5,7.5,9.2
+helmet_021,10.8,armor_set_021,8.2,7.2,Harald Legion Helm,6.0,5.8,8.0,10.5
+helmet_022,8.2,armor_set_022,6.5,6.2,Millwood Knight Helm,5.5,5.2,6.9,7.8
+helmet_023,4.9,armor_set_023,4.9,4.8,Brass Helm,4.5,4.2,5.2,3.5
+helmet_024,8.6,armor_set_024,6.8,6.5,Catarina Helm,5.8,5.5,7.0,8.0
+helmet_025,7.0,armor_set_025,6.0,5.8,Exile Mask,5.2,4.9,6.5,6.5

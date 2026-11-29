@@ -1,0 +1,8 @@
+# CQ13 (Aggregation & Filter): What is the average soul reward from non-optional bosses?
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT (AVG(?souls) AS ?avgSoulsNonOptional) (COUNT(?boss) AS ?bossCount) WHERE {
+    ?boss a ds3:Boss ;
+          ds3:isOptional false ;
+          ds3:soulReward ?souls .
+}

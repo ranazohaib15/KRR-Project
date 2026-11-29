@@ -1,0 +1,36 @@
+id,bonfireName,canWarpTo,withinArea
+bonfire_001,Cemetery of Ash,true,area_001
+bonfire_002,Firelink Shrine,true,area_002
+bonfire_003,High Wall of Lothric,true,area_003
+bonfire_004,Tower on the Wall,true,area_003
+bonfire_005,Foot of the High Wall,true,area_004
+bonfire_006,Undead Settlement,true,area_004
+bonfire_007,Cliff Underside,true,area_004
+bonfire_008,Road of Sacrifices,true,area_005
+bonfire_009,Halfway Fortress,true,area_005
+bonfire_010,Crucifixion Woods,true,area_005
+bonfire_011,Cathedral of the Deep,true,area_006
+bonfire_012,Cleansing Chapel,true,area_006
+bonfire_013,Farron Keep,true,area_007
+bonfire_014,Keep Ruins,true,area_007
+bonfire_015,Old Wolf of Farron,true,area_007
+bonfire_016,Catacombs of Carthus,true,area_008
+bonfire_017,Abandoned Tomb,true,area_008
+bonfire_018,Demon Ruins,true,area_009
+bonfire_019,Old King Antechamber,true,area_009
+bonfire_020,Central Irithyll,true,area_010
+bonfire_021,Church of Yorshka,true,area_010
+bonfire_022,Distant Manor,true,area_010
+bonfire_023,Irithyll Dungeon,true,area_011
+bonfire_024,Profaned Capital,true,area_012
+bonfire_025,Anor Londo,true,area_013
+bonfire_026,Lothric Castle,true,area_014
+bonfire_027,Dragon Barracks,true,area_014
+bonfire_028,Consumed King Garden,true,area_015
+bonfire_029,Untended Graves,true,area_016
+bonfire_030,Grand Archives,true,area_017
+bonfire_031,Archdragon Peak,true,area_018
+bonfire_032,Great Belfry,true,area_018
+bonfire_033,Flameless Shrine,true,area_019
+bonfire_034,Snowfield,true,area_020
+bonfire_035,Dreg Heap,true,area_021

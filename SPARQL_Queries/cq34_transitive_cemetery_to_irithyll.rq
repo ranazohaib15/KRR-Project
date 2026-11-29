@@ -1,0 +1,6 @@
+# CQ34 (Transitive Progression Check): Is Irithyll reachable from Cemetery of Ash?
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+ASK WHERE {
+    ds3:area_001 ds3:succeedsArea+ ds3:area_010 .
+}

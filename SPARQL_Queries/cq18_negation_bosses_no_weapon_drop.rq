@@ -1,0 +1,12 @@
+# CQ18 (Negation / FILTER NOT EXISTS): Which bosses do NOT drop any weapons directly?
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?boss ?bossName WHERE {
+    ?boss a ds3:Boss ;
+          ds3:characterName ?bossName .
+    FILTER NOT EXISTS {
+        ?boss ds3:dropsItem ?item .
+        ?item a ds3:Weapon .
+    }
+}
+ORDER BY ?bossName

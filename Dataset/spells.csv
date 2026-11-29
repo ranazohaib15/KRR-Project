@@ -1,0 +1,41 @@
+id,FPCost,castTime,itemName,requiredFaith,requiredIntelligence,dealsDamageType
+spell_014,45,1.8,Great Heal,30,0,
+spell_015,90,2.0,Soothing Sunlight,55,0,
+spell_016,25,1.0,Lightning Spear,20,0,damage_003
+spell_017,40,1.3,Great Lightning Spear,30,0,damage_003
+spell_018,60,1.5,Sunlight Spear,50,0,damage_003
+spell_019,42,1.4,Lightning Stake,35,0,damage_003
+spell_020,50,1.5,Wrath of the Gods,30,0,damage_003
+spell_021,17,0.8,Force,12,0,
+spell_022,26,1.0,Emit Force,18,0,
+spell_023,65,1.5,Sacred Oath,28,0,
+spell_024,100,2.0,Tears of Denial,15,0,
+spell_026,17,1.1,Fire Orb,10,10,damage_002
+spell_027,33,1.3,Great Chaos Fire Orb,18,18,damage_002
+spell_028,38,1.5,Chaos Bed Vestiges,20,20,damage_002
+spell_029,15,0.8,Black Flame,12,12,damage_002
+spell_030,14,0.7,Great Combustion,10,10,damage_002
+spell_031,8,0.5,Fire Surge,12,12,damage_002
+spell_032,25,1.0,Carthus Flame Arc,10,10,damage_002
+spell_033,30,1.2,Power Within,10,10,
+spell_034,25,1.0,Iron Flesh,12,12,
+spell_035,15,0.8,Flash Sweat,10,10,
+spell_036,20,1.5,Toxic Mist,10,10,damage_007
+spell_038,60,2.0,Warmth,25,25,
+spell_039,25,1.5,Rapport,15,15,
+spell_040,28,1.2,Sacred Flame,15,15,damage_002
+spell_002,10,1.2,Great Soul Arrow,0,14,damage_004
+spell_004,46,1.5,Soul Spear,0,48,damage_004
+spell_005,56,1.7,Crystal Soul Spear,0,53,damage_004
+spell_006,5,0.5,Farron Flashsword,0,23,damage_004
+spell_007,32,1.3,Soul Greatsword,0,45,damage_004
+spell_008,19,1.5,Homing Soulmass,0,24,damage_004
+spell_009,32,1.7,Homing Crystal Soulmass,0,50,damage_004
+spell_010,14,1.0,Magic Weapon,0,15,damage_004
+spell_011,27,1.2,Great Magic Weapon,0,27,damage_004
+spell_012,30,1.3,Crystal Magic Weapon,0,30,damage_004
+spell_013,15,1.2,Heal,12,0,
+spell_025,11,1.0,Fireball,8,8,damage_002
+spell_037,15,1.3,Poison Mist,8,8,damage_007
+spell_003,9,1.1,Heavy Soul Arrow,0,12,damage_004
+spell_001,7,1.0,Soul Arrow,0,10,damage_004

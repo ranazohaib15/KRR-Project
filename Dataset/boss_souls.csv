@@ -1,0 +1,26 @@
+id,itemName,soulValue,transposesInto
+boss_soul_001,Soul of Iudex Gundyr,3000,weapon_101
+boss_soul_002,Soul of Boreal Valley Vordt,3000,weapon_034
+boss_soul_003,Soul of the Rotted Greatwood,7000,weapon_011
+boss_soul_004,Soul of a Crystal Sage,9000,weapon_104
+boss_soul_005,Soul of the Deacons of the Deep,13000,spell_041
+boss_soul_006,Soul of the Blood of the Wolf,18000,weapon_105
+boss_soul_007,Soul of High Lord Wolnir,15000,weapon_106
+boss_soul_008,Soul of the Old Demon King,15000,weapon_107
+boss_soul_009,Soul of Pontiff Sulyvahn,26000,
+boss_soul_010,Soul of Aldrich,50000,
+boss_soul_011,Soul of Yhorm the Giant,36000,weapon_110
+boss_soul_012,Soul of the Dancer,60000,weapon_111
+boss_soul_013,Soul of Consumed Oceiros,43000,weapon_012
+boss_soul_014,Soul of Champion Gundyr,45000,weapon_113
+boss_soul_015,Soul of Dragonslayer Armour,48000,weapon_030
+boss_soul_016,Soul of Ancient Wyvern,25000,weapon_115
+boss_soul_017,Soul of the Nameless King,80000,
+boss_soul_018,Soul of the Twin Princes,85000,
+boss_soul_019,Soul of the Lords,100000,weapon_118
+boss_soul_020,Soul of Sister Friede,70000,
+boss_soul_021,Soul of Champion Gravetender,15000,
+boss_soul_022,Soul of the Demon Prince,75000,weapon_048
+boss_soul_023,Spear of the Church,20000,
+boss_soul_024,Soul of Darkeater Midir,120000,
+boss_soul_025,Soul of Slave Knight Gael,150000,

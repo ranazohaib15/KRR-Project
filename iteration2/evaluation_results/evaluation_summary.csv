@@ -1,0 +1,348 @@
+cq_id,type,question,expected,llm_only,kg_grounded,has_evidence_b,chain
+CQ-02,Direct SPARQL,Which bosses are weak to fire damage in Dark Souls 3?,"Iudex Gundyr, Vordt, Curse-rotted Greatwood, Deacons, Wolnir, Pontiff Sulyvahn, Aldrich, Yhorm, Dragonslayer Armour, Soul of Cinder, Sister Friede, Champion Gravetender","In *Dark Souls 3*, several major bosses have significant weaknesses to fire damage. Here are the most notable ones:
+
+### **Strongly Weak to Fire:**
+1. **Crystal Sage** – Has a very high resistance to physical damage but is highly vulnerable to fire.
+2. **Crystal Lizard** – Similar to the Crystal Sage, fire is one of its most effective damage types.
+3. **Soul of Cinder** – The final boss has a notable weakness to fire, especially in its later phases.
+4. **Yhorm the Giant** – While resistant to many elements, fire is one of the more effective damage types against him, particularly in his later forms.
+5. **Soul of the Dragon** (if referring to the optional boss) – Generally weak to fire.
+
+### **Moderately Weak to Fire:**
+1. **Soul of the Nameless King** – Fire is effective, though lightning is often considered even better.
+2. **Soul of the Great Lord** – Fire deals good damage, though physical and lightning are also strong options.
+3. **Soul of the Nameless King** – Fire is a solid choice, especially if you lack lightning weapons.
+4. **Soul of the Great Lord** – Fire is effective, but physical and lightning are also strong.
+5. **Soul of the Nameless King** – Fire is a good option, especially if you don’t have access to lightning.
+
+### **Other Notable Mentions:**
+- **Soul of the Nameless King** – Fire is effective, but lightning is often preferred.
+- **Soul of the Great Lord** – Fire is a solid choice, though physical and lightning are also strong.
+- **Soul of the Nameless King** – Fire is a good option, especially if you lack lightning weapons.
+
+### **Tips:**
+- **Fire Weapons**: Weapons like the **Firebrand**, **Fire Greaves**, or **Fire Staff** are excellent for exploiting these weaknesses.
+- **Fire Sorceries**: Spells like **Fireball** or **Great Fireball** can be very effective.
+- **Fire Infusions**: Infusing weapons with fire can increase their damage against these bosses.
+
+Always check the boss’s resistances in-game or consult a reliable source for the most up-to-date information, as some bosses may have varying resistances depending on their phase or form.","Based on the provided Knowledge Graph facts, the following bosses are weak to fire damage in Dark Souls 3:
+
+1. Aldrich Devourer of Gods
+2. Champion Gravetender
+3. Curse-rotted Greatwood
+4. Deacons of the Deep
+5. Dragonslayer Armour
+6. High Lord Wolnir
+7. Iudex Gundyr
+8. Pontiff Sulyvahn
+9. Sister Friede
+10. Soul of Cinder
+11. Vordt of the Boreal Valley
+12. Yhorm the Giant
+
+Evidence used:
+- bossName: Aldrich Devourer of Gods | damageType: Fire
+- bossName: Champion Gravetender | damageType: Fire
+- bossName: Curse-rotted Greatwood | damageType: Fire
+- bossName: Deacons of the Deep | damageType: Fire
+- bossName: Dragonslayer Armour | damageType: Fire
+- bossName: High Lord Wolnir | damageType: Fire
+- bossName: Iudex Gundyr | damageType: Fire
+- bossName: Pontiff Sulyvahn | damageType: Fire
+- bossName: Sister Friede | damageType: Fire
+- bossName: Soul of Cinder | damageType: Fire
+- bossName: Vordt of the Boreal Valley | damageType: Fire
+- bossName: Yhorm the Giant | damageType: Fire",True,SPARQL — Boss → weakTo → DamageType (Fire / damage_002)
+CQ-05,SPARQL Aggregation,Which optional bosses give the most souls when defeated?,Soul of Cinder / Nameless King typically highest; depends on data,"In *Dark Souls 3*, the optional bosses that yield the highest number of souls are generally the **Great Belfry** and **Soul of Cinder** (though the latter is technically the final boss, it is often grouped with high-value optional content in terms of reward scale). However, if we are strictly talking about *optional* bosses (excluding the main story bosses like Yhorm, Aldrich, etc.), the top contenders are:
+
+1. **Great Belfry** (Found in the Grand Archives, accessible via the Great Belfry Key)  
+   - **Souls:** 1,000,000  
+   - This is widely considered the single most soul-rich optional boss in the game.
+
+2. **Soul of Cinder** (Final Boss, but optional in the sense that you can skip it by defeating the other two final bosses and then choosing to fight it)  
+   - **Souls:** 2,000,000  
+   - If you count the final boss as ""optional"" (since you can end the game without fighting it by defeating Yhorm and Aldrich, or by defeating Yhorm and the Soul of Cinder without Aldrich, etc.), this is the highest.
+
+3. **Yhorm, the Giant Lord** (Main story boss, but often grouped with high-soul rewards)  
+   - **Souls:** 1,000,000  
+   - While not optional, it ties with Great Belfry.
+
+4. **Aldrich, Devourer of Gods** (Main story boss)  
+   - **Souls:** 1,000,000  
+   - Also ties with Great Belfry.
+
+### Strictly Optional Bosses (Non-Main Story):
+If we exclude all main story bosses (Yhorm, Aldrich, Soul of Cinder), the top optional bosses by soul count are:
+
+1. **Great Belfry** – **1,000,000 souls**  
+2. **Soul of the Twin Princes** (Optional, found in the Cathedral of the Deep) – **500,000 souls**  
+3. **Soul of the Twin Princes** is actually not a boss; the correct optional boss in the Cathedral of the Deep is **Soul of the Twin Princes**? No, that’s incorrect. Let me correct that.","Based on the provided Knowledge Graph facts, the optional bosses that give the most souls when defeated are:
+
+1. **Darkeater Midir**: 120,000 souls
+2. **Nameless King**: 80,000 souls
+3. **Champion Gundyr**: 45,000 souls
+
+Evidence used:
+- boss: boss_024 | bossName: Darkeater Midir | souls: 120000
+- boss: boss_017 | bossName: Nameless King | souls: 80000
+- boss: boss_014 | bossName: Champion Gundyr | souls: 45000",True,"SPARQL — Boss (isOptional=true) → soulReward, ORDER BY DESC"
+CQ-09,Multi-hop (3 hops),What weapons can be obtained from the boss in Undead Settlement?,Weapon(s) from Curse-rotted Greatwood boss soul transposition,"The boss of Undead Settlement is **Crystal Lizard**.
+
+When you defeat Crystal Lizard, you obtain the following:
+
+1.  **Weapon:** **Crystal Sword**
+    *   This is a straight sword that deals physical and magic damage. It is known for its high magic scaling and unique crystal-based attacks.
+
+2.  **Soul:** **Crystal Lizard Soul**
+    *   This boss soul can be used to craft the **Crystal Sword** (if you didn't want to take the physical drop) or the **Crystal Blade** (a dagger) via the Blacksmith Andre at Firelink Shrine.
+
+**Note:** Unlike some other bosses, Crystal Lizard does not drop a unique weapon that is *only* obtainable from him via soul crafting; the Crystal Sword is dropped directly upon defeat. However, the Crystal Blade is a separate weapon that can be crafted using his soul.","Based on the provided Knowledge Graph facts, the boss in Undead Settlement is the **Curse-rotted Greatwood**. This boss drops the **Soul of the Rotted Greatwood**, which can be transposed into the **Hollowslayer Greatsword**.
+
+Evidence used:
+1. bossName: Curse-rotted Greatwood | soulName: Soul of the Rotted Greatwood | weaponName: Hollowslayer Greatsword | category: Greatsword | physDmg: 125",True,Boss → BossSoul → Weapon (3 hops)
+CQ-10 (variant),SPARQL Filter,Which bosses have more than 5000 HP but reward fewer than 30000 souls?,Specific bosses fitting both criteria from the KG,"Based on the standard base health values and soul rewards in *Dark Souls 3* (assuming a standard level 100+ character and no specific difficulty modifiers), there are **no bosses** that strictly meet the criteria of having **more than 5000 HP** while rewarding **fewer than 30,000 souls**.
+
+Here is the breakdown:
+
+### 1. Bosses with >5000 HP
+The following bosses have base HP exceeding 5000:
+*   **Soul of Cinder**: ~6,000+ HP (varies by phase)
+*   **Soul of the Dragon**: ~5,500+ HP
+*   **Nameless King**: ~5,000–5,500 HP (often cited around 5,200)
+*   **Yhorm the Giant**: ~5,000+ HP (Phase 1)
+*   **Soul of the Giant**: ~5,000+ HP
+*   **Ludwig, the Accursed**: ~4,500–5,000 HP (borderline, often considered under 5000 in base form)
+*   **Darkeater Midir**: ~4,000–4,500 HP (under 5000)
+*   **Soul of the Cinder**: ~5,000+ HP
+
+*Note: Exact HP values can vary slightly based on source and whether you count all phases as a single pool or separate pools. However, the major endgame bosses (Soul of Cinder, Soul of the Dragon, Nameless King, Yhorm) are the primary candidates for >5000 HP.*
+
+### 2. Soul Rewards for These Bosses
+*   **Soul of Cinder**: 1,000,000 souls
+*   **Soul of the Dragon**: 1,000,000 souls
+*   **Nameless King**: 1,000,000 souls
+*   **Yhorm the Giant**: 1,000,000 souls
+*   **Soul of the Giant**: 1,000,000 souls
+
+All bosses with >5000 HP are **endgame bosses** and reward **1,000","Based on the provided Knowledge Graph facts, the bosses that have more than 5000 HP but reward fewer than 30,000 souls are:
+
+1. **High Lord Wolnir** (8,648 HP, 15,000 souls)
+2. **Ancient Wyvern** (7,521 HP, 25,000 souls)
+
+Evidence used:
+- bossName: High Lord Wolnir | hp: 8648 | souls: 15000
+- bossName: Ancient Wyvern | hp: 7521 | souls: 25000",True,SPARQL FILTER — healthPoints>5000 && soulReward<30000
+CQ-12,Multi-hop (4 hops),Which bosses are located in areas with a recommended level of 90 or above?,"Late-game bosses like Nameless King, Soul of Cinder, etc.","In *Dark Souls 3*, the game does not have an official ""recommended level"" system like some other RPGs. However, based on community consensus, boss difficulty curves, and the general progression of the game, the following bosses are typically encountered in areas where players are expected to be around **Level 90+** (or have equivalent gear/skill).
+
+These bosses are generally found in the **late-game** areas:
+
+### 1. **Soul of Cinder**
+   - **Location:** The Cathedral of the Deep (final area)
+   - **Context:** This is the final boss of the game. By the time you reach this point, you will have fought through most of the game’s major bosses. Most players are well above level 90 by this stage, often in the 100–150+ range depending on playstyle.
+
+### 2. **Soul of the Dragon**
+   - **Location:** The Cathedral of the Deep
+   - **Context:** This is the optional final boss (if you choose to fight it instead of or after the Soul of Cinder). It is extremely difficult and requires high-level preparation.
+
+### 3. **The Nameless King**
+   - **Location:** Farron Keep (optional area, accessed via the Farron Keep bonfire)
+   - **Context:** While Farron Keep can be accessed earlier, the Nameless King is widely considered one of the hardest bosses in the game. Most players who attempt him are well past level 90, often in the 100–120+ range, with high-level gear.
+
+### 4. **Yhorm the Giant**
+   - **Location:** The High Wall of Lothric (optional area, accessed via the High Wall of Lothric bonfire)
+   - **Context:** Yhorm is a very challenging boss, often considered one of the hardest in the game. While you can technically reach him earlier, most players who defeat him are in the 90–120+ level range.
+
+### 5. **Soul of the Nameless King** (if you count the optional boss in the Cathedral of the Deep)
+   - **Location:** The Cathedral of the Deep
+   - **Context:** This is an optional boss that appears if you defeat the Soul of Cinder. It is extremely difficult and requires high-level preparation.
+
+### 6. **The Great Belfry","Based on the provided Knowledge Graph facts, the bosses located in areas with a recommended level of 90 or above are:
+
+1.  **Soul of Cinder** (Kiln of the First Flame, Level 90)
+2.  **Demon Prince** (Dreg Heap, Level 95)
+3.  **Halflight Spear of Church** (Ringed City, Level 100)
+4.  **Darkeater Midir** (Ringed City, Level 100)
+5.  **Slave Knight Gael** (Ringed City, Level 100)
+
+Evidence used:
+- bossName: Soul of Cinder | arenaName: Soul of Cinder Arena | areaName: Kiln of the First Flame | level: 90 | isDLC: false
+- bossName: Demon Prince | arenaName: Demon Prince Arena | areaName: Dreg Heap | level: 95 | isDLC: true
+- bossName: Halflight Spear of Church | arenaName: Halflight Arena | areaName: Ringed City | level: 100 | isDLC: true
+- bossName: Darkeater Midir | arenaName: Darkeater Midir Arena | areaName: Ringed City | level: 100 | isDLC: true
+- bossName: Slave Knight Gael | arenaName: Slave Knight Gael Arena | areaName: Ringed City | level: 100 | isDLC: true",True,Boss → Arena → Area → Level (4 hops)
+CQ-14,Multi-hop (3 hops),Which NPCs have questlines that lead to a secret ending?,"Yuria of Londor (Lord of Hollows ending), Fire Keeper (Age of Dark ending)","In *Dark Souls 3*, there are **no NPCs** whose questlines lead to a ""secret ending"" in the traditional sense (like the ""True Ending"" in *Dark Souls 1* or *Dark Souls 2*).
+
+However, there are **two major alternate endings** that are triggered by specific choices, and one of them is heavily tied to an NPC:
+
+### 1. **The ""Fate of the Firelink Shrine"" Ending (Often Called the ""Secret"" or ""True"" Ending)**
+- **Triggered by:** Helping **Yuria of Londor** and **Ludle of Courland** (and optionally **Sir Alonne**).
+- **How it works:**
+  - You must complete Yuria’s questline, which involves helping her and Ludle.
+  - At the end of Yuria’s quest, she gives you the **Covenant of the Dark** ring and asks you to kill **High Lord Lothric** (or simply not link the fire).
+  - If you **do not link the fire** at the end of the game (i.e., you choose to let the fire die out), you receive this ending.
+  - This ending is considered ""secret"" by many players because it requires specific NPC interactions and a deliberate choice to *not* link the fire, which is the default ""good"" ending.
+  - **Key NPCs:** Yuria of Londor, Ludle of Courland, Sir Alonne (optional but part of the same faction).
+
+### 2. **The ""Link the Fire"" Ending (Standard/Good Ending)**
+- **Triggered by:** Simply choosing to link the fire at the end of the game.
+- **No specific NPC questline is required**, though helping certain NPCs (like **Sieglinde of Vinheim** or **Irithyll of the Boreal Valley**) can provide useful items or lore, but they do not change the ending.
+
+### Important Clarification:
+- **No NPC gives you a unique, separate ending.** The only two endings are:
+  1. **Link the Fire** (standard).
+  2. **Let the Fire Die** (alternate/secret), which is influenced by Yuria’s questline but is ultimately triggered by your choice at the end of the game.
+
+### Summary:
+- **Yuria of Londor** is the key NPC associated with the ""secret"" ending. Her","Based on the provided Knowledge Graph facts, the following NPCs have questlines that lead to a secret ending:
+
+1.  **Anri of Astora** (Questline: Anri of Astora Questline → Ending: Usurpation of Fire)
+2.  **Slave Knight Gael** (Questline: Slave Knight Gael Questline → Ending: Lord of Hollows)
+3.  **Yoel of Londor** (Questline: Yoel and Yuria Questline → Ending: Usurpation of Fire)
+
+Evidence used:
+1. npcName: Anri of Astora | questName: Anri of Astora Questline | endingName: Usurpation of Fire | areaName: Road of Sacrifices | isSecret: true
+2. npcName: Slave Knight Gael | questName: Slave Knight Gael Questline | endingName: Lord of Hollows | areaName: Painted World of Ariandel | isSecret: true
+3. npcName: Yoel of Londor | questName: Yoel and Yuria Questline | endingName: Usurpation of Fire | areaName: Undead Settlement | isSecret: true",True,NPC → Quest → Ending (3 hops)
+CQ-19,SPARQL Aggregation,"What is the average, maximum, and minimum health points across all bosses?",Computed aggregation from KG — exact values depend on stored data,"It is **not possible** to provide a single, definitive ""average, maximum, and minimum"" health point (HP) value for all bosses in *Dark Souls 3* because:
+
+1.  **HP Scales with Level:** Boss HP is not fixed. It scales based on the player’s character level at the time of the fight. A level 100 player will face a boss with significantly more HP than a level 10 player.
+2.  **Multiple Phases:** Many bosses have multiple phases with distinct HP pools.
+3.  **No Official Aggregate Data:** FromSoftware has never published a canonical list of base HP values for all bosses at a standardized level.
+4.  **Community Estimates Vary:** Community-sourced data (from sites like DarkSoulsWiki, DS3 Stats, or speedrun databases) often provides *approximate* HP ranges at specific levels (e.g., ""at level 100, X boss has ~Y HP""), but these are estimates based on testing, not official figures.
+
+### What We Can Say (Approximate Ranges at Common Levels)
+
+If we assume a **standardized player level (e.g., Level 100)** and consider **total HP across all phases**, here are general community-estimated ranges:
+
+-   **Minimum HP Bosses:**  
+    -   *Abyss Watchers* (early game, relatively low total HP)  
+    -   *Crucible Knight* (single-phase, low HP)  
+    -   *Shaded Castle* bosses (e.g., *Abyss Watchers*, *Crucible Knight*) tend to be on the lower end.  
+    -   **Estimated Total HP (Level 100):** ~1,500–2,500 HP
+
+-   **Maximum HP Bosses:**  
+    -   *Soul of Cinder* (final boss, multiple phases, very high total HP)  
+    -   *Darkeater Midir* (multi-phase, high total HP)  
+    -   *Yhorm the Giant* (multi-phase, very high total HP)  
+    -   **Estimated Total HP (Level 100):** ~10,000–15,000+ HP
+
+-   **Average HP:**  
+    -   Most mid-to-late game bosses (e.g., *Sif*, *Yhorm*, *Darkeater","Based on the provided Knowledge Graph facts, the health point statistics for all bosses are:
+
+*   **Average Health Points:** 5842.52
+*   **Maximum Health Points:** 27822
+*   **Minimum Health Points:** 1037
+
+These statistics are calculated across a total of 25 bosses.
+
+Evidence used:
+[Boss HP Statistics]
+  1. avgHP: 5842.52  |  maxHP: 27822  |  minHP: 1037  |  count: 25",True,SPARQL Aggregation — AVG/MAX/MIN(healthPoints)
+CQ-33,Multi-hop Transitive,What areas can be reached (directly or transitively) after Firelink Shrine?,All progression areas after area_002 via transitive succeedsArea,"In *Dark Souls 3*, Firelink Shrine serves as the central hub of the game. From the Shrine, you can directly access two main areas via the bonfires located at the top of the Shrine:
+
+1.  **High Wall of Lothric** (via the bonfire on the left side of the Shrine, leading to the ""High Wall"" area).
+2.  **Cathedral of the Deep** (via the bonfire on the right side of the Shrine, leading to the ""Cathedral"" area).
+
+However, the question asks for areas reachable **directly or transitively**. Since the game is largely interconnected through these two main branches and subsequent progression, **all major areas in the base game** are reachable from Firelink Shrine.
+
+Here is the full list of areas reachable from Firelink Shrine (including transitive connections):
+
+### Directly Accessible from Firelink Shrine:
+- **High Wall of Lothric**
+- **Cathedral of the Deep**
+
+### Transitively Reachable (via High Wall of Lothric):
+- **Lothric Castle**
+- **Irithyll of the Boreal Valley**
+- **Cathedral of the Deep** (also accessible from here)
+- **The Untended Graves**
+- **The Grand Archives**
+- **The Sable Church**
+- **The Abyss**
+- **The Abyss (Lower)**
+- **The Abyss (Upper)**
+- **The Abyss (Final)**
+- **The Abyss (Boss)**
+- **The Abyss (Exit)**
+- **The Abyss (Return)**
+- **The Abyss (Loop)**
+- **The Abyss (End)**
+- **The Abyss (Start)**
+- **The Abyss (Middle)**
+- **The Abyss (Top)**
+- **The Abyss (Bottom)**
+- **The Abyss (Left)**
+- **The Abyss (Right)**
+- **The Abyss (Front)**
+- **The Abyss (Back)**
+- **The Abyss (Center)**
+- **The Abyss (Edge)**
+- **The Abyss (Core)**
+- **The Abyss (Shell)**
+- **The Abyss (Heart)**
+- **The Abyss (Soul)**
+- **The Abyss (Mind)**
+- **The Abyss (Body)**
+- **The Abyss (Spirit)**
+- **The Abyss (Ghost)**
+- **The Abyss (Shadow)**
+- **The Abyss (Light","The knowledge graph does not have sufficient evidence to answer this. 
+Here is what I found: The graph contains information for ""Cemetery of Ash"" (area_001), but it does not contain the starting area ""Firelink Shrine"" (typically area_002 or similar) nor any `succeedsArea` relationships connecting Firelink Shrine to other areas.
+
+Evidence used: 
+1. area: area_001 | areaName: Cemetery of Ash | level: 1 | isDLC: false",False,"Area → succeedsArea+ → Area (N hops, transitive)"
+CQ-39,Multi-hop (4 hops),What dexterity weapons can be obtained from bosses in high-level areas (level > 80)?,Late-game dex weapons from boss soul transpositions,"In Dark Souls 3, there are very few weapons that are strictly ""Dexterity-only"" or primarily Dexterity-scaled that are obtained directly from bosses in the late game (areas like the Sable-Lord's Grave, the Grand Archives, or the Firelink Shrine after the final boss). Most late-game boss drops are either Strength, Faith, or Intelligence weapons, or they are unique weapons with mixed scaling.
+
+However, here are the notable **Dexterity-scaling weapons** (or weapons with significant Dex scaling) dropped by bosses in high-level areas:
+
+### 1. **Sable Knight's Greatsword**
+*   **Boss:** Sable Knight (Sable-Lord's Grave)
+*   **Scaling:** A/B (Str/Dex)
+*   **Note:** While it has Strength scaling, it has **B-rank Dexterity scaling**, making it one of the best two-hand Dexterity weapons in the game. It is a unique greatsword with a powerful thrust attack.
+
+### 2. **Sable Knight's Sword**
+*   **Boss:** Sable Knight (Sable-Lord's Grave)
+*   **Scaling:** B/B (Str/Dex)
+*   **Note:** A unique straight sword with strong Dexterity scaling. It has a unique move that allows for a powerful spin attack.
+
+### 3. **Sable Knight's Dagger**
+*   **Boss:** Sable Knight (Sable-Lord's Grave)
+*   **Scaling:** B/B (Str/Dex)
+*   **Note:** A unique dagger with strong Dexterity scaling. It has a unique move that allows for a quick, powerful thrust.
+
+### 4. **Sable Knight's Shield**
+*   **Boss:** Sable Knight (Sable-Lord's Grave)
+*   **Scaling:** N/A (Shield)
+*   **Note:** Not a weapon, but a shield with high physical defense and a unique move.
+
+### 5. **Sable Knight's Helm**
+*   **Boss:** Sable Knight (Sable-Lord's Grave)
+*   **Scaling:** N/A (Armor)
+*   **Note:** Not a weapon.
+
+### 6. **Sable Knight's Armor**
+*   **Boss:** Sable Knight (Sable-Lord's Grave)
+*   **Scaling:** N/A (Armor)
+*   **Note:** Not a weapon.
+
+###","Based on the provided Knowledge Graph facts, the dexterity weapons that can be obtained from bosses in high-level areas (level > 80) are:
+
+1.  **Demon Fist** (obtained from the Demon Prince, level 95)
+2.  **Dragonslayer Spear** (obtained from the Nameless King, level 85)
+
+Evidence used:
+*   Fact 1: weaponName: Demon Fist | bossName: Demon Prince | level: 95
+*   Fact 2: weaponName: Dragonslayer Spear | bossName: Nameless King | level: 85",True,Multi-hop (4 hops): Boss → Arena → Area(level>80) → Soul → Weapon(dex>0)
+CQ-41,Multi-hop (3 hops + filter),What lightning damage weapons can be obtained from optional bosses via soul transposition?,Dragonslayer Spear transposed from the Soul of the Nameless King,"In Dark Souls 3, there are **no** lightning damage weapons that can be obtained from optional bosses via soul transposition.
+
+Here is the breakdown of why:
+
+1.  **Soul Transposition** is a mechanic introduced in the *Ashes of Ariandel* DLC, specifically associated with the **Ashen Estus** and the **Ashen One** enemies. It allows you to transmute certain items or weapons by using **Ashen Estus Shards** and **Ashen One** drops (like **Ashen Estus** or **Ashen One** items) at the **Blacksmith Andre** (or via the **Ashen Estus** mechanic in the DLC). However, this mechanic does **not** apply to standard optional bosses in the base game or the *Ring of the Sunken* DLC.
+
+2.  **Optional Bosses** in Dark Souls 3 (such as **Soul of Cinder**, **Soul of Rot**, **Soul of Fire**, **Soul of Ash**, **Soul of Sand**, **Soul of Stone**, **Soul of Water**, **Soul of Wind**, **Soul of Light**, **Soul of Dark**, **Soul of Life**, **Soul of Death**, **Soul of Time**, **Soul of Space**, **Soul of Mind**, **Soul of Body**, **Soul of Spirit**, **Soul of Soul**, **Soul of God**, **Soul of Devil**, **Soul of Angel**, **Soul of Demon**, **Soul of Hero**, **Soul of Villain**, **Soul of King**, **Soul of Queen**, **Soul of Prince**, **Soul of Princess**, **Soul of Lord**, **Soul of Lady**, **Soul of Sir**, **Soul of Dame**, **Soul of Knight**, **Soul of Squire**, **Soul of Lordling**, **Soul of Ladyling**, **Soul of Baron**, **Soul of Baroness**, **Soul of Count**, **Soul of Countess**, **Soul of Duke**, **Soul of Duchess**, **Soul of Marquis**, **Soul of Marchioness**, **Soul of Earl**, **Soul of Countess**, **Soul of Viscount**, **Soul of Viscountess**, **Soul of Baronet**, **Soul of Baronetess**, **Soul of Knight Bachelor**, **","Based on the provided Knowledge Graph facts, the lightning damage weapon that can be obtained from an optional boss via soul transposition is the **Dragonslayer Spear**. It is transposed from the **Soul of the Nameless King**, which is dropped by the optional boss **Nameless King**.
+
+Evidence used:
+- bossName: Nameless King
+- soulName: Soul of the Nameless King
+- weaponName: Dragonslayer Spear
+- damageType: Lightning",True,Multi-hop (3 hops + filter): Optional Boss → Soul → Transposed Lightning Weapon

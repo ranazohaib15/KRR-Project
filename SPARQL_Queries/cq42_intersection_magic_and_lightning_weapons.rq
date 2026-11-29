@@ -1,0 +1,10 @@
+# CQ42 (Intersection / Multi-Property): Weapons dealing BOTH Magic AND Lightning damage
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?weapon ?weaponName WHERE {
+    ?weapon a ds3:Weapon ;
+            ds3:itemName ?weaponName ;
+            ds3:dealsDamageType ds3:damage_003 ; # Magic
+            ds3:dealsDamageType ds3:damage_004 . # Lightning
+}
+ORDER BY ?weaponName

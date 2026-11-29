@@ -1,0 +1,1049 @@
+@prefix : <http://www.darksouls3.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.darksouls3.org/ontology#> .
+
+<http://www.darksouls3.org/ontology> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.darksouls3.org/ontology#belongsToArmorSet
+:belongsToArmorSet rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Armor ;
+                   rdfs:range :ArmorSet .
+
+
+###  http://www.darksouls3.org/ontology#belongsToCategory
+:belongsToCategory rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Weapon ;
+                   rdfs:range :WeaponCategory .
+
+
+###  http://www.darksouls3.org/ontology#belongsToCovenant
+:belongsToCovenant rdf:type owl:ObjectProperty ,
+                            owl:FunctionalProperty ;
+                   rdfs:domain :NPC ;
+                   rdfs:range :Covenant .
+
+
+###  http://www.darksouls3.org/ontology#bossarenatoarea
+:bossarenatoarea rdf:type owl:ObjectProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain :Location ;
+                 rdfs:range :Area .
+
+
+###  http://www.darksouls3.org/ontology#causesEffect
+:causesEffect rdf:type owl:ObjectProperty ;
+              rdfs:domain [ rdf:type owl:Class ;
+                            owl:unionOf ( :Spell
+                                          :Weapon
+                                        )
+                          ] ;
+              rdfs:range :StatusEffect .
+
+
+###  http://www.darksouls3.org/ontology#containsBonfire
+:containsBonfire rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Area ;
+                 rdfs:range :Bonfire .
+
+
+###  http://www.darksouls3.org/ontology#containsBoss
+:containsBoss rdf:type owl:ObjectProperty ;
+              rdfs:domain :Location ;
+              rdfs:range :Boss .
+
+
+###  http://www.darksouls3.org/ontology#dealsDamageType
+:dealsDamageType rdf:type owl:ObjectProperty ;
+                 rdfs:domain [ rdf:type owl:Class ;
+                               owl:unionOf ( :Spell
+                                             :Weapon
+                                           )
+                             ] ;
+                 rdfs:range :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#dropkeyitem
+:dropkeyitem rdf:type owl:ObjectProperty ;
+             rdfs:domain [ rdf:type owl:Class ;
+                           owl:unionOf ( :Boss
+                                         :Enemy
+                                         :Merchant
+                                         :NPC
+                                         :Quest
+                                       )
+                         ] ;
+             rdfs:range :KeyItem .
+
+
+###  http://www.darksouls3.org/ontology#dropsItem
+:dropsItem rdf:type owl:ObjectProperty ;
+           rdfs:domain :Character ;
+           rdfs:range :Item .
+
+
+###  http://www.darksouls3.org/ontology#givesItem
+:givesItem rdf:type owl:ObjectProperty ;
+           rdfs:domain :NPC ;
+           rdfs:range :Item .
+
+
+###  http://www.darksouls3.org/ontology#hasCovenantLeader
+:hasCovenantLeader rdf:type owl:ObjectProperty ,
+                            owl:InverseFunctionalProperty ;
+                   rdfs:domain :Covenant ;
+                   rdfs:range :NPC .
+
+
+###  http://www.darksouls3.org/ontology#hasEffect
+:hasEffect rdf:type owl:ObjectProperty ;
+           rdfs:domain :Consumable ;
+           rdfs:range :StatusEffect .
+
+
+###  http://www.darksouls3.org/ontology#hasQuestline
+:hasQuestline rdf:type owl:ObjectProperty ;
+              rdfs:domain :NPC ;
+              rdfs:range :Quest .
+
+
+###  http://www.darksouls3.org/ontology#hasSoulItem
+:hasSoulItem rdf:type owl:ObjectProperty ;
+             rdfs:domain :Boss ;
+             rdfs:range :BossSoul .
+
+
+###  http://www.darksouls3.org/ontology#hostileTo
+:hostileTo rdf:type owl:ObjectProperty ;
+           rdfs:domain :Covenant ;
+           rdfs:range :Covenant .
+
+
+###  http://www.darksouls3.org/ontology#leadsToEnding
+:leadsToEnding rdf:type owl:ObjectProperty ;
+               rdfs:domain :Quest ;
+               rdfs:range :Ending .
+
+
+###  http://www.darksouls3.org/ontology#locatedIn
+:locatedIn rdf:type owl:ObjectProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain [ rdf:type owl:Class ;
+                         owl:unionOf ( :Character
+                                       :Item
+                                     )
+                       ] ;
+           rdfs:range :Location .
+
+
+###  http://www.darksouls3.org/ontology#opensLocation
+:opensLocation rdf:type owl:ObjectProperty ;
+               rdfs:domain :KeyItem ;
+               rdfs:range :Area .
+
+
+###  http://www.darksouls3.org/ontology#requiresDefeat
+:requiresDefeat rdf:type owl:ObjectProperty ;
+                rdfs:domain :Quest ;
+                rdfs:range :Boss .
+
+
+###  http://www.darksouls3.org/ontology#requiresItem
+:requiresItem rdf:type owl:ObjectProperty ;
+              rdfs:domain :Quest ;
+              rdfs:range :KeyItem .
+
+
+###  http://www.darksouls3.org/ontology#resistantTo
+:resistantTo rdf:type owl:ObjectProperty ;
+             rdfs:domain :Character ;
+             rdfs:range :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#sellsItem
+:sellsItem rdf:type owl:ObjectProperty ;
+           rdfs:domain :Merchant ;
+           rdfs:range :Item .
+
+
+###  http://www.darksouls3.org/ontology#succeedsArea
+:succeedsArea rdf:type owl:ObjectProperty ,
+                       owl:TransitiveProperty ;
+              rdfs:domain :Area ;
+              rdfs:range :Area .
+
+
+###  http://www.darksouls3.org/ontology#transposesInto
+:transposesInto rdf:type owl:ObjectProperty ;
+                rdfs:domain :BossSoul ;
+                rdfs:range :Item .
+
+
+###  http://www.darksouls3.org/ontology#unlocksBonfire
+:unlocksBonfire rdf:type owl:ObjectProperty ;
+                rdfs:domain :Boss ;
+                rdfs:range :Bonfire .
+
+
+###  http://www.darksouls3.org/ontology#usesMagic
+:usesMagic rdf:type owl:ObjectProperty ;
+           rdfs:domain :Character ;
+           rdfs:range :Spell .
+
+
+###  http://www.darksouls3.org/ontology#weakTo
+:weakTo rdf:type owl:ObjectProperty ;
+        rdfs:domain :Character ;
+        rdfs:range :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#withinArea
+:withinArea rdf:type owl:ObjectProperty ;
+            rdfs:domain :Bonfire ;
+            rdfs:range :Area .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.darksouls3.org/ontology#BleedRes
+:BleedRes rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain [ rdf:type owl:Class ;
+                        owl:unionOf ( :Boss
+                                      :Enemy
+                                    )
+                      ] ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#CurseRes
+:CurseRes rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain [ rdf:type owl:Class ;
+                        owl:unionOf ( :Boss
+                                      :Enemy
+                                    )
+                      ] ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#DarkAbsorb
+:DarkAbsorb rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain [ rdf:type owl:Class ;
+                          owl:unionOf ( :Boss
+                                        :Enemy
+                                      )
+                        ] ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#EffectValue
+:EffectValue rdf:type owl:DatatypeProperty ;
+             rdfs:domain [ rdf:type owl:Class ;
+                           owl:unionOf ( :Spell
+                                         :Weapon
+                                       )
+                         ] ;
+             rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#FPCost
+:FPCost rdf:type owl:DatatypeProperty ;
+        rdfs:domain :Spell ;
+        rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#FireAbsorb
+:FireAbsorb rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain [ rdf:type owl:Class ;
+                          owl:unionOf ( :Boss
+                                        :Enemy
+                                      )
+                        ] ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#FrostRes
+:FrostRes rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain [ rdf:type owl:Class ;
+                        owl:unionOf ( :Boss
+                                      :Enemy
+                                    )
+                      ] ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#LightAbsorb
+:LightAbsorb rdf:type owl:DatatypeProperty ,
+                      owl:FunctionalProperty ;
+             rdfs:domain [ rdf:type owl:Class ;
+                           owl:unionOf ( :Boss
+                                         :Enemy
+                                       )
+                         ] ;
+             rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#MagicAbsorb
+:MagicAbsorb rdf:type owl:DatatypeProperty ,
+                      owl:FunctionalProperty ;
+             rdfs:domain [ rdf:type owl:Class ;
+                           owl:unionOf ( :Boss
+                                         :Enemy
+                                       )
+                         ] ;
+             rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#PhysicalAbsorb
+:PhysicalAbsorb rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain [ rdf:type owl:Class ;
+                              owl:unionOf ( :Boss
+                                            :Enemy
+                                          )
+                            ] ;
+                rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#PoisonRes
+:PoisonRes rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain [ rdf:type owl:Class ;
+                         owl:unionOf ( :Boss
+                                       :Enemy
+                                     )
+                       ] ;
+           rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#ToxicRes
+:ToxicRes rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain [ rdf:type owl:Class ;
+                        owl:unionOf ( :Boss
+                                      :Enemy
+                                    )
+                      ] ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#areaName
+:areaName rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain :Location ;
+          rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#armorWeight
+:armorWeight rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Armor ;
+             rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#bonfireName
+:bonfireName rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Bonfire ;
+             rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#bossarenatoarea
+:bossarenatoarea rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty .
+
+
+###  http://www.darksouls3.org/ontology#buildupRequired
+:buildupRequired rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :StatusEffect ;
+                 rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#canBeSummoned
+:canBeSummoned rdf:type owl:DatatypeProperty ;
+               rdfs:domain :NPC ;
+               rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#canWarpTo
+:canWarpTo rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Bonfire ;
+           rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#castTime
+:castTime rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Spell ;
+          rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#categoryName
+:categoryName rdf:type owl:DatatypeProperty ;
+              rdfs:domain :WeaponCategory ;
+              rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#characterName
+:characterName rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain :Character ;
+               rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#covenantName
+:covenantName rdf:type owl:DatatypeProperty ,
+                       owl:FunctionalProperty ;
+              rdfs:domain :Covenant ;
+              rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#damagePerTick
+:damagePerTick rdf:type owl:DatatypeProperty ;
+               rdfs:domain :StatusEffect ;
+               rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#darkDamage
+:darkDamage rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Weapon ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#darkDefense
+:darkDefense rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Armor ;
+             rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#difficultyRating
+:difficultyRating rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Boss ;
+                  rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#duration
+:duration rdf:type owl:DatatypeProperty ;
+          rdfs:domain [ rdf:type owl:Class ;
+                        owl:unionOf ( :Consumable
+                                      :StatusEffect
+                                    )
+                      ] ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#effectName
+:effectName rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :StatusEffect ;
+            rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#endingName
+:endingName rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Ending ;
+            rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#fireDamage
+:fireDamage rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Weapon ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#fireDefense
+:fireDefense rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Armor ;
+             rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#hasScaling
+:hasScaling rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Weapon ;
+            rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#healAmount
+:healAmount rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Consumable ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#healthPoints
+:healthPoints rdf:type owl:DatatypeProperty ,
+                       owl:FunctionalProperty ;
+              rdfs:domain :Character ;
+              rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#isDLCArea
+:isDLCArea rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Area ;
+           rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#isMissable
+:isMissable rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Quest ;
+            rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#isOptional
+:isOptional rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Boss ;
+            rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#isSecretEnding
+:isSecretEnding rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Ending ;
+                rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#isUnique
+:isUnique rdf:type owl:DatatypeProperty ;
+          rdfs:domain :KeyItem ;
+          rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#itemDescription
+:itemDescription rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :Item ;
+                 rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#itemName
+:itemName rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain :Item ;
+          rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#itemWeight
+:itemWeight rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Item ;
+            rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#lightningDamage
+:lightningDamage rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :Weapon ;
+                 rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#lightningDefense
+:lightningDefense rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Armor ;
+                  rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#loreDescription
+:loreDescription rdf:type owl:DatatypeProperty ;
+                 rdfs:domain [ rdf:type owl:Class ;
+                               owl:unionOf ( :Character
+                                             :Item
+                                           )
+                             ] ;
+                 rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#magicDamage
+:magicDamage rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Weapon ;
+             rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#magicDefense
+:magicDefense rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Armor ;
+              rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#maxCarryAmount
+:maxCarryAmount rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Consumable ;
+                rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#maxRank
+:maxRank rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Covenant ;
+         rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#numberOfBonfires
+:numberOfBonfires rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Area ;
+                  rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#numberOfStages
+:numberOfStages rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Quest ;
+                rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#packSize
+:packSize rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Enemy ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#physicalDamage
+:physicalDamage rdf:type owl:DatatypeProperty ;
+                rdfs:domain :Weapon ;
+                rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#physicalDefense
+:physicalDefense rdf:type owl:DatatypeProperty ;
+                 rdfs:domain :Armor ;
+                 rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#poise
+:poise rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Armor ;
+       rdfs:range xsd:decimal .
+
+
+###  http://www.darksouls3.org/ontology#questName
+:questName rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Quest ;
+           rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#questStage
+:questStage rdf:type owl:DatatypeProperty ;
+            rdfs:domain :NPC ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#recommendedLevel
+:recommendedLevel rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Area ;
+                  rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#requiredDexterity
+:requiredDexterity rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :Weapon ;
+                   rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#requiredFaith
+:requiredFaith rdf:type owl:DatatypeProperty ;
+               rdfs:domain [ rdf:type owl:Class ;
+                             owl:unionOf ( :Spell
+                                           :Weapon
+                                         )
+                           ] ;
+               rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#requiredIntelligence
+:requiredIntelligence rdf:type owl:DatatypeProperty ;
+                      rdfs:domain [ rdf:type owl:Class ;
+                                    owl:unionOf ( :Spell
+                                                  :Weapon
+                                                )
+                                  ] ;
+                      rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#requiredStrength
+:requiredStrength rdf:type owl:DatatypeProperty ;
+                  rdfs:domain :Weapon ;
+                  rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#respawns
+:respawns rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Enemy ;
+          rdfs:range xsd:boolean .
+
+
+###  http://www.darksouls3.org/ontology#sellPrice
+:sellPrice rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Item ;
+           rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#setName
+:setName rdf:type owl:DatatypeProperty ,
+                  owl:FunctionalProperty ;
+         rdfs:domain :ArmorSet ;
+         rdfs:range xsd:string .
+
+
+###  http://www.darksouls3.org/ontology#soulReward
+:soulReward rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Character ;
+            rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#soulValue
+:soulValue rdf:type owl:DatatypeProperty ;
+           rdfs:domain :BossSoul ;
+           rdfs:range xsd:integer .
+
+
+###  http://www.darksouls3.org/ontology#weaponWeight
+:weaponWeight rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Weapon ;
+              rdfs:range xsd:decimal .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.darksouls3.org/ontology#Area
+:Area rdf:type owl:Class ;
+      rdfs:subClassOf :Location .
+
+
+###  http://www.darksouls3.org/ontology#Armor
+:Armor rdf:type owl:Class ;
+       rdfs:subClassOf :Item ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :belongsToArmorSet ;
+                         owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :ArmorSet
+                       ] .
+
+
+###  http://www.darksouls3.org/ontology#ArmorSet
+:ArmorSet rdf:type owl:Class ;
+          rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#Bonfire
+:Bonfire rdf:type owl:Class ;
+         rdfs:subClassOf :Location .
+
+
+###  http://www.darksouls3.org/ontology#Boss
+:Boss rdf:type owl:Class ;
+      rdfs:subClassOf :Character ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :dropsItem ;
+                        owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :Item
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasSoulItem ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :BossSoul
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :locatedIn ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :BossArena
+                      ] .
+
+
+###  http://www.darksouls3.org/ontology#BossArena
+:BossArena rdf:type owl:Class ;
+           rdfs:subClassOf :Location ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :containsBoss ;
+                             owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                             owl:onClass :Boss
+                           ] .
+
+
+###  http://www.darksouls3.org/ontology#BossSoul
+:BossSoul rdf:type owl:Class ;
+          rdfs:subClassOf :Item ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :transposesInto ;
+                            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onClass :Item
+                          ] .
+
+
+###  http://www.darksouls3.org/ontology#Character
+:Character rdf:type owl:Class ;
+           rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#ChestArmor
+:ChestArmor rdf:type owl:Class ;
+            rdfs:subClassOf :Armor .
+
+
+###  http://www.darksouls3.org/ontology#Consumable
+:Consumable rdf:type owl:Class ;
+            rdfs:subClassOf :Item .
+
+
+###  http://www.darksouls3.org/ontology#Covenant
+:Covenant rdf:type owl:Class ;
+          rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#DamageType
+:DamageType rdf:type owl:Class ;
+            owl:equivalentClass [ rdf:type owl:Class ;
+                                  owl:oneOf ( :Bleed
+                                              :Curse
+                                              :Dark
+                                              :Fire
+                                              :Frostbite
+                                              :Lightning
+                                              :Magic
+                                              :Physical
+                                              :Poison
+                                            )
+                                ] ;
+            rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#Ending
+:Ending rdf:type owl:Class ;
+        rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#Enemy
+:Enemy rdf:type owl:Class ;
+       rdfs:subClassOf :Character .
+
+
+###  http://www.darksouls3.org/ontology#Gauntlets
+:Gauntlets rdf:type owl:Class ;
+           rdfs:subClassOf :Armor .
+
+
+###  http://www.darksouls3.org/ontology#Helmet
+:Helmet rdf:type owl:Class ;
+        rdfs:subClassOf :Armor .
+
+
+###  http://www.darksouls3.org/ontology#Hostile
+:Hostile rdf:type owl:Class ;
+         owl:equivalentClass [ rdf:type owl:Class ;
+                               owl:unionOf ( :Boss
+                                             :Enemy
+                                           )
+                             ] ;
+         rdfs:subClassOf :Character .
+
+
+###  http://www.darksouls3.org/ontology#Item
+:Item rdf:type owl:Class ;
+      rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#KeyItem
+:KeyItem rdf:type owl:Class ;
+         rdfs:subClassOf :Item .
+
+
+###  http://www.darksouls3.org/ontology#Leggings
+:Leggings rdf:type owl:Class ;
+          rdfs:subClassOf :Armor .
+
+
+###  http://www.darksouls3.org/ontology#Location
+:Location rdf:type owl:Class ;
+          rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#Merchant
+:Merchant rdf:type owl:Class ;
+          rdfs:subClassOf :NPC ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :sellsItem ;
+                            owl:someValuesFrom :Item
+                          ] .
+
+
+###  http://www.darksouls3.org/ontology#NPC
+:NPC rdf:type owl:Class ;
+     rdfs:subClassOf :Character ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :belongsToCovenant ;
+                       owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                       owl:onClass :Covenant
+                     ] .
+
+
+###  http://www.darksouls3.org/ontology#NonHostileCharacter
+:NonHostileCharacter rdf:type owl:Class ;
+                     owl:equivalentClass [ owl:intersectionOf ( :Character
+                                                                [ rdf:type owl:Class ;
+                                                                  owl:complementOf :Hostile
+                                                                ]
+                                                              ) ;
+                                           rdf:type owl:Class
+                                         ] ;
+                     rdfs:subClassOf :Character .
+
+
+###  http://www.darksouls3.org/ontology#Quest
+:Quest rdf:type owl:Class ;
+       rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#Spell
+:Spell rdf:type owl:Class ;
+       rdfs:subClassOf :Item .
+
+
+###  http://www.darksouls3.org/ontology#SpellcastingBoss
+:SpellcastingBoss rdf:type owl:Class ;
+                  owl:equivalentClass [ owl:intersectionOf ( :Boss
+                                                             [ rdf:type owl:Restriction ;
+                                                               owl:onProperty :usesMagic ;
+                                                               owl:someValuesFrom :Spell
+                                                             ]
+                                                           ) ;
+                                        rdf:type owl:Class
+                                      ] ;
+                  rdfs:subClassOf :Boss .
+
+
+###  http://www.darksouls3.org/ontology#StatusEffect
+:StatusEffect rdf:type owl:Class ;
+              rdfs:subClassOf owl:Thing .
+
+
+###  http://www.darksouls3.org/ontology#Weapon
+:Weapon rdf:type owl:Class ;
+        rdfs:subClassOf :Item ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :dealsDamageType ;
+                          owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :DamageType
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :belongsToCategory ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :WeaponCategory
+                        ] .
+
+
+###  http://www.darksouls3.org/ontology#WeaponCategory
+:WeaponCategory rdf:type owl:Class ;
+                rdfs:subClassOf owl:Thing .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.darksouls3.org/ontology#Bleed
+:Bleed rdf:type owl:NamedIndividual ,
+                :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Curse
+:Curse rdf:type owl:NamedIndividual ,
+                :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Dark
+:Dark rdf:type owl:NamedIndividual ,
+               :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Fire
+:Fire rdf:type owl:NamedIndividual ,
+               :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Frostbite
+:Frostbite rdf:type owl:NamedIndividual ,
+                    :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Lightning
+:Lightning rdf:type owl:NamedIndividual ,
+                    :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Magic
+:Magic rdf:type owl:NamedIndividual ,
+                :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Physical
+:Physical rdf:type owl:NamedIndividual ,
+                   :DamageType .
+
+
+###  http://www.darksouls3.org/ontology#Poison
+:Poison rdf:type owl:NamedIndividual ,
+                 :DamageType .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Area
+                :Bonfire
+                :BossArena
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Armor
+                :BossSoul
+                :Consumable
+                :KeyItem
+                :Spell
+                :Weapon
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Boss
+                :Enemy
+                :NPC
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ChestArmor
+                :Gauntlets
+                :Helmet
+                :Leggings
+              )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :Bleed
+                        :Curse
+                        :Dark
+                        :Fire
+                        :Frostbite
+                        :Lightning
+                        :Magic
+                        :Physical
+                        :Poison
+                      )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

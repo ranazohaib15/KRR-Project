@@ -1,0 +1,13 @@
+# CQ1 (Multi-Hop): Weapons obtained from boss souls dropped in Undead Settlement (area_004)
+# Traversal: Area -> BossArena -> Boss -> BossSoul -> Weapon
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?weapon ?weaponName ?boss ?bossName WHERE {
+    ?arena ds3:bossarenatoarea ds3:area_004 ;
+           ds3:containsBoss ?boss .
+    ?boss ds3:characterName ?bossName ;
+          ds3:dropsItem ?bossSoul .
+    ?bossSoul ds3:transposesInto ?weapon .
+    ?weapon a ds3:Weapon ;
+            ds3:itemName ?weaponName .
+}

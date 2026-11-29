@@ -1,0 +1,14 @@
+# CQ2 (Multi-Hop): Quests given by NPCs located in DLC areas
+# Traversal: Area (isDLCArea true) <- NPC -> Quest
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?npc ?npcName ?quest ?questName ?area ?areaName WHERE {
+    ?area a ds3:Area ;
+          ds3:isDLCArea true ;
+          ds3:areaName ?areaName .
+    ?npc a ds3:NPC ;
+         ds3:characterName ?npcName ;
+         ds3:locatedIn ?area ;
+         ds3:hasQuestline ?quest .
+    ?quest ds3:questName ?questName .
+}

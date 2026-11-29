@@ -1,0 +1,7 @@
+# CQ12 (Aggregation): What is the average HP of all bosses?
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT (AVG(?hp) AS ?averageBossHP) (MIN(?hp) AS ?minHP) (MAX(?hp) AS ?maxHP) WHERE {
+    ?boss a ds3:Boss ;
+          ds3:healthPoints ?hp .
+}

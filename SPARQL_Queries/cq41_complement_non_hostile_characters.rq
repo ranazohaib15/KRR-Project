@@ -1,0 +1,9 @@
+# CQ41 (Complement Class Reasoning): Find all non-hostile friendly characters
+# Uses inferred class ds3:NonHostileCharacter
+PREFIX ds3: <http://www.darksouls3.org/ontology#>
+
+SELECT ?character ?characterName WHERE {
+    ?character a ds3:NonHostileCharacter ;
+               ds3:characterName ?characterName .
+}
+ORDER BY ?characterName

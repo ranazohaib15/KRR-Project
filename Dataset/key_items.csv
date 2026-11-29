@@ -1,0 +1,21 @@
+id,isUnique,itemName,opensLocation
+key_002,true,Lift Chamber Key,area_003
+key_003,true,Contraption Key,area_012
+key_004,true,Small Doll,area_010
+key_001,true,Small Lothric Banner,area_003
+key_005,true,Cinders of a Lord - Abyss Watcher,
+key_006,true,Cinders of a Lord - Aldrich,
+key_007,true,Cinders of a Lord - Yhorm,
+key_008,true,Cinders of a Lord - Lothric Prince,
+key_009,true,Coiled Sword,
+key_012,true,Tower Key,
+key_013,true,Cell Key,
+key_014,true,Jailers Key Ring,
+key_017,true,Path of the Dragon,area_018
+key_011,true,Eyes of a Fire Keeper,
+key_015,true,Grand Archives Key,area_017
+key_016,true,Elevator Chamber Key,
+key_018,true,Dark Sigil,
+key_019,true,Coiled Sword Fragment,
+key_010,true,Basin of Vows,
+key_020,true,Champion Bones,

@@ -1,0 +1,26 @@
+id,BleedRes,CurseRes,DarkAbsorb,FireAbsorb,FrostRes,LightAbsorb,MagicAbsorb,PhysicalAbsorb,PoisonRes,ToxicRes,characterName,difficultyRating,dropkeyitem,dropsItem,hasSoulItem,healthPoints,isOptional,locatedIn,soulReward,weakTo,usesMagic
+boss_001,350,700,15,20,250,10,25,20,250,400,Iudex Gundyr,3,key_009,boss_soul_001,boss_soul_001,1037,false,boss_arena_001,3000,damage_002,
+boss_002,300,600,15,15,150,10,20,25,200,350,Vordt of the Boreal Valley,2,key_001,boss_soul_002,boss_soul_002,1328,false,boss_arena_002,3000,damage_002,
+boss_003,400,700,20,30,200,15,25,35,300,500,Curse-rotted Greatwood,3,,boss_soul_003,boss_soul_003,3084,true,boss_arena_003,7000,damage_002,
+boss_004,250,500,10,25,150,10,15,20,200,350,Crystal Sage,2,,boss_soul_004,boss_soul_004,1403,false,boss_arena_004,9000,damage_004,
+boss_005,300,600,15,20,200,10,20,25,250,400,Deacons of the Deep,2,,boss_soul_005,boss_soul_005,2269,false,boss_arena_005,13000,damage_002,
+boss_006,350,650,20,20,200,15,25,30,300,450,Abyss Watchers,6,key_005,boss_soul_006,boss_soul_006,4038,false,boss_arena_006,18000,damage_003,
+boss_007,400,700,25,25,250,10,30,40,300,500,High Lord Wolnir,3,,boss_soul_007,boss_soul_007,8648,false,boss_arena_007,15000,damage_002,
+boss_008,350,650,20,30,250,10,25,35,300,450,Old Demon King,4,,boss_soul_008,boss_soul_008,4504,true,boss_arena_008,15000,damage_001,
+boss_009,300,600,15,20,200,10,25,30,250,400,Pontiff Sulyvahn,8,,boss_soul_009,boss_soul_009,4006,false,boss_arena_009,26000,damage_002,spell_047
+boss_010,250,600,25,30,150,15,20,25,200,400,Aldrich Devourer of Gods,7,key_006,boss_soul_010,boss_soul_010,5196,false,boss_arena_010,50000,damage_002,spell_048
+boss_011,500,750,30,25,250,20,35,45,400,600,Yhorm the Giant,5,key_007,boss_soul_011,boss_soul_011,27822,false,boss_arena_011,36000,damage_002,
+boss_012,600,800,25,20,300,15,30,40,500,700,Dancer of the Boreal Valley,7,key_010,boss_soul_012,boss_soul_012,3212,false,boss_arena_012,60000,damage_005,
+boss_013,400,650,20,20,200,10,25,35,300,500,Oceiros the Consumed King,5,key_017,boss_soul_013,boss_soul_013,3291,true,boss_arena_013,43000,damage_003,
+boss_014,350,600,15,25,150,10,20,30,250,400,Champion Gundyr,6,,boss_soul_014,boss_soul_014,3595,true,boss_arena_014,45000,damage_001,
+boss_015,450,700,25,25,250,15,30,40,350,550,Dragonslayer Armour,6,,boss_soul_015,boss_soul_015,3451,false,boss_arena_015,48000,damage_002,
+boss_016,300,600,15,15,150,10,20,25,250,400,Ancient Wyvern,3,,boss_soul_016,boss_soul_016,7521,false,boss_arena_016,25000,damage_003,
+boss_017,350,650,20,15,200,10,20,30,300,450,Nameless King,10,,boss_soul_017,boss_soul_017,8246,true,boss_arena_017,80000,damage_001,
+boss_018,300,600,15,15,150,10,20,25,250,400,Lothric Prince,8,key_008,boss_soul_018,boss_soul_018,3194,false,boss_arena_018,85000,damage_001,
+boss_019,400,700,25,20,200,15,25,35,350,500,Soul of Cinder,9,,boss_soul_019,boss_soul_019,4146,false,boss_arena_019,100000,damage_002,
+boss_020,350,650,20,25,200,15,20,30,300,450,Sister Friede,9,,boss_soul_020,boss_soul_020,7244,false,boss_arena_020,70000,damage_002,spell_049
+boss_021,300,600,15,20,150,10,20,25,250,400,Champion Gravetender,4,,boss_soul_021,boss_soul_021,1347,true,boss_arena_021,15000,damage_002,
+boss_022,400,700,25,20,200,15,25,35,350,500,Demon Prince,8,,boss_soul_022,boss_soul_022,7015,false,boss_arena_022,75000,damage_001,
+boss_023,350,650,20,25,150,10,20,30,300,450,Halflight Spear of Church,5,,boss_soul_023,boss_soul_023,2570,false,boss_arena_023,20000,damage_005,
+boss_024,600,800,35,30,250,15,35,45,500,700,Darkeater Midir,10,,boss_soul_024,boss_soul_024,15860,true,boss_arena_024,120000,damage_003,
+boss_025,550,800,30,25,250,15,30,40,450,650,Slave Knight Gael,10,key_020,boss_soul_025,boss_soul_025,12036,false,boss_arena_025,150000,damage_001,

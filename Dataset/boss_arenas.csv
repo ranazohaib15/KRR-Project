@@ -1,0 +1,26 @@
+id,areaName,bossarenatoarea,containsBoss
+boss_arena_001,Iudex Gundyr Arena,area_001,boss_001
+boss_arena_002,Vordt Arena,area_003,boss_002
+boss_arena_003,Greatwood Arena,area_004,boss_003
+boss_arena_004,Crystal Sage Arena,area_005,boss_004
+boss_arena_005,Deacons Arena,area_006,boss_005
+boss_arena_006,Abyss Watchers Arena,area_007,boss_006
+boss_arena_007,Wolnir Arena,area_008,boss_007
+boss_arena_008,Old Demon King Arena,area_009,boss_008
+boss_arena_009,Pontiff Sulyvahn Arena,area_010,boss_009
+boss_arena_010,Aldrich Arena,area_013,boss_010
+boss_arena_011,Yhorm Arena,area_012,boss_011
+boss_arena_012,Dancer Arena,area_003,boss_012
+boss_arena_013,Oceiros Arena,area_015,boss_013
+boss_arena_014,Champion Gundyr Arena,area_016,boss_014
+boss_arena_015,Dragonslayer Armour Arena,area_014,boss_015
+boss_arena_016,Ancient Wyvern Arena,area_018,boss_016
+boss_arena_017,Nameless King Arena,area_018,boss_017
+boss_arena_018,Lothric Prince Arena,area_014,boss_018
+boss_arena_019,Soul of Cinder Arena,area_019,boss_019
+boss_arena_020,Sister Friede Arena,area_020,boss_020
+boss_arena_021,Champion Gravetender Arena,area_020,boss_021
+boss_arena_022,Demon Prince Arena,area_021,boss_022
+boss_arena_023,Halflight Arena,area_022,boss_023
+boss_arena_024,Darkeater Midir Arena,area_022,boss_024
+boss_arena_025,Slave Knight Gael Arena,area_022,boss_025
