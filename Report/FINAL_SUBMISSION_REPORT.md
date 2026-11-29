@@ -13,9 +13,8 @@
 
 | Member Name | Student ID | GitHub Username | Core Responsibilities & Contributions |
 |---|---|---|---|
-| **Raza Ahmed** | 23I-0060 | ranazohaib15 | System Architecture, CSV to RDF conversion pipelines, T-Box/A-Box schema modeling, Option C Multi-hop reasoner implementation, Groq LLM integration. |
-| **Amna Hameed** | 23I-0102 | AmnaHameed | Competency question formulation (42 CQs), CQ-to-KG mapping table, OWL ontology constraints and disjointness axioms, UML ontology diagrams. |
-| **Faryal Siddique** | 23I-3022 | FaryalSiddique | Raw data collection & cleaning, CSV generation, GraphDB knowledge graph validation, SPARQL query suite verification, evaluation experiments. |
+| **Rana Zohaib** | 23I-0096 | ranazohaib15 | System architecture & pipeline design, Option C Multi-Hop reasoner implementation (`multihop_reasoner.py`), Groq LLM integration (`llm_groq.py`), Streamlit Web UI & CLI (`kg_qa_app.py`), T-Box schema engineering. |
+| **Abdur Rehman** | 23I-2082 | AbdurRehman2082 | Competency questions formulation & CQ-to-KG mapping table, raw game data collection & cleaning, CSV-to-RDF conversion, GraphDB graph validation (5,611 triples), 10-CQ comparative evaluation benchmarking & provenance analysis. |
 
 ---
 

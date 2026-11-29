@@ -8,4 +8,7 @@ venv/
 .venv/
 .DS_Store
 *.zip
+~$*
+*.tmp
+.streamlit/
 
