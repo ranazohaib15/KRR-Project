@@ -21,16 +21,8 @@ GROQ_MODEL: str = "qwen/qwen3.8-27b"         # active & verified on Groq API
 # ── Knowledge graph file paths ────────────────────────────────────────────────
 _PARENT = _HERE.parent
 
-# Check official root folders first, fallback to finalsubmission
-if (_PARENT / "Ontology" / "ontologywithIndividuals.ttl").exists():
-    ONTOLOGY_PATH: Path = _PARENT / "Ontology" / "ontologywithIndividuals.ttl"
-else:
-    ONTOLOGY_PATH: Path = _PARENT / "finalsubmission" / "ontologywithIndividuals.ttl"
-
-if (_PARENT / "RDF_Knowledge_Graph" / "darksouls3_dataa.ttl").exists():
-    DATA_PATH: Path = _PARENT / "RDF_Knowledge_Graph" / "darksouls3_dataa.ttl"
-else:
-    DATA_PATH: Path = _PARENT / "finalsubmission" / "darksouls3_dataa.ttl"
+ONTOLOGY_PATH: Path = _PARENT / "Ontology" / "ontologywithIndividuals.ttl"
+DATA_PATH: Path     = _PARENT / "RDF_Knowledge_Graph" / "darksouls3_dataa.ttl"
 
 # ── RDF namespace prefix ─────────────────────────────────────────────────────
 DS3_PREFIX = "http://www.darksouls3.org/ontology#"
