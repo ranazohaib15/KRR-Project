@@ -389,13 +389,17 @@ def _print_banner():
 ╚══════════════════════════════════════════════════════════════════╝
 Type a question. Type 'exit' or 'quit' to stop.
 Example questions:
-  • What weapon can I get from the Abyss Watchers boss soul?
-  • What is my recommended level to fight the Nameless King?
+  • What weapon can I get from Curse-rotted Greatwood?
+  • What weapon can I get from Nameless King?
+  • What weapon can I get from Abyss Watchers?
+  • What weapon can I get from Vordt?
+  • What weapon can I get from Oceiros?
+  • What weapons exploit Pontiff Sulyvahn weakness?
+  • What level should I be for Nameless King?
   • Which NPCs lead to secret endings?
-  • What weapons exploit Dancer's weakness?
-  • What armor sets are light but have good defense?
-  • List all DLC areas.
-  • What bosses use magic spells?
+  • What lightning damage weapons come from optional bosses?
+  • What is the average, maximum, and minimum health points across all bosses?
+  • What is the best PvP invasion build for Ringed City? (Tests insufficient evidence)
 """)
 
 
@@ -479,15 +483,23 @@ def run_streamlit():
 - 30+ properties
         """)
         st.header("Example Questions")
+        st.markdown("**Click any button to test:**")
         examples = [
+            "What weapon can I get from Curse-rotted Greatwood?",
+            "What weapon can I get from Nameless King?",
             "What weapon can I get from Abyss Watchers?",
-            "What level should I be for the Nameless King?",
+            "What weapon can I get from Vordt?",
+            "What weapon can I get from Oceiros?",
+            "What weapon can I get from Pontiff Sulyvahn?",
+            "What weapon can I get from Dragonslayer Armour?",
+            "What weapons exploit Pontiff Sulyvahn weakness?",
+            "What level should I be for Nameless King?",
             "Which NPCs lead to secret endings?",
-            "What weapons exploit Dancer's weakness?",
+            "What lightning damage weapons come from optional bosses?",
             "List all DLC areas.",
             "What bosses use magic spells?",
-            "What are some light fast weapons?",
-            "What armor sets weigh less than 40 and have good defense?",
+            "What is the average, maximum, and minimum health points across all bosses?",
+            "What is the best PvP invasion build for Ringed City?",
         ]
         for ex in examples:
             if st.button(ex, key=ex):

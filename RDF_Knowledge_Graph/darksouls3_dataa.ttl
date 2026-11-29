@@ -5482,4 +5482,24 @@ ds3:area_010 owl:sameAs <http://dbpedia.org/resource/Irithyll_of_the_Boreal_Vall
 ds3:area_013 owl:sameAs <http://dbpedia.org/resource/Anor_Londo> .
 ds3:area_018 owl:sameAs <http://dbpedia.org/resource/Archdragon_Peak> .
 
+# ---- Transposed Boss Weapons ----
+ds3:weapon_105 a ds3:Weapon ;
+    ds3:itemName "Farron Greatsword"^^xsd:string ;
+    ds3:physicalDamage "125"^^xsd:integer ;
+    ds3:weaponWeight "12.5"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:belongsToCategory ds3:wcat_003 ;
+    ds3:requiredStrength 18 ;
+    ds3:requiredDexterity 20 .
+
+ds3:weapon_113 a ds3:Weapon ;
+    ds3:itemName "Gundyr's Halberd"^^xsd:string ;
+    ds3:physicalDamage "140"^^xsd:integer ;
+    ds3:weaponWeight "14.0"^^xsd:float ;
+    ds3:dealsDamageType ds3:damage_001 ;
+    ds3:belongsToCategory ds3:wcat_014 ;
+    ds3:requiredStrength 30 ;
+    ds3:requiredDexterity 15 .
+
+
 
