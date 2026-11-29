@@ -274,7 +274,7 @@ def run_evaluation(graph: ConjunctiveGraph) -> list[dict]:
         # Mode A: LLM only
         print("  Running Mode A (LLM only)...", flush=True)
         answer_a = llm_only(cq["question"])
-        time.sleep(0.3)
+        time.sleep(1.0)
 
         # Mode B: KG-grounded
         print("  Running Mode B (KG-grounded)...", flush=True)
@@ -284,7 +284,7 @@ def run_evaluation(graph: ConjunctiveGraph) -> list[dict]:
             cq["reasoning_path"],
             cq["chain"],
         )
-        time.sleep(0.3)
+        time.sleep(1.0)
 
         row = {
             "cq_id":          cq["cq_id"],

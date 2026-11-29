@@ -11,6 +11,8 @@ The grounded mode forces the model to cite which graph facts it used
 and to explicitly state when evidence is insufficient.
 """
 
+import os
+import time
 from groq import Groq
 from config import GROQ_API_KEY, GROQ_MODEL
 
@@ -92,6 +94,23 @@ Be direct and informative. If you are uncertain, say so.
 
 # ── LLM-only call (no KG context) ────────────────────────────────────────────
 
+def _safe_chat_create(client, **kwargs):
+    """Execute Groq chat completion with automatic retry on 429 rate limit."""
+    max_retries = 4
+    delay = 10.0
+    for attempt in range(max_retries):
+        try:
+            return client.chat.completions.create(**kwargs)
+        except Exception as e:
+            err_msg = str(e)
+            if "429" in err_msg or "rate_limit" in err_msg.lower():
+                if attempt < max_retries - 1:
+                    print(f"  [Groq Rate Limit: waiting {delay:.0f}s before retry {attempt+1}/{max_retries}]...", flush=True)
+                    time.sleep(delay)
+                    delay *= 1.5
+                    continue
+            raise e
+
 def llm_only(question: str) -> str:
     """
     Call Groq LLM with the question only — no knowledge graph context.
@@ -105,15 +124,16 @@ def llm_only(question: str) -> str:
     if client is None:
         return _mock_llm_only(question)
 
-    response = client.chat.completions.create(
+    response = _safe_chat_create(
+        client,
         model=GROQ_MODEL,
         messages=[
             {"role": "system",  "content": _SYSTEM_LLM_ONLY},
             {"role": "user",    "content": question},
         ],
         temperature=0.3,
-        max_tokens=512,
-        timeout=15.0,
+        max_tokens=350,
+        timeout=25.0,
     )
     return response.choices[0].message.content.strip()
 
@@ -164,15 +184,16 @@ Retrieved Knowledge Graph Facts:
 
 Based STRICTLY on the above Knowledge Graph facts, please answer the question.
 """
-        response = client.chat.completions.create(
+        response = _safe_chat_create(
+            client,
             model=GROQ_MODEL,
             messages=[
                 {"role": "system",  "content": _SYSTEM_GROUNDED},
                 {"role": "user",    "content": user_prompt},
             ],
             temperature=0.1,   # low temperature for factual grounded answers
-            max_tokens=700,
-            timeout=15.0,
+            max_tokens=400,
+            timeout=25.0,
         )
         answer_text = response.choices[0].message.content.strip()
 
